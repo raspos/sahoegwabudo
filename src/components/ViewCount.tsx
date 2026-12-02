@@ -15,7 +15,7 @@ let pending: Promise<{ today: number; total: number } | null> | null = null;
 function load(): Promise<{ today: number; total: number } | null> {
   if (pending) return pending;
   const flag = 'sbd_pv_' + kstDay();
-  let hit = typeof location !== 'undefined' && location.hostname === 'raspos.github.io';
+  let hit = typeof location !== 'undefined' && ['raspos.github.io', 'atlas.databrew.co.kr'].includes(location.hostname);
   try { if (sessionStorage.getItem(flag)) hit = false; } catch { /* 저장소를 못 쓰면 그대로 */ }
   const one = (key: string) =>
     fetch(API + (hit ? 'hit/' : 'get/') + PREFIX + key, { cache: 'no-store' })
