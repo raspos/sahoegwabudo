@@ -125,8 +125,10 @@ def main(refresh=False):
         group = sorted(i for i, yy in latest.items() if yy == y)
         for k in range(0, len(group), 5):
             fetch_group("hs2", y, group[k:k + 5])
+            print(f"hs2 {y}: {min(k + 5, len(group))}/{len(group)} countries, calls={calls[0]}", flush=True)
         for k in range(0, len(group), 2):
             fetch_group("partners", y, group[k:k + 2])
+            print(f"partners {y}: {min(k + 2, len(group))}/{len(group)} countries, calls={calls[0]}", flush=True)
         print(f"year {y}: {len(group)} countries fetched, calls={calls[0]}", flush=True)
 
     out = {}
