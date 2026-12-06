@@ -187,1781 +187,2885 @@
  ],
  "validation": {
   "errors": 0,
-  "warnings": 27,
+  "warnings": 30,
   "countries": 195,
   "members": 193,
   "observers": 2
  },
  "raw_files": [
   {
+   "path": "data/raw/comtrade/AGO_hs2_2024.json",
+   "bytes": 93527,
+   "sha256": "80095e461734514d83d2cbe459d2e38139a35a93b6f53af5d45bba5303a537cd",
+   "modified": "2026-12-06T15:36:40+00:00"
+  },
+  {
    "path": "data/raw/comtrade/AGO_hs2_2025.json",
    "bytes": 92542,
    "sha256": "ef064982103c65d0be719c52c4a294084c5df20a4d968f346e7aeb2ae9c96f17",
-   "modified": "2026-12-06T16:09:41+00:00"
+   "modified": "2026-12-06T15:45:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AGO_partners_2024.json",
+   "bytes": 142598,
+   "sha256": "5781a2d2fcd32c27828a37fd059ca3c26b020b858cd5b724c4a721058c69fbaf",
+   "modified": "2026-12-06T15:39:36+00:00"
   },
   {
    "path": "data/raw/comtrade/AGO_partners_2025.json",
    "bytes": 155350,
    "sha256": "b91d039d2136a131caed3667d97b686066af0df2ab999bfdce8f8c0b8845a3ca",
-   "modified": "2026-12-06T16:16:40+00:00"
+   "modified": "2026-12-06T15:47:34+00:00"
   },
   {
    "path": "data/raw/comtrade/ALB_hs2_2024.json",
    "bytes": 93311,
    "sha256": "9a325c080b2a301accf1c71777a8fb1edb5b1230a01715d43e78d320951648ea",
-   "modified": "2026-12-06T16:39:26+00:00"
+   "modified": "2026-12-06T15:36:40+00:00"
   },
   {
    "path": "data/raw/comtrade/ALB_partners_2024.json",
    "bytes": 138869,
    "sha256": "a5045be7a8da27ab08257636d5529e6385ab718eb5f6f5a5175ebc2cfaeaf4fd",
-   "modified": "2026-12-06T16:40:53+00:00"
+   "modified": "2026-12-06T15:39:36+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AND_hs2_2024.json",
+   "bytes": 79356,
+   "sha256": "819ddb72194965d4eab422393cbcbf57759c424f0a7aa149a232b727efdf4139",
+   "modified": "2026-12-06T15:36:40+00:00"
   },
   {
    "path": "data/raw/comtrade/AND_hs2_2025.json",
    "bytes": 76423,
    "sha256": "f1af05d6fff1e217e835a33510867775a1f3ed1ad6c68e9db76ddf45dccc5858",
-   "modified": "2026-12-06T16:09:41+00:00"
+   "modified": "2026-12-06T15:45:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AND_partners_2024.json",
+   "bytes": 113091,
+   "sha256": "790d9719e930e9e7979197a1366494c3d71b0bc81953e80c91a54def4fc7fc6a",
+   "modified": "2026-12-06T15:39:59+00:00"
   },
   {
    "path": "data/raw/comtrade/AND_partners_2025.json",
    "bytes": 109134,
    "sha256": "18e099f3b2e56188fa17bf0a8e2b137716ccd5f80e9f0b7440a79972dd541957",
-   "modified": "2026-12-06T16:16:40+00:00"
+   "modified": "2026-12-06T15:47:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARE_hs2_2023.json",
+   "bytes": 95788,
+   "sha256": "0e23a0e84320a76860bb7266d1165c74395990ebb61eada238dcdd7b50ebaada",
+   "modified": "2026-12-06T16:09:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARE_partners_2023.json",
+   "bytes": 217965,
+   "sha256": "904f026c53eac5532869367a9f4ef888696425307d8e27a4cc3074728369ff3a",
+   "modified": "2026-12-06T16:10:20+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARG_hs2_2024.json",
+   "bytes": 85523,
+   "sha256": "624d5e9b44c4b84c184876f4903dc9f80188e76d24255c28d4773ac7c50cdef1",
+   "modified": "2026-12-06T15:36:40+00:00"
   },
   {
    "path": "data/raw/comtrade/ARG_hs2_2025.json",
    "bytes": 84570,
    "sha256": "954aaec04611299756e9b741a146c6fc89ae36537ac08ec6782c6e9e4f4ee78f",
-   "modified": "2026-12-06T16:09:41+00:00"
+   "modified": "2026-12-06T15:45:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARG_partners_2024.json",
+   "bytes": 151174,
+   "sha256": "cae4ec41858524b8b55d7cb825b9e3747c76fcd022bd05b8d507b3f4f0ed3bb5",
+   "modified": "2026-12-06T15:39:59+00:00"
   },
   {
    "path": "data/raw/comtrade/ARG_partners_2025.json",
    "bytes": 154136,
    "sha256": "407938cf116bf630c636789570b2ec36f4f76318a106f154bf259b3cf8a40485",
-   "modified": "2026-12-06T16:17:01+00:00"
+   "modified": "2026-12-06T15:47:36+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARM_hs2_2024.json",
+   "bytes": 94160,
+   "sha256": "9a9c4c048055940418c5cbc6efc263ae27e489bf07edc3e2c2cac0de50711392",
+   "modified": "2026-12-06T15:36:40+00:00"
   },
   {
    "path": "data/raw/comtrade/ARM_hs2_2025.json",
    "bytes": 93178,
    "sha256": "4e29a3d9978b67472ce9e1bd3dc920a13b355834735a9a58d14220d70b1415f1",
-   "modified": "2026-12-06T16:09:41+00:00"
+   "modified": "2026-12-06T15:45:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ARM_partners_2024.json",
+   "bytes": 106313,
+   "sha256": "2ec32d572d21c3fc7136891d54b0286db7ff346d411fe824ab91312978cf1fcb",
+   "modified": "2026-12-06T15:40:23+00:00"
   },
   {
    "path": "data/raw/comtrade/ARM_partners_2025.json",
    "bytes": 108268,
    "sha256": "1be74bfc925e5110ebd941d596f9156386cf8779300ce0416f050f740a950f9a",
-   "modified": "2026-12-06T16:17:01+00:00"
+   "modified": "2026-12-06T15:47:36+00:00"
   },
   {
    "path": "data/raw/comtrade/ATG_hs2_2024.json",
    "bytes": 77317,
    "sha256": "aae3cc4da0bb751e8dce07de06594de114ea7264f9373612c69f4a463c743cac",
-   "modified": "2026-12-06T16:39:26+00:00"
+   "modified": "2026-12-06T15:36:44+00:00"
   },
   {
    "path": "data/raw/comtrade/ATG_partners_2024.json",
    "bytes": 50225,
    "sha256": "855e6f4b738fd63bc1913ac3562a665e24b9980982d5f384ec84f8a2ff02ba9d",
-   "modified": "2026-12-06T16:40:53+00:00"
+   "modified": "2026-12-06T15:40:23+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AUS_hs2_2024.json",
+   "bytes": 95725,
+   "sha256": "318d4c729e23b80fb202a19ad93600afd67e912fe8f0978af4ddd0c5b76da7c7",
+   "modified": "2026-12-06T15:36:44+00:00"
   },
   {
    "path": "data/raw/comtrade/AUS_hs2_2025.json",
    "bytes": 95724,
    "sha256": "6cb641da90536ad9de47e2c457d1483043c29aa2f6573adee980d760a488ef96",
-   "modified": "2026-12-06T16:09:41+00:00"
+   "modified": "2026-12-06T15:45:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AUS_partners_2024.json",
+   "bytes": 210493,
+   "sha256": "923de271ba2701630718ed44d29ba406e8cf335fe6dcafff77bbf076c3e3568f",
+   "modified": "2026-12-06T15:40:46+00:00"
   },
   {
    "path": "data/raw/comtrade/AUS_partners_2025.json",
    "bytes": 210496,
    "sha256": "a061cb98819b402de972f3a9294d350301c915c9c8c96653e7093cf4a9defd14",
-   "modified": "2026-12-06T16:17:24+00:00"
+   "modified": "2026-12-06T15:48:00+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AUT_hs2_2024.json",
+   "bytes": 95648,
+   "sha256": "3c2b2dbfb57cb084815eecbd4c93fba416ec4da6cba828d4d1ec3878b256946a",
+   "modified": "2026-12-06T15:36:44+00:00"
   },
   {
    "path": "data/raw/comtrade/AUT_hs2_2025.json",
    "bytes": 95665,
    "sha256": "a1ace38f32745826ce4aab8bcdc6a665eef4688fe3d91a13cd921d6ee09633d6",
-   "modified": "2026-12-06T16:10:03+00:00"
+   "modified": "2026-12-06T15:45:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AUT_partners_2024.json",
+   "bytes": 221358,
+   "sha256": "c4ebebefd02118568a3a4e6df2ae0ec164055e5710b6377010848b1d7db8c1c3",
+   "modified": "2026-12-06T15:40:46+00:00"
   },
   {
    "path": "data/raw/comtrade/AUT_partners_2025.json",
    "bytes": 222321,
    "sha256": "fcd85194be32b5fa606911e8bdfcf10679d4d10f609578b241f5b9a58c6415cc",
-   "modified": "2026-12-06T16:17:24+00:00"
+   "modified": "2026-12-06T15:48:00+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AZE_hs2_2024.json",
+   "bytes": 90237,
+   "sha256": "dc19cd6cd500341584492042afb693ee28a61905bf5932c96e8a0c516a38565a",
+   "modified": "2026-12-06T15:36:44+00:00"
   },
   {
    "path": "data/raw/comtrade/AZE_hs2_2025.json",
    "bytes": 92171,
-   "sha256": "6a36da8cb6368875145b6b119f5c198718c5652c97441d93c9ad8552cc7748dd",
-   "modified": "2026-12-06T16:10:03+00:00"
+   "sha256": "14087ec935df4c2eeea4426ab7004ef21ad96eb6258c625e224b45a3ef59acec",
+   "modified": "2026-12-06T15:45:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/AZE_partners_2024.json",
+   "bytes": 121211,
+   "sha256": "fc7f96aef5dc5f05e09f5802f09cb534861b3d7cc0bd035bfe4a274fbff3861b",
+   "modified": "2026-12-06T15:41:10+00:00"
   },
   {
    "path": "data/raw/comtrade/AZE_partners_2025.json",
    "bytes": 128020,
    "sha256": "946d24c266a6a365f9ecf61a338edb171a84dc56916388d787aa67096d9666b5",
-   "modified": "2026-12-06T16:17:46+00:00"
+   "modified": "2026-12-06T15:48:24+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BDI_hs2_2023.json",
+   "bytes": 77403,
+   "sha256": "251882fef20b5ba9d1b040e847bf284c496a59694d982bafa38c34759b7a21bf",
+   "modified": "2026-12-06T16:09:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BDI_partners_2023.json",
+   "bytes": 60151,
+   "sha256": "abb80a3d90dc127a6868e78d73a2906db95192948a62d00e8f3c9f7acf5e6b48",
+   "modified": "2026-12-06T16:10:20+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BEL_hs2_2024.json",
+   "bytes": 95738,
+   "sha256": "718e1589fcaefa6e475a590d3b601f50cffa7ca9cd64772066749beb79681672",
+   "modified": "2026-12-06T15:36:44+00:00"
   },
   {
    "path": "data/raw/comtrade/BEL_hs2_2025.json",
    "bytes": 95737,
-   "sha256": "762695586f4135b635213bdc7c438ec08046bc565e2e8c8629b649acc1235cfd",
-   "modified": "2026-12-06T16:10:03+00:00"
+   "sha256": "9202f93249a2454d616b96fd38b7b396f3589c3e57eed02713a4349b23b05361",
+   "modified": "2026-12-06T15:45:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BEL_partners_2024.json",
+   "bytes": 230449,
+   "sha256": "dbba8b042f3c93231abc331ff09e9d4297cb15c03a48aa1c4d43e451a3ceff16",
+   "modified": "2026-12-06T15:41:10+00:00"
   },
   {
    "path": "data/raw/comtrade/BEL_partners_2025.json",
    "bytes": 226538,
    "sha256": "b025313f588952e478cf14acc44e4eec9b8dec68e3852e1cd0ebc86f8c23a5f8",
-   "modified": "2026-12-06T16:17:46+00:00"
+   "modified": "2026-12-06T15:48:24+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BEN_hs2_2024.json",
+   "bytes": 82431,
+   "sha256": "6f3c679dee075f3ce2281b0c8578209c635b37c553b3720824e0601e6b83d2f1",
+   "modified": "2026-12-06T15:36:49+00:00"
   },
   {
    "path": "data/raw/comtrade/BEN_hs2_2025.json",
    "bytes": 9869,
    "sha256": "631e8dba6cb058fa17364e79ffd41be45304687e442ba5c206e760c33e4bda8e",
-   "modified": "2026-12-06T16:10:03+00:00"
+   "modified": "2026-12-06T15:45:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BEN_partners_2024.json",
+   "bytes": 106494,
+   "sha256": "7a2cf02e7d1a15895e24653a5eebb0b44797ff12519c4ba6f08cad134f4d6470",
+   "modified": "2026-12-06T15:41:34+00:00"
   },
   {
    "path": "data/raw/comtrade/BEN_partners_2025.json",
    "bytes": 99608,
    "sha256": "1da1d463eeb804802d1bd346991ce65bb5c3d0ccfa8a25cdb558782a0642d29e",
-   "modified": "2026-12-06T16:18:09+00:00"
+   "modified": "2026-12-06T15:48:26+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BFA_hs2_2024.json",
+   "bytes": 80539,
+   "sha256": "6b7618a3f82bccd40e245c6b7186da629bbacfcf6525ad0c8692d0e04ec25c4a",
+   "modified": "2026-12-06T15:36:49+00:00"
   },
   {
    "path": "data/raw/comtrade/BFA_hs2_2025.json",
    "bytes": 80500,
    "sha256": "68072714b605f3d0b8d68fdb66f1defb31d2f4e5be0119100b486a77f707b9ed",
-   "modified": "2026-12-06T16:10:03+00:00"
+   "modified": "2026-12-06T15:45:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BFA_partners_2024.json",
+   "bytes": 97730,
+   "sha256": "4803f9303c2b13b37333eb854fbc975fbe91760eb33736c67e5deb6db229fe34",
+   "modified": "2026-12-06T15:41:34+00:00"
   },
   {
    "path": "data/raw/comtrade/BFA_partners_2025.json",
    "bytes": 95707,
    "sha256": "a630b6570f0d06a246f18a1d6d7f9a4c728babc60925f2f3589d278b7fb4e457",
-   "modified": "2026-12-06T16:18:09+00:00"
+   "modified": "2026-12-06T15:48:26+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BGR_hs2_2024.json",
+   "bytes": 94674,
+   "sha256": "10287bd311fc050807cb7c2f1c9cd42e796cb9284f500bfec1b0211572f943a2",
+   "modified": "2026-12-06T15:36:49+00:00"
   },
   {
    "path": "data/raw/comtrade/BGR_hs2_2025.json",
    "bytes": 94668,
    "sha256": "075060e976700ce96a1dc32ba920d9a8168e166d67c760a33917064cba5d26fd",
-   "modified": "2026-12-06T16:10:24+00:00"
+   "modified": "2026-12-06T15:45:30+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BGR_partners_2024.json",
+   "bytes": 209504,
+   "sha256": "d695027d484b0b060496dab64a486cdf728838b350c479ac6c31562166f77f8b",
+   "modified": "2026-12-06T15:41:39+00:00"
   },
   {
    "path": "data/raw/comtrade/BGR_partners_2025.json",
    "bytes": 209563,
    "sha256": "20e527da71c91416b77bba6f387401952220b03c8fd6d76b13d62bc1fdd6ab91",
-   "modified": "2026-12-06T16:18:30+00:00"
+   "modified": "2026-12-06T15:48:50+00:00"
   },
   {
    "path": "data/raw/comtrade/BHR_hs2_2024.json",
    "bytes": 92419,
    "sha256": "ffefdcc2c1a3e5794d188259959ac53bd92d42473c3791b323c06fd80eef6043",
-   "modified": "2026-12-06T16:39:26+00:00"
+   "modified": "2026-12-06T15:36:49+00:00"
   },
   {
    "path": "data/raw/comtrade/BHR_partners_2024.json",
    "bytes": 139273,
    "sha256": "ce1b97f0e183b9b8684f8a364f5456cd0107018c1b4e23d40dbacb5aee362fcd",
-   "modified": "2026-12-06T16:41:15+00:00"
+   "modified": "2026-12-06T15:41:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BHS_hs2_2024.json",
+   "bytes": 80988,
+   "sha256": "e0827a9b7dd6bbe83e88f549235587748806a6aa5bc4ed13eba5ece0b802afc5",
+   "modified": "2026-12-06T15:36:49+00:00"
   },
   {
    "path": "data/raw/comtrade/BHS_hs2_2025.json",
    "bytes": 77109,
    "sha256": "190a941def49da1ddfec3aa768892df1c254185880201e61c485767d18a43d15",
-   "modified": "2026-12-06T16:10:24+00:00"
+   "modified": "2026-12-06T15:45:30+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BHS_partners_2024.json",
+   "bytes": 53899,
+   "sha256": "546aeddfff486dee7c57825d7dd8f25255df666052df82f917ee69256c0c1e1d",
+   "modified": "2026-12-06T15:41:41+00:00"
   },
   {
    "path": "data/raw/comtrade/BHS_partners_2025.json",
    "bytes": 58875,
    "sha256": "64af6d5b1291ba0aeb660303899f7a15b4d8dbe2546b098f64472b778092a480",
-   "modified": "2026-12-06T16:18:30+00:00"
+   "modified": "2026-12-06T15:48:50+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BIH_hs2_2024.json",
+   "bytes": 95436,
+   "sha256": "1ed5549c8690bbea7b75ee8bab16c4257d2645e14a8eaaab1fbf24bb8248ec54",
+   "modified": "2026-12-06T15:36:53+00:00"
   },
   {
    "path": "data/raw/comtrade/BIH_hs2_2025.json",
    "bytes": 95444,
    "sha256": "f669c98395c667b56c2862a6d7a42bb65021897312d18eb98672f4d79d50ccb2",
-   "modified": "2026-12-06T16:10:24+00:00"
+   "modified": "2026-12-06T15:45:30+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BIH_partners_2024.json",
+   "bytes": 131287,
+   "sha256": "abe7471784fd5172170520c55759e06694778bacf3efc917abce61e3f86fccd8",
+   "modified": "2026-12-06T15:41:41+00:00"
   },
   {
    "path": "data/raw/comtrade/BIH_partners_2025.json",
    "bytes": 140142,
    "sha256": "9ad23b3368be2c378bfc8e3212e8007ca7464d0dce2964933573999c5d88820e",
-   "modified": "2026-12-06T16:18:52+00:00"
+   "modified": "2026-12-06T15:49:13+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BLZ_hs2_2024.json",
+   "bytes": 69504,
+   "sha256": "9655705cdc9ca0d1239353aee3b9d14a435eb197cd217b14b8c7cafe1730ae04",
+   "modified": "2026-12-06T15:36:53+00:00"
   },
   {
    "path": "data/raw/comtrade/BLZ_hs2_2025.json",
    "bytes": 71471,
    "sha256": "1cb61278723fcb418ca2b5fcb4e4e9102dbd2e514c6a7544f65c42dd8d738839",
-   "modified": "2026-12-06T16:10:24+00:00"
+   "modified": "2026-12-06T15:45:30+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BLZ_partners_2024.json",
+   "bytes": 66945,
+   "sha256": "00dc594da83518ae596463090393edfa61d225d94d43208bc37f14a73cf95be3",
+   "modified": "2026-12-06T15:41:44+00:00"
   },
   {
    "path": "data/raw/comtrade/BLZ_partners_2025.json",
    "bytes": 63009,
    "sha256": "e5751df1bf425bc12317a6078e72239b65bf7fac332e3cc4adcd17d05f2b425b",
-   "modified": "2026-12-06T16:18:52+00:00"
+   "modified": "2026-12-06T15:49:13+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BOL_hs2_2024.json",
+   "bytes": 91158,
+   "sha256": "621ce9c130f753edcc5acf4f01c6062204f67ee29bb115c99c5a9b515c130dc2",
+   "modified": "2026-12-06T15:36:53+00:00"
   },
   {
    "path": "data/raw/comtrade/BOL_hs2_2025.json",
    "bytes": 87251,
    "sha256": "d81cf3cbef86b2ae996e0cbacd93f672f2ffd4a0a6ac1bfd7741c8d8a8bbde1b",
-   "modified": "2026-12-06T16:10:24+00:00"
+   "modified": "2026-12-06T15:45:30+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BOL_partners_2024.json",
+   "bytes": 114186,
+   "sha256": "c5edb3ca8ae5b1705e6e545ae0381c85fa0d9557c0e40983680f8d26977e4ace",
+   "modified": "2026-12-06T15:41:44+00:00"
   },
   {
    "path": "data/raw/comtrade/BOL_partners_2025.json",
    "bytes": 111260,
    "sha256": "7de2373040390e112ac172ea815186a60606f3ca450024c992c76595fa7d8813",
-   "modified": "2026-12-06T16:19:15+00:00"
+   "modified": "2026-12-06T15:49:37+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRA_hs2_2024.json",
+   "bytes": 94329,
+   "sha256": "ea41136e2dbd917c4df3555672409c6ee87af154bd84683ae96e929470535077",
+   "modified": "2026-12-06T15:36:53+00:00"
   },
   {
    "path": "data/raw/comtrade/BRA_hs2_2025.json",
    "bytes": 94318,
    "sha256": "73a6a5253120378d4d959e25c8770b09432dcc674e209032b7d655dd912a3217",
-   "modified": "2026-12-06T16:10:46+00:00"
+   "modified": "2026-12-06T15:45:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRA_partners_2024.json",
+   "bytes": 225638,
+   "sha256": "a00a63b3ae88a6c61c1615aa7991dbbc5d112c677102f335b937b02d2e8e1918",
+   "modified": "2026-12-06T15:42:08+00:00"
   },
   {
    "path": "data/raw/comtrade/BRA_partners_2025.json",
    "bytes": 227617,
    "sha256": "5abf7a56497b82e32ac65e9c49e24207d1116f072b33b7b79c1c78bde6fc0c7d",
-   "modified": "2026-12-06T16:19:15+00:00"
+   "modified": "2026-12-06T15:49:37+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRB_hs2_2024.json",
+   "bytes": 83027,
+   "sha256": "38e2b4490cb6fab46b722ebf92f28decc59dc859229010a96dbb1da535b3e6ee",
+   "modified": "2026-12-06T15:36:53+00:00"
   },
   {
    "path": "data/raw/comtrade/BRB_hs2_2025.json",
    "bytes": 83988,
    "sha256": "ef1d6153fdf2813e2537110a14d22db7e5202bd71ae0a6ba2a07359e67b7a5d8",
-   "modified": "2026-12-06T16:10:46+00:00"
+   "modified": "2026-12-06T15:45:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRB_partners_2024.json",
+   "bytes": 102887,
+   "sha256": "bf59878289dc8a10010ffe64a6203b2b52bca555622af4da2caebd603b80ea82",
+   "modified": "2026-12-06T15:42:08+00:00"
   },
   {
    "path": "data/raw/comtrade/BRB_partners_2025.json",
    "bytes": 100973,
    "sha256": "042b3e2766873547fed81afda0b4636cc3ae3dbc0426e88e18ac8ed0cf34e57d",
-   "modified": "2026-12-06T16:19:36+00:00"
+   "modified": "2026-12-06T15:50:01+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRN_hs2_2024.json",
+   "bytes": 74557,
+   "sha256": "0561a87f7c769a32af32a376ccd6a91936ee0aae222901c9a9441d37372a6c79",
+   "modified": "2026-12-06T15:37:00+00:00"
   },
   {
    "path": "data/raw/comtrade/BRN_hs2_2025.json",
    "bytes": 79412,
    "sha256": "ef8b610e5a2eb3ce2a5141817c4252de3d6d129a82713db7d99b4677ede7a95e",
-   "modified": "2026-12-06T16:10:46+00:00"
+   "modified": "2026-12-06T15:45:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/BRN_partners_2024.json",
+   "bytes": 63130,
+   "sha256": "51bee7569eee3c85501195ee76084435349e32ec19c0e6cf6649ae8a2666900f",
+   "modified": "2026-12-06T15:42:31+00:00"
   },
   {
    "path": "data/raw/comtrade/BRN_partners_2025.json",
    "bytes": 68986,
    "sha256": "25516f9a2bcad51a57aeb55aab5299fcb827f5fb6cc681519e00491c952ea0d8",
-   "modified": "2026-12-06T16:19:36+00:00"
+   "modified": "2026-12-06T15:50:01+00:00"
   },
   {
    "path": "data/raw/comtrade/BTN_hs2_2025.json",
    "bytes": 63559,
    "sha256": "a4d0d53daf8932cd286fa7f1c50b8a070f0f34c2433ff240e5ff638156e6b408",
-   "modified": "2026-12-06T16:10:46+00:00"
+   "modified": "2026-12-06T15:45:34+00:00"
   },
   {
    "path": "data/raw/comtrade/BTN_partners_2025.json",
    "bytes": 34493,
    "sha256": "22d47521db1c29d20edb439650b469c81f9329498027e8e842c1dd8608d6c24e",
-   "modified": "2026-12-06T16:19:58+00:00"
+   "modified": "2026-12-06T15:50:24+00:00"
   },
   {
    "path": "data/raw/comtrade/BWA_hs2_2024.json",
    "bytes": 95133,
    "sha256": "11d5e0b066b01ed985e670120f12e6d475f83b468802da3d0bf315b0d1e9e919",
-   "modified": "2026-12-06T16:39:26+00:00"
+   "modified": "2026-12-06T15:37:00+00:00"
   },
   {
    "path": "data/raw/comtrade/BWA_partners_2024.json",
    "bytes": 121926,
    "sha256": "47633143d022989ff8601d697a667044c7485c200311033e9d9a3953bd28ad9b",
-   "modified": "2026-12-06T16:41:15+00:00"
+   "modified": "2026-12-06T15:42:31+00:00"
   },
   {
    "path": "data/raw/comtrade/CAF_hs2_2024.json",
    "bytes": 34251,
    "sha256": "f03a1ecaadb5ce3fb797686f38dc4a1e25380a26919c1bc0057409e00c868a2c",
-   "modified": "2026-12-06T16:39:26+00:00"
+   "modified": "2026-12-06T15:37:00+00:00"
   },
   {
    "path": "data/raw/comtrade/CAF_partners_2024.json",
    "bytes": 20689,
    "sha256": "c33751d079d8dee6495020b928ab1cdc649a590cbc59deb354953a344f2ef854",
-   "modified": "2026-12-06T16:41:36+00:00"
+   "modified": "2026-12-06T15:42:55+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CAN_hs2_2024.json",
+   "bytes": 95910,
+   "sha256": "92fd9eefeb0c53443378e616af53778a71fed0e2a77dcc85c91ad9818fa5da73",
+   "modified": "2026-12-06T15:37:00+00:00"
   },
   {
    "path": "data/raw/comtrade/CAN_hs2_2025.json",
    "bytes": 95901,
-   "sha256": "360d8ca8139ad6e63a7204f1d9c7f87400a49844a18ef04d0b92970cdd0472f3",
-   "modified": "2026-12-06T16:10:46+00:00"
+   "sha256": "f0049893cb75116b49390285afd9d4128abc640a40cbd1a36443dce1905659a7",
+   "modified": "2026-12-06T15:45:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CAN_partners_2024.json",
+   "bytes": 217725,
+   "sha256": "7fdf6f3b4c6ea4189c4c006e4386a3646710544210aa6e3ecceaa4d6d8304c8b",
+   "modified": "2026-12-06T15:42:55+00:00"
   },
   {
    "path": "data/raw/comtrade/CAN_partners_2025.json",
    "bytes": 218722,
    "sha256": "cd764081692bb72492d0a4751c47d69620ce3c08d0a6b603307404e1236fb7b5",
-   "modified": "2026-12-06T16:19:58+00:00"
+   "modified": "2026-12-06T15:50:25+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHE_hs2_2024.json",
+   "bytes": 94750,
+   "sha256": "e03a43c622038004a956cb058a66c263541d164e5e5434545bf7117cd688e5ba",
+   "modified": "2026-12-06T15:37:00+00:00"
   },
   {
    "path": "data/raw/comtrade/CHE_hs2_2025.json",
    "bytes": 94754,
-   "sha256": "2eda38122d909da7bf03321a16c816fa1ff55cbbeb5eaa21848e4af90c293878",
-   "modified": "2026-12-06T16:11:08+00:00"
+   "sha256": "8e01a95a999a8a6ff21f1623ab3a91b11b63ff240fff2c0256203b04b3abc219",
+   "modified": "2026-12-06T15:45:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHE_partners_2024.json",
+   "bytes": 219678,
+   "sha256": "803d2efe93f1cfe5909c5d552f3aeeec4072e68d512edb901b85250df23df8f1",
+   "modified": "2026-12-06T15:43:19+00:00"
   },
   {
    "path": "data/raw/comtrade/CHE_partners_2025.json",
    "bytes": 222671,
    "sha256": "ecdf2f5afd538f6b460716c9b8fed4c84e84f2982627ae049db6a2178e0e9e78",
-   "modified": "2026-12-06T16:20:23+00:00"
+   "modified": "2026-12-06T15:50:49+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHL_hs2_2024.json",
+   "bytes": 93659,
+   "sha256": "e56e5a89cdaf77fd71805690b81a03cd84651c3e22c13b7effc27b0ec8f601cb",
+   "modified": "2026-12-06T15:37:05+00:00"
   },
   {
    "path": "data/raw/comtrade/CHL_hs2_2025.json",
    "bytes": 94636,
    "sha256": "dfbddbb683789fa17b9ccfc7f3deb22eae6f773418f7a3079c24adc027203488",
-   "modified": "2026-12-06T16:11:08+00:00"
+   "modified": "2026-12-06T15:45:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHL_partners_2024.json",
+   "bytes": 175763,
+   "sha256": "c60d126b81a23c050b0f9f6e9660ff666808a82e3c398be96018c59101885cc8",
+   "modified": "2026-12-06T15:43:19+00:00"
   },
   {
    "path": "data/raw/comtrade/CHL_partners_2025.json",
    "bytes": 174830,
    "sha256": "eb6a887e86d00c16a8b2d401d4824fa85dd77e11b541d6b17d6af4938967bbec",
-   "modified": "2026-12-06T16:20:23+00:00"
+   "modified": "2026-12-06T15:50:49+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHN_hs2_2024.json",
+   "bytes": 95620,
+   "sha256": "802674e5d1c82d75c74c40528c50439653c80f387bb0c0ee3e25470abb6a9de1",
+   "modified": "2026-12-06T15:37:05+00:00"
   },
   {
    "path": "data/raw/comtrade/CHN_hs2_2025.json",
    "bytes": 95641,
    "sha256": "455416cb424fdcb1463c45ede1505236598044d621a336a38b46e46830804282",
-   "modified": "2026-12-06T16:11:08+00:00"
+   "modified": "2026-12-06T15:45:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CHN_partners_2024.json",
+   "bytes": 213665,
+   "sha256": "4b19730c3353d054d614e882f204cbd661ca856671f34132f75597a9d1a85603",
+   "modified": "2026-12-06T15:43:42+00:00"
   },
   {
    "path": "data/raw/comtrade/CHN_partners_2025.json",
    "bytes": 236290,
    "sha256": "09e44963dab12131689b83e564a88f5ddc6d99683c72c8a588e9fd10ba03e4a5",
-   "modified": "2026-12-06T16:20:26+00:00"
+   "modified": "2026-12-06T15:50:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CIV_hs2_2024.json",
+   "bytes": 94442,
+   "sha256": "1651a4e2f1981e8d178b27ab4b198f873167df7047ce8c5fa5c8b0fd281460cc",
+   "modified": "2026-12-06T15:37:05+00:00"
   },
   {
    "path": "data/raw/comtrade/CIV_hs2_2025.json",
    "bytes": 93464,
    "sha256": "f886030e32431540ff813ff0a761f554dac83a3e96b250a1820dd45a8cec41ae",
-   "modified": "2026-12-06T16:11:08+00:00"
+   "modified": "2026-12-06T15:45:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CIV_partners_2024.json",
+   "bytes": 137504,
+   "sha256": "579e652fe1fb563f1148eeb6bdd365b0f7aa3b21a8f47e6ba96728e245d18a01",
+   "modified": "2026-12-06T15:43:42+00:00"
   },
   {
    "path": "data/raw/comtrade/CIV_partners_2025.json",
    "bytes": 147401,
    "sha256": "e814ee434aea7f62c1f828802c5bd102a9d33de677f0b64d3617ee21470c64c3",
-   "modified": "2026-12-06T16:20:26+00:00"
+   "modified": "2026-12-06T15:50:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CMR_hs2_2023.json",
+   "bytes": 83520,
+   "sha256": "1ad0ce41a45af56c36d4e48e48ef9f83400bde36e1257b76de703ac193c61b73",
+   "modified": "2026-12-06T16:09:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CMR_partners_2023.json",
+   "bytes": 128327,
+   "sha256": "d478ae023c903bc60bd53d41fcfa07d672b1a6dbeefcb0695194868380b772c4",
+   "modified": "2026-12-06T16:10:22+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/COD_hs2_2024.json",
+   "bytes": 77585,
+   "sha256": "e679ced507bb36208a18900141bf2e68206aac5b91f10210ed74c79fb22f852d",
+   "modified": "2026-12-06T15:37:05+00:00"
   },
   {
    "path": "data/raw/comtrade/COD_hs2_2025.json",
    "bytes": 73637,
    "sha256": "322148ddf085702f939a4453a94fa7f83bac1e59063f2f756733469c74b96064",
-   "modified": "2026-12-06T16:11:08+00:00"
+   "modified": "2026-12-06T15:45:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/COD_partners_2024.json",
+   "bytes": 113512,
+   "sha256": "00b8db319b274a544e858025fad02c53849bdfbe10874fb40ccd9108f90f1a26",
+   "modified": "2026-12-06T15:44:06+00:00"
   },
   {
    "path": "data/raw/comtrade/COD_partners_2025.json",
    "bytes": 112493,
    "sha256": "b99a7ff26569e508e09977ad5643ab34a3f0394ab7f15c415654eeeeedca374f",
-   "modified": "2026-12-06T16:20:48+00:00"
+   "modified": "2026-12-06T15:50:56+00:00"
   },
   {
    "path": "data/raw/comtrade/COG_hs2_2024.json",
    "bytes": 86394,
    "sha256": "5c6cb700d58226086e6eb21708bc9df9f73f101e5cce6bffe0d9140dffa9639f",
-   "modified": "2026-12-06T16:39:48+00:00"
+   "modified": "2026-12-06T15:37:05+00:00"
   },
   {
    "path": "data/raw/comtrade/COG_partners_2024.json",
    "bytes": 97723,
    "sha256": "019a81a2b59e225f14aa1b3b38b7be55271b92c7e35ac1e05051bc471ba7f4e0",
-   "modified": "2026-12-06T16:41:36+00:00"
+   "modified": "2026-12-06T15:44:06+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/COL_hs2_2024.json",
+   "bytes": 95424,
+   "sha256": "3fdbe43b3c4fea238c0483dbd93523878a85f99b9b9224475150b9ec2eb02066",
+   "modified": "2026-12-06T15:37:08+00:00"
   },
   {
    "path": "data/raw/comtrade/COL_hs2_2025.json",
    "bytes": 95442,
    "sha256": "fb66965c6cd8f3265e54b6d58538d39a4c0123dd837b33e35d06f2a26bb2b7fe",
-   "modified": "2026-12-06T16:11:31+00:00"
+   "modified": "2026-12-06T15:45:43+00:00"
   },
   {
    "path": "data/raw/comtrade/COL_partners_2025.json",
    "bytes": 154061,
    "sha256": "015b065e788b52cdde7038a1340359c311aed2938562addfbcb65a2c0c152913",
-   "modified": "2026-12-06T16:20:48+00:00"
+   "modified": "2026-12-06T15:50:56+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/COM_hs2_2024.json",
+   "bytes": 47946,
+   "sha256": "6637f4678a9738687d47fe9c842372858509c5fac890ab73a5977e04c2217066",
+   "modified": "2026-12-06T15:37:08+00:00"
   },
   {
    "path": "data/raw/comtrade/COM_hs2_2025.json",
    "bytes": 40135,
    "sha256": "0cec752b3881f8cc0cda72cb47ce84dceada2a9ec89eacb4186ebfa8e34353e9",
-   "modified": "2026-12-06T16:11:31+00:00"
+   "modified": "2026-12-06T15:45:43+00:00"
   },
   {
    "path": "data/raw/comtrade/COM_partners_2025.json",
    "bytes": 34489,
    "sha256": "114de9df9e61a3d924cd4f1f87a05eebedf9058f94a766906b462133dd1b9404",
-   "modified": "2026-12-06T16:21:10+00:00"
+   "modified": "2026-12-06T15:51:19+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CPV_hs2_2024.json",
+   "bytes": 9832,
+   "sha256": "d96769e4197651a4b7b4e3f1c08a48304e09c6be90ff5759519afdae840145b9",
+   "modified": "2026-12-06T15:37:08+00:00"
   },
   {
    "path": "data/raw/comtrade/CPV_hs2_2025.json",
    "bytes": 9826,
    "sha256": "d049b639078b9d7a18d9bf8727cb3ce39abc8bfdbf08caf90f72dffc457b12ea",
-   "modified": "2026-12-06T16:11:31+00:00"
+   "modified": "2026-12-06T15:45:43+00:00"
   },
   {
    "path": "data/raw/comtrade/CPV_partners_2025.json",
    "bytes": 8897,
    "sha256": "cc8d6ef062d8d81fd053344b2a23492dcd60ca49c27ad6b4fe52980cd77d3e42",
-   "modified": "2026-12-06T16:21:10+00:00"
+   "modified": "2026-12-06T15:51:19+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CRI_hs2_2024.json",
+   "bytes": 92449,
+   "sha256": "f4604a4a65b285bd73b4ea9f78d621e7d6ea9b56b912cc65f18d7ccdb47ec524",
+   "modified": "2026-12-06T15:37:08+00:00"
   },
   {
    "path": "data/raw/comtrade/CRI_hs2_2025.json",
    "bytes": 93395,
    "sha256": "df50e456f74b811bc688ea586f3b0196308f18e3524b38df516daa2e0a7fb8f8",
-   "modified": "2026-12-06T16:11:31+00:00"
+   "modified": "2026-12-06T15:45:43+00:00"
   },
   {
    "path": "data/raw/comtrade/CRI_partners_2025.json",
    "bytes": 155780,
    "sha256": "d8934a62b9c497dd0645746675723bab8ce6d44f0c815bbc6e0071455fa3a5ac",
-   "modified": "2026-12-06T16:21:31+00:00"
+   "modified": "2026-12-06T15:51:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CUB_hs2_2022.json",
+   "bytes": 70501,
+   "sha256": "d0a6b7a701f6be4627205373df608f2c46ec75d2d3c6b214b7edb9e35e942dac",
+   "modified": "2026-12-06T16:12:40+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CUB_partners_2022.json",
+   "bytes": 87711,
+   "sha256": "62c4d658e47e1a38e08bea2d7b684e402d4142aa47a0daeaca1a5f61a0796871",
+   "modified": "2026-12-06T16:12:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CYP_hs2_2024.json",
+   "bytes": 91402,
+   "sha256": "d91017fc1b4abf326fd2977df3242615f57bbc63848ae7611f11212c312d731a",
+   "modified": "2026-12-06T15:37:08+00:00"
   },
   {
    "path": "data/raw/comtrade/CYP_hs2_2025.json",
    "bytes": 92400,
-   "sha256": "d0f2c45a5c3e54102558e7cd2c486b4a17eeed52653607fb2f99060985c421d3",
-   "modified": "2026-12-06T16:11:31+00:00"
+   "sha256": "569a8be211959f22dbaead922ddf55f992f18198170b1972ef0efe2abdde9e51",
+   "modified": "2026-12-06T15:45:43+00:00"
   },
   {
    "path": "data/raw/comtrade/CYP_partners_2025.json",
    "bytes": 190663,
    "sha256": "6788dd7220fbafe3e92b5ddd06076f6d590dfbeb0f815e0325162308a8a99e17",
-   "modified": "2026-12-06T16:21:31+00:00"
+   "modified": "2026-12-06T15:51:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/CZE_hs2_2024.json",
+   "bytes": 95398,
+   "sha256": "d14035a9bab13a64624f9d64df8cea3fd36af86b9f42851b8f2127c733f97223",
+   "modified": "2026-12-06T15:37:34+00:00"
   },
   {
    "path": "data/raw/comtrade/CZE_hs2_2025.json",
    "bytes": 95400,
-   "sha256": "3fa847f59949caca2e70748a00d18bacc30e3e4c352b960e7167aebf51eca5ba",
-   "modified": "2026-12-06T16:11:56+00:00"
+   "sha256": "52614e202ed0e393d40efab82530e2d5e35bee8654febb2dc2821380e3b0b63d",
+   "modified": "2026-12-06T15:45:47+00:00"
   },
   {
    "path": "data/raw/comtrade/CZE_partners_2025.json",
    "bytes": 207929,
    "sha256": "d1650c4a92148dcb18ad6c4dc14386131d763c6c456f844d944b4a4364440cb2",
-   "modified": "2026-12-06T16:21:55+00:00"
+   "modified": "2026-12-06T15:52:06+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DEU_hs2_2024.json",
+   "bytes": 95931,
+   "sha256": "43211a27273a94d36bfee697081f9df4743dc8c252716e1639f74c76fe205f9c",
+   "modified": "2026-12-06T15:37:34+00:00"
   },
   {
    "path": "data/raw/comtrade/DEU_hs2_2025.json",
    "bytes": 95934,
-   "sha256": "b5540bf132c74d443df13b77bf38b06113054accd32f51a9cf1f645e5f2ca737",
-   "modified": "2026-12-06T16:11:56+00:00"
+   "sha256": "cbb633c54c851f167bea028788bbba00da01103e1b6f615f4d9b9d55dfe4e4b6",
+   "modified": "2026-12-06T15:45:47+00:00"
   },
   {
    "path": "data/raw/comtrade/DEU_partners_2025.json",
    "bytes": 226990,
    "sha256": "bd5015511304ada9f9cdc0ff89f41775086ca9a7b38e19d8742c74d22de8dfe4",
-   "modified": "2026-12-06T16:21:55+00:00"
+   "modified": "2026-12-06T15:52:06+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DJI_hs2_2023.json",
+   "bytes": 84640,
+   "sha256": "562783b96fb26fd6d155d5feda74e97112e1f3f0d3771b4cdbc44ddac1fd7135",
+   "modified": "2026-12-06T16:09:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DJI_partners_2023.json",
+   "bytes": 100548,
+   "sha256": "1298e2decb09afc53a208c87e2ce3499296410b05d2b08bc88740045d6d65aaa",
+   "modified": "2026-12-06T16:10:22+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DMA_hs2_2023.json",
+   "bytes": 65583,
+   "sha256": "f2e9381ed07dd686cfd5c45046db445fd01c6e15e2e6259036a980638f7e7b71",
+   "modified": "2026-12-06T16:09:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DMA_partners_2023.json",
+   "bytes": 41354,
+   "sha256": "cde61147f214f1d03e5695e2b4a1a1340edbb68e8c1519d6c811c380f40d015b",
+   "modified": "2026-12-06T16:10:46+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DNK_hs2_2024.json",
+   "bytes": 95748,
+   "sha256": "b36f0b0829c943f7a0559661b99decbf737053045b282c8522edd2e5a859e1ae",
+   "modified": "2026-12-06T15:37:34+00:00"
   },
   {
    "path": "data/raw/comtrade/DNK_hs2_2025.json",
    "bytes": 95748,
    "sha256": "d2da59da44dbbfda6be4d0c35cb45768689e69a9c43a23908cdf023b1e5f41ae",
-   "modified": "2026-12-06T16:11:56+00:00"
+   "modified": "2026-12-06T15:45:47+00:00"
   },
   {
    "path": "data/raw/comtrade/DNK_partners_2025.json",
    "bytes": 228616,
    "sha256": "72dfd214dca1afed2076bfb321b0e53a077607977ba098d58bca10b7352de75c",
-   "modified": "2026-12-06T16:22:16+00:00"
+   "modified": "2026-12-06T15:52:09+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/DOM_hs2_2024.json",
+   "bytes": 92562,
+   "sha256": "6000e5804e32b271ee4e0d5184504e405352077c9911ee17323ca154d49a4d98",
+   "modified": "2026-12-06T15:37:34+00:00"
   },
   {
    "path": "data/raw/comtrade/DOM_hs2_2025.json",
    "bytes": 93524,
-   "sha256": "bdaa18ac9c34a55f189421185cbfe7aafc95004a2508f4bb7f20b62a209ef7f6",
-   "modified": "2026-12-06T16:11:56+00:00"
+   "sha256": "3726c0082e8a6c5636ea4982010d1798d0abff968dfc598c7a4bf18c0398c959",
+   "modified": "2026-12-06T15:45:47+00:00"
   },
   {
    "path": "data/raw/comtrade/DOM_partners_2025.json",
    "bytes": 151070,
    "sha256": "774d046bf706400d3fe10c53173ab2974adfa4e1d1cda64fb8475613084ab80a",
-   "modified": "2026-12-06T16:22:16+00:00"
+   "modified": "2026-12-06T15:52:09+00:00"
   },
   {
    "path": "data/raw/comtrade/DZA_hs2_2024.json",
    "bytes": 86354,
    "sha256": "3b4639c2688669a3b2c2e38cc1ea84d26a2f446fd8b43e1b230749706cb943f3",
-   "modified": "2026-12-06T16:39:48+00:00"
+   "modified": "2026-12-06T15:37:34+00:00"
   },
   {
    "path": "data/raw/comtrade/DZA_partners_2024.json",
    "bytes": 134242,
    "sha256": "f2be6a8e9249606f96a451f2eadd0d6e952cc62ab9fa9f75ca6693b68799ed2c",
-   "modified": "2026-12-06T16:41:58+00:00"
+   "modified": "2026-12-06T16:07:10+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ECU_hs2_2024.json",
+   "bytes": 94421,
+   "sha256": "bda069cc2909eaefee17c6c905d5b4d0c3d93decb39fc9a292eab6646b1717bf",
+   "modified": "2026-12-06T15:37:46+00:00"
   },
   {
    "path": "data/raw/comtrade/ECU_hs2_2025.json",
    "bytes": 93480,
-   "sha256": "6c33d190e2ee3866ee2556e55e5f3d24ac0975471065614a1c4b391ac53251f0",
-   "modified": "2026-12-06T16:11:56+00:00"
+   "sha256": "1b4eff71cffd3de3c0537cc34eee4fac084f37ca13dbe9c72e9f11bce88d413c",
+   "modified": "2026-12-06T15:45:47+00:00"
   },
   {
    "path": "data/raw/comtrade/ECU_partners_2025.json",
    "bytes": 157014,
    "sha256": "c103e1fe48a661e1d8422642402314945649fd515dcc4db52947746dbf0daadc",
-   "modified": "2026-12-06T16:22:38+00:00"
+   "modified": "2026-12-06T15:52:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/EGY_hs2_2024.json",
+   "bytes": 94658,
+   "sha256": "0c8fca3a3383ebbc4760fae70aeb280a34a53d45cac4fd86e7443a1fd04e054c",
+   "modified": "2026-12-06T15:37:46+00:00"
   },
   {
    "path": "data/raw/comtrade/EGY_hs2_2025.json",
    "bytes": 94685,
    "sha256": "3f2f60e1f10c1f05c9678edf0830be9d7271c625592577837b1e87b423aa806b",
-   "modified": "2026-12-06T16:11:59+00:00"
+   "modified": "2026-12-06T15:45:54+00:00"
   },
   {
    "path": "data/raw/comtrade/EGY_partners_2025.json",
    "bytes": 180036,
    "sha256": "7013d11a8e1cd97c6fbb3c2277a7f9d6f1f6a3c150f4f20252d1a628bd3b3bf2",
-   "modified": "2026-12-06T16:22:38+00:00"
+   "modified": "2026-12-06T15:52:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ESP_hs2_2024.json",
+   "bytes": 95904,
+   "sha256": "c02eab31b62915b430ebf479a9fc0a84334490340cb3dfcac637119438d0d7f3",
+   "modified": "2026-12-06T15:37:46+00:00"
   },
   {
    "path": "data/raw/comtrade/ESP_hs2_2025.json",
    "bytes": 95890,
-   "sha256": "e4ea2255981ef8f77f699385b0d7d29a03bbd96ff83eb8c2a6a4be1cfa4c908a",
-   "modified": "2026-12-06T16:11:59+00:00"
+   "sha256": "2e164828cab25056a159e738531a1b75b9e9155de2e09312e46d4bde67a3d827",
+   "modified": "2026-12-06T15:45:54+00:00"
   },
   {
    "path": "data/raw/comtrade/ESP_partners_2025.json",
    "bytes": 228792,
    "sha256": "fba597523f8cb9068d20e9a309672b1784c5aecc76fce068c6c14bfcfe49764c",
-   "modified": "2026-12-06T16:22:59+00:00"
+   "modified": "2026-12-06T15:52:57+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/EST_hs2_2024.json",
+   "bytes": 95420,
+   "sha256": "ef9b3e528c4139cfed98d83fa5c23766961fb813493ab6823ecca4e7c6d5930b",
+   "modified": "2026-12-06T15:37:46+00:00"
   },
   {
    "path": "data/raw/comtrade/EST_hs2_2025.json",
    "bytes": 95441,
-   "sha256": "b249f1e63857c40d6292c09020f9109175f890871135227cc8411a2728426b93",
-   "modified": "2026-12-06T16:11:59+00:00"
+   "sha256": "f1c4af359a427e04d9d492858afcb20d8525301431f6f8e13eeda9e080618162",
+   "modified": "2026-12-06T15:45:54+00:00"
   },
   {
    "path": "data/raw/comtrade/EST_partners_2025.json",
    "bytes": 193305,
    "sha256": "41e34fe0fe00234c2eaa85841a7f08e37530112a8d9be9c2b76c1f2e83102bd8",
-   "modified": "2026-12-06T16:22:59+00:00"
+   "modified": "2026-12-06T15:52:57+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ETH_hs2_2023.json",
+   "bytes": 88431,
+   "sha256": "86eadb4c5e80d2ea61c0edd01d6dae1a2d6aff49ab6847edbb92a62bb8927514",
+   "modified": "2026-12-06T16:09:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ETH_partners_2023.json",
+   "bytes": 140184,
+   "sha256": "0d2a2ce8d3766bc23a86d1ca555957564df1afde0618e99c280dfbd8c9e4cdef",
+   "modified": "2026-12-06T16:10:46+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/FIN_hs2_2024.json",
+   "bytes": 95631,
+   "sha256": "34c61a731ad2cfcab964af4f4af9492474e89b9b96484e3ea8ea71f95c10eeee",
+   "modified": "2026-12-06T15:37:46+00:00"
   },
   {
    "path": "data/raw/comtrade/FIN_hs2_2025.json",
    "bytes": 95656,
-   "sha256": "fc05a487fd087c87de7a3312d60f096dfe5b751e182cf9b64b7a55c127b348eb",
-   "modified": "2026-12-06T16:11:59+00:00"
+   "sha256": "d808818d7b4c5494febb11674d2728d4f9b6da0f0fd69ee6d087da29348194f8",
+   "modified": "2026-12-06T15:45:54+00:00"
   },
   {
    "path": "data/raw/comtrade/FIN_partners_2025.json",
    "bytes": 209623,
    "sha256": "8184b7a94416eae6be4cd0555d8db45c0ef5e78629b0f5dde279ca5b3880cb8a",
-   "modified": "2026-12-06T16:23:21+00:00"
+   "modified": "2026-12-06T15:53:21+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/FJI_hs2_2024.json",
+   "bytes": 91345,
+   "sha256": "79a21c5aa8b2763de790c3bd7c4e6293555b8e51ac9c6620ae6ed42851589c3a",
+   "modified": "2026-12-06T15:37:50+00:00"
   },
   {
    "path": "data/raw/comtrade/FJI_hs2_2025.json",
    "bytes": 89410,
    "sha256": "1ca656af0d149a73b597c53e5af39ecf415c2518f2a0d4cfedab8c11ebf7e0df",
-   "modified": "2026-12-06T16:11:59+00:00"
+   "modified": "2026-12-06T15:45:54+00:00"
   },
   {
    "path": "data/raw/comtrade/FJI_partners_2025.json",
    "bytes": 110452,
    "sha256": "6bf4d1613dc4529100cfdfffee3f6f728d471d62f7278d93ec215fed56e30925",
-   "modified": "2026-12-06T16:23:21+00:00"
+   "modified": "2026-12-06T15:53:21+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/FRA_hs2_2024.json",
+   "bytes": 95914,
+   "sha256": "8ba2107cc135eab60cfef86acf047d3f3b24e82355824b98d412fabe3c614b06",
+   "modified": "2026-12-06T15:37:50+00:00"
   },
   {
    "path": "data/raw/comtrade/FRA_hs2_2025.json",
    "bytes": 95940,
-   "sha256": "a0035c2e596a21c415bf934eecab5e5cd8e70563a3d199e4e40eb795c2eac861",
-   "modified": "2026-12-06T16:12:01+00:00"
+   "sha256": "05d74361020aaabe590dcc2791638c733be952ddfcb3423dd0429fd66eb8c785",
+   "modified": "2026-12-06T15:46:00+00:00"
   },
   {
    "path": "data/raw/comtrade/FRA_partners_2025.json",
    "bytes": 224903,
    "sha256": "ab0f6d215c919bf807a685d7fd84513f82bc16220fa2feebd43d31810275eb02",
-   "modified": "2026-12-06T16:23:43+00:00"
+   "modified": "2026-12-06T15:53:45+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GAB_hs2_2023.json",
+   "bytes": 82439,
+   "sha256": "a13c92014a9872b51631563102911ae238bb192fc31bb27b7665fe0f4a745e96",
+   "modified": "2026-12-06T16:09:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GAB_partners_2023.json",
+   "bytes": 132395,
+   "sha256": "47a4e10f2c84006618d7441200ffafdc7537bb837b43ab8e7cc6e9155deecca6",
+   "modified": "2026-12-06T16:11:10+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GBR_hs2_2024.json",
+   "bytes": 95869,
+   "sha256": "cdd36f81ba24202be09e1c0574caa46aca62755021c08ad565bbfd9e0ee5dd2b",
+   "modified": "2026-12-06T15:37:50+00:00"
   },
   {
    "path": "data/raw/comtrade/GBR_hs2_2025.json",
    "bytes": 95886,
-   "sha256": "905ca6206c4f9c7a77ed2c8d98977ab3c141a65aabfad56cbfb725bfe620c9d8",
-   "modified": "2026-12-06T16:12:01+00:00"
+   "sha256": "7f03c9a2a22673a5a63aac0054b9fadb62789cf6250d3c4161aaddf02b18a8bd",
+   "modified": "2026-12-06T15:46:00+00:00"
   },
   {
    "path": "data/raw/comtrade/GBR_partners_2025.json",
    "bytes": 231794,
    "sha256": "938272293f359af7afbd7ec342d9f91be00eecdb7ac1a38cacfd421fbbd2473c",
-   "modified": "2026-12-06T16:23:43+00:00"
+   "modified": "2026-12-06T15:53:46+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GEO_hs2_2024.json",
+   "bytes": 94482,
+   "sha256": "4ed626eb947fa52de00861413d1a4da070f8d6ecb9f6c5fc9a6338346282cf02",
+   "modified": "2026-12-06T15:37:50+00:00"
   },
   {
    "path": "data/raw/comtrade/GEO_hs2_2025.json",
    "bytes": 92540,
    "sha256": "ff0ed37d745e18eecf9493e4b827b59da4aaa4fe2f52f8cdf0e77d5846e0271d",
-   "modified": "2026-12-06T16:12:01+00:00"
+   "modified": "2026-12-06T15:46:00+00:00"
   },
   {
    "path": "data/raw/comtrade/GEO_partners_2025.json",
    "bytes": 135201,
    "sha256": "f810a26189de9d22c7cdfc7a6ea6eebddb28ff6c7bfbc8062d3c07803d13ebfa",
-   "modified": "2026-12-06T16:24:04+00:00"
+   "modified": "2026-12-06T15:54:09+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GHA_hs2_2024.json",
+   "bytes": 93463,
+   "sha256": "112151cbbdc9282453a4eb7ad3512fbc18fdd567e3024be54b9fec14d7038a77",
+   "modified": "2026-12-06T15:37:50+00:00"
   },
   {
    "path": "data/raw/comtrade/GHA_hs2_2025.json",
    "bytes": 93506,
-   "sha256": "de36d7ae771dab07baee369676b24fd9c4941e62ea82eb930c938a7ae5c50aee",
-   "modified": "2026-12-06T16:12:01+00:00"
+   "sha256": "6404495cc7560a38a76eba4ca3429c97096e279b71b320288fbfeba675bb71a5",
+   "modified": "2026-12-06T15:46:00+00:00"
   },
   {
    "path": "data/raw/comtrade/GHA_partners_2025.json",
    "bytes": 159004,
    "sha256": "5d64a9b10068f63250983b695a5f85393c2cf227494f95b2bfe42e3798d09f14",
-   "modified": "2026-12-06T16:24:04+00:00"
+   "modified": "2026-12-06T15:54:09+00:00"
   },
   {
    "path": "data/raw/comtrade/GMB_hs2_2024.json",
    "bytes": 58779,
    "sha256": "62802d408152c1d38d401042bebcebaeff7a69b98ea34ac14646c099ba73c0e2",
-   "modified": "2026-12-06T16:39:48+00:00"
+   "modified": "2026-12-06T15:37:54+00:00"
   },
   {
    "path": "data/raw/comtrade/GMB_partners_2024.json",
    "bytes": 40413,
    "sha256": "78f9d5278029b2d4ae95ca864e30503dbb200439aa51456a84f213da434fa0d3",
-   "modified": "2026-12-06T16:41:58+00:00"
+   "modified": "2026-12-06T16:07:10+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GRC_hs2_2024.json",
+   "bytes": 95688,
+   "sha256": "4b2e0d1238357ed8cfa85f21d9c2c1ba67a45ebf7e3870db7badeb938ca935d1",
+   "modified": "2026-12-06T15:37:54+00:00"
   },
   {
    "path": "data/raw/comtrade/GRC_hs2_2025.json",
    "bytes": 95712,
    "sha256": "982054f10226c08046e146161018075117324e340afb236f0196fc7fee6fa791",
-   "modified": "2026-12-06T16:12:01+00:00"
+   "modified": "2026-12-06T15:46:00+00:00"
   },
   {
    "path": "data/raw/comtrade/GRC_partners_2025.json",
    "bytes": 216654,
    "sha256": "ca0d3bb92d9ea7d9677f2382cec06a221afb8eae7dba3cc55b396e5c3a4a2af9",
-   "modified": "2026-12-06T16:24:26+00:00"
+   "modified": "2026-12-06T15:54:33+00:00"
   },
   {
    "path": "data/raw/comtrade/GRD_hs2_2024.json",
    "bytes": 76380,
    "sha256": "cb122e1a5c8c171bdb4647ce811aae618c08aa7e05ab77879310148ef0e6121d",
-   "modified": "2026-12-06T16:39:48+00:00"
+   "modified": "2026-12-06T15:37:54+00:00"
   },
   {
    "path": "data/raw/comtrade/GRD_partners_2024.json",
    "bytes": 42349,
    "sha256": "dc4eecfb477cdbd6aa7fadf4ac483d24b93844dcef1970cf9893dd267356282a",
-   "modified": "2026-12-06T16:42:20+00:00"
+   "modified": "2026-12-06T16:07:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GTM_hs2_2024.json",
+   "bytes": 94216,
+   "sha256": "6260ae4e16f7e575796b8095445137772f418b4fbfa90e18f5d22ec2b8ccef13",
+   "modified": "2026-12-06T15:37:54+00:00"
   },
   {
    "path": "data/raw/comtrade/GTM_hs2_2025.json",
    "bytes": 95209,
    "sha256": "5471fb3c360546517e0da42201730ab2b2829360e223601002ed86932b1c0ccb",
-   "modified": "2026-12-06T16:12:31+00:00"
+   "modified": "2026-12-06T15:46:04+00:00"
   },
   {
    "path": "data/raw/comtrade/GTM_partners_2025.json",
    "bytes": 139842,
    "sha256": "52342be4648e38ca398bcfe0a5cf1376b95e46f20b78ed8ddef2b049103e2e31",
-   "modified": "2026-12-06T16:24:26+00:00"
+   "modified": "2026-12-06T15:54:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/GUY_hs2_2024.json",
+   "bytes": 90261,
+   "sha256": "237fc7e1fb066f83afc856fef167bc457de3963491da622577ba63ac6b14eeb5",
+   "modified": "2026-12-06T15:37:54+00:00"
   },
   {
    "path": "data/raw/comtrade/GUY_hs2_2025.json",
    "bytes": 85393,
    "sha256": "c2d11336ccae588eb4f6ad59dd49035a142c31f7b1e933b3dcd80c8a60df42a7",
-   "modified": "2026-12-06T16:12:31+00:00"
+   "modified": "2026-12-06T15:46:04+00:00"
   },
   {
    "path": "data/raw/comtrade/GUY_partners_2025.json",
    "bytes": 120445,
    "sha256": "2d2dcd31cf8c19ad92421fff4d0f2f9128d5a1c257f5a7d959b4e8a898e91552",
-   "modified": "2026-12-06T16:24:48+00:00"
+   "modified": "2026-12-06T15:54:57+00:00"
   },
   {
    "path": "data/raw/comtrade/HND_hs2_2024.json",
    "bytes": 92255,
    "sha256": "1cc2028e65dc1f484f4d6d0194b03ade6da558e1274488dd4b008537985396ae",
-   "modified": "2026-12-06T16:39:48+00:00"
+   "modified": "2026-12-06T15:37:57+00:00"
   },
   {
    "path": "data/raw/comtrade/HND_partners_2024.json",
    "bytes": 104522,
    "sha256": "1a2eca75e7ced5412775318c6c42f60bf1974b047a6b9b1bb7748e1717c58212",
-   "modified": "2026-12-06T16:42:20+00:00"
+   "modified": "2026-12-06T16:07:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/HRV_hs2_2024.json",
+   "bytes": 95292,
+   "sha256": "a57c0d22373775136209ec363dd617fcb26d3fb901457b1da5e61dd5e24ff593",
+   "modified": "2026-12-06T15:37:57+00:00"
   },
   {
    "path": "data/raw/comtrade/HRV_hs2_2025.json",
    "bytes": 95304,
    "sha256": "0de0d9b1cb82b085b5accb18ee3ab0237c979f8cb5a308fc8b9d37077baadb8a",
-   "modified": "2026-12-06T16:12:31+00:00"
+   "modified": "2026-12-06T15:46:04+00:00"
   },
   {
    "path": "data/raw/comtrade/HRV_partners_2025.json",
    "bytes": 185114,
    "sha256": "e40a210ec0b7b16b8301e82f0fd0084f60bfe625c8b8590040a627320c7616ec",
-   "modified": "2026-12-06T16:24:48+00:00"
+   "modified": "2026-12-06T15:54:57+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/HUN_hs2_2024.json",
+   "bytes": 95711,
+   "sha256": "1617b91873cc9b18e25cfe4ebb5e5d451e6852aaae23be6b2412b62219307af7",
+   "modified": "2026-12-06T15:37:57+00:00"
   },
   {
    "path": "data/raw/comtrade/HUN_hs2_2025.json",
    "bytes": 95707,
-   "sha256": "dc5a1c300386d8d4f3bcb900d6b5f81a7a3d9a8c29e30f04773d6076dbcf3ce3",
-   "modified": "2026-12-06T16:12:31+00:00"
+   "sha256": "ddff5f7e50fdda2c4c97929bbe1222f3da38cb1ad075acfc6954ae6b166ab3f6",
+   "modified": "2026-12-06T15:46:04+00:00"
   },
   {
    "path": "data/raw/comtrade/HUN_partners_2025.json",
    "bytes": 202664,
    "sha256": "690d2e05cdd7ea9a64995700fe197e2326b556ef2049b5a73ada74d73ca304fd",
-   "modified": "2026-12-06T16:25:11+00:00"
+   "modified": "2026-12-06T15:55:21+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/IDN_hs2_2024.json",
+   "bytes": 95799,
+   "sha256": "1ea1513b61c6eadaca0de5a0a3be2ceb415a31fb6a142a75394461d3e0305683",
+   "modified": "2026-12-06T15:37:57+00:00"
   },
   {
    "path": "data/raw/comtrade/IDN_hs2_2025.json",
    "bytes": 95802,
    "sha256": "b27121307b9b0f92ef9aef3544844e0e35ebde8f369ac65aa278c535b94863ac",
-   "modified": "2026-12-06T16:12:31+00:00"
+   "modified": "2026-12-06T15:46:04+00:00"
   },
   {
    "path": "data/raw/comtrade/IDN_partners_2025.json",
    "bytes": 218826,
    "sha256": "60ff528425a7894788d289ef0c2cce6a4c07a5277c38993c570233f5144d30bf",
-   "modified": "2026-12-06T16:25:11+00:00"
+   "modified": "2026-12-06T15:55:21+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/IND_hs2_2024.json",
+   "bytes": 95876,
+   "sha256": "6ceeb8183f1c3c2d34f3d96fad1af9a31a451b2538064b2e3056d48c98a9504a",
+   "modified": "2026-12-06T15:37:57+00:00"
   },
   {
    "path": "data/raw/comtrade/IND_hs2_2025.json",
    "bytes": 95859,
-   "sha256": "cc4afc6802348575f1697e1c823c9e369a703c729a9c84ee0f8630c2e6a4cef6",
-   "modified": "2026-12-06T16:12:32+00:00"
+   "sha256": "4dafb3557bfaeb31f826392f5e5df54b07841871f3fb17c886323a2274240197",
+   "modified": "2026-12-06T15:46:08+00:00"
   },
   {
    "path": "data/raw/comtrade/IND_partners_2025.json",
    "bytes": 221934,
    "sha256": "1e9d1d6cd5f862e583301cfcb2a98e6541265542dcbecf9be983f8a5ab807b33",
-   "modified": "2026-12-06T16:25:34+00:00"
+   "modified": "2026-12-06T15:55:45+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/IRL_hs2_2024.json",
+   "bytes": 95632,
+   "sha256": "be0e5420fa48e7b9a88b7a4867fc0ecf3c8ecbd917d939a43f7e23444b9213db",
+   "modified": "2026-12-06T15:38:00+00:00"
   },
   {
    "path": "data/raw/comtrade/IRL_hs2_2025.json",
    "bytes": 94659,
    "sha256": "537fcae726db3c359fa18c20c3c27fd25c3b581968aa0aca26bb60d3a85e7878",
-   "modified": "2026-12-06T16:12:32+00:00"
+   "modified": "2026-12-06T15:46:08+00:00"
   },
   {
    "path": "data/raw/comtrade/IRL_partners_2025.json",
    "bytes": 212668,
    "sha256": "0c4a7c98dd21e54734a5e6ede94fe50d8fc4069c54d938a9b78eb0ae936a32f7",
-   "modified": "2026-12-06T16:25:34+00:00"
+   "modified": "2026-12-06T15:55:45+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/IRN_hs2_2023.json",
+   "bytes": 91342,
+   "sha256": "ee570434197b27f573872c5744004502b93932a4c8cb198ce7e80b9b37c26477",
+   "modified": "2026-12-06T16:09:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/IRN_partners_2023.json",
+   "bytes": 145842,
+   "sha256": "9c03bf17ec10e05ff9afad0867b118e544ffe57db6cf4ccea5245e0e8aa1608f",
+   "modified": "2026-12-06T16:11:10+00:00"
   },
   {
    "path": "data/raw/comtrade/IRQ_hs2_2024.json",
    "bytes": 49949,
    "sha256": "daf43f13a9f469d1cf1152da7c3ef4a4e8e3424a1ac23402cbad8094d0260a03",
-   "modified": "2026-12-06T16:40:10+00:00"
+   "modified": "2026-12-06T15:38:00+00:00"
   },
   {
    "path": "data/raw/comtrade/IRQ_partners_2024.json",
    "bytes": 37397,
    "sha256": "2a15a64f923b5923c4d727e0516ecfedcedcbdcd6ef91b60914f2b4632521341",
-   "modified": "2026-12-06T16:42:41+00:00"
+   "modified": "2026-12-06T16:07:56+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ISL_hs2_2024.json",
+   "bytes": 93302,
+   "sha256": "1f5478979d6cfc820a892d84a7528973d702d3788da4a7b2d34bcbfbb236a478",
+   "modified": "2026-12-06T15:38:00+00:00"
   },
   {
    "path": "data/raw/comtrade/ISL_hs2_2025.json",
    "bytes": 92312,
    "sha256": "0a2700dd7db870e87fee58168042f0ad8d941c8663a611a499531ed29aa9c435",
-   "modified": "2026-12-06T16:12:32+00:00"
+   "modified": "2026-12-06T15:46:08+00:00"
   },
   {
    "path": "data/raw/comtrade/ISL_partners_2025.json",
    "bytes": 131244,
    "sha256": "96d7c7cd7645e799f34994687b8f88b427cdb7d43aa2a641a107a09591e54d60",
-   "modified": "2026-12-06T16:25:55+00:00"
+   "modified": "2026-12-06T15:56:09+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ISR_hs2_2024.json",
+   "bytes": 95280,
+   "sha256": "d0d3fb00a3b543479459ca48b14e75d89460340110741582c18f8972f9d239a2",
+   "modified": "2026-12-06T15:38:00+00:00"
   },
   {
    "path": "data/raw/comtrade/ISR_hs2_2025.json",
    "bytes": 95319,
    "sha256": "e5fe20e230fb46ce4a69ec8164ac72bcb132f3bf1018c63bf79f66312d218411",
-   "modified": "2026-12-06T16:12:32+00:00"
+   "modified": "2026-12-06T15:46:08+00:00"
   },
   {
    "path": "data/raw/comtrade/ISR_partners_2025.json",
    "bytes": 179192,
    "sha256": "e8a9eed38da7a89c91902fa36bf5988197331f7588af49f08afc8ab823c95957",
-   "modified": "2026-12-06T16:25:55+00:00"
+   "modified": "2026-12-06T15:56:09+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ITA_hs2_2024.json",
+   "bytes": 95924,
+   "sha256": "86502f621531793abd8a174ead5c8aea1967be8d36900d76e44f273d84d4d57a",
+   "modified": "2026-12-06T15:38:00+00:00"
   },
   {
    "path": "data/raw/comtrade/ITA_hs2_2025.json",
    "bytes": 95920,
    "sha256": "16cd27e0ff380a99dc6a5756862515590779ca35742b688380c138ce5d006117",
-   "modified": "2026-12-06T16:12:32+00:00"
+   "modified": "2026-12-06T15:46:08+00:00"
   },
   {
    "path": "data/raw/comtrade/ITA_partners_2025.json",
    "bytes": 224018,
    "sha256": "1baec7372a6af8a88c68d5586ff38247dcc752843aab9b25c5e2e297c73da3c6",
-   "modified": "2026-12-06T16:26:17+00:00"
+   "modified": "2026-12-06T15:56:33+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/JAM_hs2_2024.json",
+   "bytes": 87076,
+   "sha256": "4848ec26f6481da649873a464658f8a9f2143762acf8b9fb765d2258936dad57",
+   "modified": "2026-12-06T15:38:04+00:00"
   },
   {
    "path": "data/raw/comtrade/JAM_hs2_2025.json",
    "bytes": 88350,
    "sha256": "bba9a9a0d828daaf5a8df1967dfb6a9f4506e934dfb10c2bf0a6215f3a0388fb",
-   "modified": "2026-12-06T16:12:54+00:00"
+   "modified": "2026-12-06T15:46:12+00:00"
   },
   {
    "path": "data/raw/comtrade/JAM_partners_2025.json",
    "bytes": 93738,
    "sha256": "a47eb967aae0e2ffd4565a621b38e1709db6e93a95e96d996823e25c162af55a",
-   "modified": "2026-12-06T16:26:17+00:00"
+   "modified": "2026-12-06T15:56:33+00:00"
   },
   {
    "path": "data/raw/comtrade/JOR_hs2_2024.json",
    "bytes": 93565,
    "sha256": "593e09620bea35f41f5ac0f527d46b402f39c161abdd2f01bda786719112291e",
-   "modified": "2026-12-06T16:40:10+00:00"
+   "modified": "2026-12-06T15:38:04+00:00"
   },
   {
    "path": "data/raw/comtrade/JOR_partners_2024.json",
    "bytes": 145322,
    "sha256": "eec8372d406de03dfa3ddbbcf9fe762dc3ec6744fb4c04e2ee4f839d3aa3ce7b",
-   "modified": "2026-12-06T16:42:41+00:00"
+   "modified": "2026-12-06T16:07:56+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/JPN_hs2_2024.json",
+   "bytes": 95803,
+   "sha256": "8cd14595a87a0386d95811b7d75e49163b4e9299488a6860fd56b3a16e0181fd",
+   "modified": "2026-12-06T15:38:04+00:00"
   },
   {
    "path": "data/raw/comtrade/JPN_hs2_2025.json",
    "bytes": 95834,
    "sha256": "4041ed80f7e6edca8c4e27b8af62116d6d10656dac76a44bfbaba308f8e7e54d",
-   "modified": "2026-12-06T16:12:54+00:00"
+   "modified": "2026-12-06T15:46:12+00:00"
   },
   {
    "path": "data/raw/comtrade/JPN_partners_2025.json",
    "bytes": 216975,
    "sha256": "29a74df01359fc87f2c1c61234ceb041081d75d7d9d41da818c47ba2171ea152",
-   "modified": "2026-12-06T16:26:40+00:00"
+   "modified": "2026-12-06T15:56:58+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KAZ_hs2_2024.json",
+   "bytes": 94435,
+   "sha256": "39310738772c223086141c9b44f322ebfbec6f5c5685b544deb561f67618f60c",
+   "modified": "2026-12-06T15:38:04+00:00"
   },
   {
    "path": "data/raw/comtrade/KAZ_hs2_2025.json",
    "bytes": 94462,
    "sha256": "9d3313357fdb6f34e8014ab029e156b3812f9dc5bba20157af7ad90c7ace990b",
-   "modified": "2026-12-06T16:12:54+00:00"
+   "modified": "2026-12-06T15:46:12+00:00"
   },
   {
    "path": "data/raw/comtrade/KAZ_partners_2025.json",
    "bytes": 127335,
    "sha256": "71764dff62232f07886ddebbff467ee2329fc53f3c3f4efcb3541ec8a9ceb68a",
-   "modified": "2026-12-06T16:26:40+00:00"
+   "modified": "2026-12-06T15:56:58+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KEN_hs2_2024.json",
+   "bytes": 94523,
+   "sha256": "0bc49329da657df0068757c3b5d1579af577625f1a3f38fb5e43911ef7518721",
+   "modified": "2026-12-06T15:38:04+00:00"
   },
   {
    "path": "data/raw/comtrade/KEN_hs2_2025.json",
    "bytes": 94522,
    "sha256": "3e1622ee4b930c82955ecd8ea359313da5b7148cfe79fc92a3d343be0c3bc801",
-   "modified": "2026-12-06T16:12:54+00:00"
+   "modified": "2026-12-06T15:46:12+00:00"
   },
   {
    "path": "data/raw/comtrade/KEN_partners_2025.json",
    "bytes": 181778,
    "sha256": "493902042f8a6b37f3ff2a886cea9a9510d3602fa6c85ddc251292565983e24c",
-   "modified": "2026-12-06T16:27:01+00:00"
+   "modified": "2026-12-06T15:57:01+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KGZ_hs2_2024.json",
+   "bytes": 89191,
+   "sha256": "97f0cc9a819d2bff5b4cdc5b82bd4f487f2d5ea3011466213746d4fa5b26bcb9",
+   "modified": "2026-12-06T15:38:07+00:00"
   },
   {
    "path": "data/raw/comtrade/KGZ_hs2_2025.json",
    "bytes": 92077,
    "sha256": "36ad5a25bc29aaec2e923b6a1ff24a81cd05bfcce80134aa33531e254e40b6b1",
-   "modified": "2026-12-06T16:12:54+00:00"
+   "modified": "2026-12-06T15:46:12+00:00"
   },
   {
    "path": "data/raw/comtrade/KGZ_partners_2025.json",
    "bytes": 108102,
    "sha256": "7de0a64154a9704328f5bcebc7fe7b0d8a8c45f5f97fd5c4b1071cea009803b6",
-   "modified": "2026-12-06T16:27:01+00:00"
+   "modified": "2026-12-06T15:57:01+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KHM_hs2_2024.json",
+   "bytes": 95323,
+   "sha256": "e3a56acf3c82c56f26000c454dcf8fca980bd7ea66ce975d7064d76b34643f8f",
+   "modified": "2026-12-06T15:38:07+00:00"
   },
   {
    "path": "data/raw/comtrade/KHM_hs2_2025.json",
    "bytes": 93415,
    "sha256": "ed924c7411e298f66d8758ca0dc84fff02a20567b49b6ac7c0cffc41dd224e87",
-   "modified": "2026-12-06T16:13:16+00:00"
+   "modified": "2026-12-06T15:46:15+00:00"
   },
   {
    "path": "data/raw/comtrade/KHM_partners_2025.json",
    "bytes": 158761,
    "sha256": "c4628ca87ec52ae6a0face080102612dc34de8aa16580b5e59fec25c2c0792b7",
-   "modified": "2026-12-06T16:27:23+00:00"
+   "modified": "2026-12-06T15:57:25+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KOR_hs2_2024.json",
+   "bytes": 94427,
+   "sha256": "6ac6cfca3ec3284802a32ca9b369aa0d30d10e8e24459cfc46df0e2e98f17af4",
+   "modified": "2026-12-06T15:38:07+00:00"
   },
   {
    "path": "data/raw/comtrade/KOR_hs2_2025.json",
    "bytes": 94425,
    "sha256": "1ff993e54e79edb61f0aa01a1e584889e8f065b5d4e28d3d796047133b205a89",
-   "modified": "2026-12-06T16:13:16+00:00"
+   "modified": "2026-12-06T15:46:15+00:00"
   },
   {
    "path": "data/raw/comtrade/KOR_partners_2025.json",
    "bytes": 220101,
    "sha256": "9fba2e2580859afa2fa6f8e3a158199d146cc2815011a488331b0acefd19bcc5",
-   "modified": "2026-12-06T16:27:23+00:00"
+   "modified": "2026-12-06T15:57:25+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/KWT_hs2_2024.json",
+   "bytes": 95096,
+   "sha256": "16d79a28c5441e9e7291fa156d5fd2669d5f16f7082d9ce6ffee713dd942dee0",
+   "modified": "2026-12-06T15:38:07+00:00"
   },
   {
    "path": "data/raw/comtrade/KWT_hs2_2025.json",
    "bytes": 95472,
    "sha256": "894bd706bbed394e4bf4f7d4d9652e0718fc26497d7903e0ce8dd706e6e0666d",
-   "modified": "2026-12-06T16:13:16+00:00"
+   "modified": "2026-12-06T15:46:15+00:00"
   },
   {
    "path": "data/raw/comtrade/KWT_partners_2025.json",
    "bytes": 141250,
    "sha256": "fb84a5b6aba8d6fd5cca7b06ec5903661f328aad36dac41eb48f279cd69a17ed",
-   "modified": "2026-12-06T16:27:45+00:00"
+   "modified": "2026-12-06T15:57:48+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LAO_hs2_2023.json",
+   "bytes": 85408,
+   "sha256": "ed42655b57ce8f16dec2a778f0888295f325a301e05ee5121f9ef058a8826fef",
+   "modified": "2026-12-06T16:09:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LAO_partners_2023.json",
+   "bytes": 92590,
+   "sha256": "1015ef86175ac4432863b4522744719289b819da03303069eb888f2d2c5b95f9",
+   "modified": "2026-12-06T16:11:34+00:00"
   },
   {
    "path": "data/raw/comtrade/LBN_hs2_2024.json",
    "bytes": 93170,
    "sha256": "385f49c3243424ac0ecc9837a413d0a7ac19f26a41eced9ada3d39be6479bb49",
-   "modified": "2026-12-06T16:40:10+00:00"
+   "modified": "2026-12-06T15:38:07+00:00"
   },
   {
    "path": "data/raw/comtrade/LBN_partners_2024.json",
    "bytes": 170094,
    "sha256": "180710435472f6aacc3c80a37a9410f406ee05ac94f7ae14c9653e385556e3a8",
-   "modified": "2026-12-06T16:43:05+00:00"
+   "modified": "2026-12-06T16:08:20+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LBR_hs2_2024.json",
+   "bytes": 53691,
+   "sha256": "cd7b0da4e9bf06d048fb9b6e31b5d71e48099205b0916d5ba11102eb6fef09c0",
+   "modified": "2026-12-06T15:38:10+00:00"
   },
   {
    "path": "data/raw/comtrade/LBR_hs2_2025.json",
    "bytes": 63434,
    "sha256": "83bc814990aef5f8abefc0cc46301f775a5dbfb1c8bce978da710e6442dbf281",
-   "modified": "2026-12-06T16:13:16+00:00"
+   "modified": "2026-12-06T15:46:15+00:00"
   },
   {
    "path": "data/raw/comtrade/LBR_partners_2025.json",
    "bytes": 58069,
    "sha256": "87f89207c632d4444ec59c19813bdf8b8d9ec24baa2c5deec9498d71dfac9ae0",
-   "modified": "2026-12-06T16:27:45+00:00"
+   "modified": "2026-12-06T15:57:48+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LKA_hs2_2024.json",
+   "bytes": 94516,
+   "sha256": "8e20a50df7931ac00e4ee3edec7272bb30f4428a97334e2271144e548cc06ffb",
+   "modified": "2026-12-06T15:38:10+00:00"
   },
   {
    "path": "data/raw/comtrade/LKA_hs2_2025.json",
    "bytes": 92556,
    "sha256": "fe83c284f99507b88b74570ddbc0e766f39fbe083f42b5bc65089fffe40a3eec",
-   "modified": "2026-12-06T16:13:16+00:00"
+   "modified": "2026-12-06T15:46:15+00:00"
   },
   {
    "path": "data/raw/comtrade/LKA_partners_2025.json",
    "bytes": 200527,
    "sha256": "77085048653a2f2d10c6359e1029036d2ba68c0b5d68032fe32b4b0f2f16c78d",
-   "modified": "2026-12-06T16:28:07+00:00"
+   "modified": "2026-12-06T15:58:13+00:00"
   },
   {
    "path": "data/raw/comtrade/LSO_hs2_2024.json",
    "bytes": 89243,
    "sha256": "433820680d6dea4a33ebb1712abe121e3613ba92972b36f660a2d0ebdd5d2be9",
-   "modified": "2026-12-06T16:40:10+00:00"
+   "modified": "2026-12-06T15:38:10+00:00"
   },
   {
    "path": "data/raw/comtrade/LSO_partners_2024.json",
    "bytes": 79707,
    "sha256": "5f88febdfec85de76ca0dd7298eae5f8b5c48704f1ca10cf1a64581e517db7d5",
-   "modified": "2026-12-06T16:43:05+00:00"
+   "modified": "2026-12-06T16:08:20+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LTU_hs2_2024.json",
+   "bytes": 95324,
+   "sha256": "e424a7fcc352a0d908dde2a0e9207f1991a64ad7a9fd322c8e46988ae23d73a5",
+   "modified": "2026-12-06T15:38:10+00:00"
   },
   {
    "path": "data/raw/comtrade/LTU_hs2_2025.json",
    "bytes": 95331,
    "sha256": "2c8c67f6f1477721434b1ec50659549f565e0a98f0451e0c3cc5f22bcfdc8d96",
-   "modified": "2026-12-06T16:13:39+00:00"
+   "modified": "2026-12-06T15:46:21+00:00"
   },
   {
    "path": "data/raw/comtrade/LTU_partners_2025.json",
    "bytes": 202968,
    "sha256": "5b3486e586d27eae7c02a7efe2dda3e84e0de5ecfd45ace5810354d289f6c422",
-   "modified": "2026-12-06T16:28:07+00:00"
+   "modified": "2026-12-06T15:58:13+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LUX_hs2_2024.json",
+   "bytes": 95503,
+   "sha256": "4e457795cfd66a6c38561a091bcd97eff1aba7b2920ab4768841016c183ca5bc",
+   "modified": "2026-12-06T15:38:10+00:00"
   },
   {
    "path": "data/raw/comtrade/LUX_hs2_2025.json",
    "bytes": 95528,
    "sha256": "81653edaf808bda82ae6033db16717f9114e33e5a6d0ec7b32f4b2cee1fbb866",
-   "modified": "2026-12-06T16:13:39+00:00"
+   "modified": "2026-12-06T15:46:21+00:00"
   },
   {
    "path": "data/raw/comtrade/LUX_partners_2025.json",
    "bytes": 198572,
    "sha256": "5ca1e07691ede2b3ba68f5e033aeb72a6bc452f8eea86aca13699cfaa8ee5d7c",
-   "modified": "2026-12-06T16:28:29+00:00"
+   "modified": "2026-12-06T15:58:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/LVA_hs2_2024.json",
+   "bytes": 95568,
+   "sha256": "0033714bc3e7ab052aa90cd08db924ed6ea299894e1c02a1a3c9186b8afddda3",
+   "modified": "2026-12-06T15:38:28+00:00"
   },
   {
    "path": "data/raw/comtrade/LVA_hs2_2025.json",
    "bytes": 95567,
-   "sha256": "8604ac954a5254f1f29afcd8fcdc87ec7625beefc745bb7f963de24231c13d6b",
-   "modified": "2026-12-06T16:13:39+00:00"
+   "sha256": "85ba82648f6b0208c1c986f0e8420bae0c98af4f0353ab7e9d866359291fb1eb",
+   "modified": "2026-12-06T15:46:21+00:00"
   },
   {
    "path": "data/raw/comtrade/LVA_partners_2025.json",
    "bytes": 197590,
    "sha256": "9e054e596d185c76442c1ab5faad1992c8c7688ccc4c13fe7b95c676bd4cabcc",
-   "modified": "2026-12-06T16:28:29+00:00"
+   "modified": "2026-12-06T15:58:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MAR_hs2_2024.json",
+   "bytes": 95651,
+   "sha256": "0d8c4114edc2aeb3845fe37845846b4ec363dbf14daf16c18cd16ab5d57ce89e",
+   "modified": "2026-12-06T15:38:28+00:00"
   },
   {
    "path": "data/raw/comtrade/MAR_hs2_2025.json",
    "bytes": 93710,
    "sha256": "559e3396da8dcb650bf7bf6102fff9472ff50128d7559eb14a7270fa11eee472",
-   "modified": "2026-12-06T16:13:39+00:00"
+   "modified": "2026-12-06T15:46:21+00:00"
   },
   {
    "path": "data/raw/comtrade/MAR_partners_2025.json",
    "bytes": 181165,
    "sha256": "8e898fbe519e8aeacd158068c08be8e41dca7e1eaf1aa31ac260175233789d1e",
-   "modified": "2026-12-06T16:28:52+00:00"
+   "modified": "2026-12-06T15:58:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MDA_hs2_2024.json",
+   "bytes": 93066,
+   "sha256": "c3f52cbf2fd4255489f88a75add4e53f42be6631dd58c3f18afd81c75144f187",
+   "modified": "2026-12-06T15:38:28+00:00"
   },
   {
    "path": "data/raw/comtrade/MDA_hs2_2025.json",
    "bytes": 94018,
-   "sha256": "1b317adc35cd922ce67bec85ca8b3f062d4249a7bdf6b1922034f8e08429e069",
-   "modified": "2026-12-06T16:13:39+00:00"
+   "sha256": "81e90944bb6dcde1be4b1457083b98144e9eea247bf4df98dbdf3d86704886de",
+   "modified": "2026-12-06T15:46:21+00:00"
   },
   {
    "path": "data/raw/comtrade/MDA_partners_2025.json",
    "bytes": 141540,
    "sha256": "848838b8a1e3431f11c760b10141a9516cabc7cfaca9417cfc310c601a2ebe5a",
-   "modified": "2026-12-06T16:28:52+00:00"
+   "modified": "2026-12-06T15:58:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MDG_hs2_2024.json",
+   "bytes": 91373,
+   "sha256": "f23f097d8fc1388339d702967832ef2e17bcbac05d975b850a7c2dad36788505",
+   "modified": "2026-12-06T15:38:28+00:00"
   },
   {
    "path": "data/raw/comtrade/MDG_hs2_2025.json",
    "bytes": 89451,
    "sha256": "b3370f469b373ce6e5994c7d822ce1a893d05e8faa2297635aa1f9fc2712ab93",
-   "modified": "2026-12-06T16:14:03+00:00"
+   "modified": "2026-12-06T15:46:24+00:00"
   },
   {
    "path": "data/raw/comtrade/MDG_partners_2025.json",
    "bytes": 138199,
    "sha256": "1ca66b6599cb68c27845d81358cc96e52caaa79b793039e3b6794db7ec83aaca",
-   "modified": "2026-12-06T16:29:13+00:00"
+   "modified": "2026-12-06T15:59:03+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MDV_hs2_2024.json",
+   "bytes": 38272,
+   "sha256": "9dd56461e6c6cccdeccc8ab3311ede39a9c2c2f6277fe078b1ef2286d2a8cfe6",
+   "modified": "2026-12-06T15:38:28+00:00"
   },
   {
    "path": "data/raw/comtrade/MDV_hs2_2025.json",
    "bytes": 43194,
    "sha256": "a384cc96f2277e5d9049f9acb2de664ba147941e74018da84ac1365edaedbff4",
-   "modified": "2026-12-06T16:14:03+00:00"
+   "modified": "2026-12-06T15:46:24+00:00"
   },
   {
    "path": "data/raw/comtrade/MDV_partners_2025.json",
    "bytes": 45599,
    "sha256": "68c634481fe8b700a1a230773a8671016d22a4a0f2f98a19a1b83e4dd6c28ca7",
-   "modified": "2026-12-06T16:29:13+00:00"
+   "modified": "2026-12-06T15:59:03+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MEX_hs2_2024.json",
+   "bytes": 95473,
+   "sha256": "024d3852a63ec8715255ea2d81d93c5d2bdddcdefc7b0eba696ee3e669a99c3f",
+   "modified": "2026-12-06T15:38:32+00:00"
   },
   {
    "path": "data/raw/comtrade/MEX_hs2_2025.json",
    "bytes": 95475,
    "sha256": "c15f1b7b7a88d27c028feb3d8f5bcba410af8daffc0573f0816837c5a53376a8",
-   "modified": "2026-12-06T16:14:03+00:00"
+   "modified": "2026-12-06T15:46:24+00:00"
   },
   {
    "path": "data/raw/comtrade/MEX_partners_2025.json",
    "bytes": 135094,
    "sha256": "6edc5a1fb84257c7b7f01d0a393768784214e1327b24203cfb013187a9d58a53",
-   "modified": "2026-12-06T16:29:35+00:00"
+   "modified": "2026-12-06T15:59:26+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MKD_hs2_2024.json",
+   "bytes": 94237,
+   "sha256": "163a1fa3b05929c5ca3025893c2c679ee03d368d9bb81e7682bb1ba4d0513e3c",
+   "modified": "2026-12-06T15:38:32+00:00"
   },
   {
    "path": "data/raw/comtrade/MKD_hs2_2025.json",
    "bytes": 93487,
    "sha256": "3b85d2a191f578d52e9ac7cf8c360acc10cb7161e35166c943b75ee6da0c2847",
-   "modified": "2026-12-06T16:14:03+00:00"
+   "modified": "2026-12-06T15:46:24+00:00"
   },
   {
    "path": "data/raw/comtrade/MKD_partners_2025.json",
    "bytes": 153878,
    "sha256": "485ce915303539027bcada72d0eb58bfbc823409a981393f7e3e5b24dde978b8",
-   "modified": "2026-12-06T16:29:35+00:00"
+   "modified": "2026-12-06T15:59:26+00:00"
   },
   {
    "path": "data/raw/comtrade/MLI_hs2_2024.json",
    "bytes": 83516,
    "sha256": "87d515ba788eae2b09e0da130034445350f2af9dfb11f951d9bda429a9ee64fc",
-   "modified": "2026-12-06T16:40:10+00:00"
+   "modified": "2026-12-06T15:38:32+00:00"
   },
   {
    "path": "data/raw/comtrade/MLI_partners_2024.json",
    "bytes": 102641,
    "sha256": "8fa005036364ea9e4bd272a38631242e6b845838c553b2f9273277bb7d6bed15",
-   "modified": "2026-12-06T16:43:26+00:00"
+   "modified": "2026-12-06T16:08:44+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MLT_hs2_2024.json",
+   "bytes": 91385,
+   "sha256": "d396e59636f1b69f5b52b692145bf9cd97345a6464ab44a6439db4160996ec2f",
+   "modified": "2026-12-06T15:38:32+00:00"
   },
   {
    "path": "data/raw/comtrade/MLT_hs2_2025.json",
    "bytes": 90388,
-   "sha256": "5fcd81618183ece8428714cedef88c9e5686734c8c5e85a5cae54205bcd7d110",
-   "modified": "2026-12-06T16:14:03+00:00"
+   "sha256": "af0c97f9163d53fae38e14da936f475b4d12eda0d368cf8fc2d9d972df8327a2",
+   "modified": "2026-12-06T15:46:24+00:00"
   },
   {
    "path": "data/raw/comtrade/MLT_partners_2025.json",
    "bytes": 169904,
    "sha256": "b8c49b114f65fd15f7b04aa733a2d8779d11efc7016b3b176651679029ec9383",
-   "modified": "2026-12-06T16:29:57+00:00"
+   "modified": "2026-12-06T15:59:50+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MMR_hs2_2024.json",
+   "bytes": 83554,
+   "sha256": "73b82b20e4310f5e9052ef97e2b621a2040578efc8f9ffe94d8fed0be388dccd",
+   "modified": "2026-12-06T15:38:32+00:00"
   },
   {
    "path": "data/raw/comtrade/MMR_hs2_2025.json",
    "bytes": 83491,
    "sha256": "2ae8d58d3184b093149bcb8f14d4859fd16cf5759df0cf2581935a611c871ab6",
-   "modified": "2026-12-06T16:14:05+00:00"
+   "modified": "2026-12-06T15:46:27+00:00"
   },
   {
    "path": "data/raw/comtrade/MMR_partners_2025.json",
    "bytes": 119302,
    "sha256": "cc7d7a1e7893a7760ee25ae8e96949f5668a931f39c934c6d383dbe68ee1320d",
-   "modified": "2026-12-06T16:29:57+00:00"
+   "modified": "2026-12-06T15:59:50+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MNE_hs2_2024.json",
+   "bytes": 89381,
+   "sha256": "846661b5cb71408f8b55770a534d01366fd5634983648f90b9c9bd3cc5753e06",
+   "modified": "2026-12-06T15:38:35+00:00"
   },
   {
    "path": "data/raw/comtrade/MNE_hs2_2025.json",
    "bytes": 89379,
    "sha256": "75258b654ac8c8fd09b440594630a84c8ff3119fab2aa4df1edb1dc06e3e3ea3",
-   "modified": "2026-12-06T16:14:05+00:00"
+   "modified": "2026-12-06T15:46:27+00:00"
   },
   {
    "path": "data/raw/comtrade/MNE_partners_2025.json",
    "bytes": 121264,
    "sha256": "c66ba806970f16a624ed911b7ec13cfc1276607440413f616fdea959c6cdbfe1",
-   "modified": "2026-12-06T16:30:19+00:00"
+   "modified": "2026-12-06T16:00:14+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MNG_hs2_2023.json",
+   "bytes": 80535,
+   "sha256": "5c40e35ea5837fba734d033a3ab3f1cae551289df88e212ac8264147a0fc9fcc",
+   "modified": "2026-12-06T16:09:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MNG_partners_2023.json",
+   "bytes": 79920,
+   "sha256": "fad954fe469c0e71d7535121ce062d055a54f1b87ead360232673d47afa744c0",
+   "modified": "2026-12-06T16:11:34+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MOZ_hs2_2024.json",
+   "bytes": 90057,
+   "sha256": "cff0ff85d313a5c4268186b358142f2421ca71146e82756f3c4113989ec2745e",
+   "modified": "2026-12-06T15:38:35+00:00"
   },
   {
    "path": "data/raw/comtrade/MOZ_hs2_2025.json",
    "bytes": 90230,
    "sha256": "d8e6e8c74cc549c2b92e9eaf5ed644e32d11bec49cccddd483993b14e2a77787",
-   "modified": "2026-12-06T16:14:05+00:00"
+   "modified": "2026-12-06T15:46:27+00:00"
   },
   {
    "path": "data/raw/comtrade/MOZ_partners_2025.json",
    "bytes": 128051,
    "sha256": "965b046e369a9a818737268007b50f75292d1023fa87f6a65206b172948d3aef",
-   "modified": "2026-12-06T16:30:19+00:00"
+   "modified": "2026-12-06T16:00:14+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MRT_hs2_2024.json",
+   "bytes": 62799,
+   "sha256": "ebee3145fe25d18b90b07853157649569f78dcd55627625f05654265204b76bd",
+   "modified": "2026-12-06T15:38:35+00:00"
   },
   {
    "path": "data/raw/comtrade/MRT_hs2_2025.json",
    "bytes": 54988,
    "sha256": "29dfeaa128a7ee8324524ee4a0bb5839056cd4b601ef7ff873cfc6d89a49d0c9",
-   "modified": "2026-12-06T16:14:05+00:00"
+   "modified": "2026-12-06T15:46:27+00:00"
   },
   {
    "path": "data/raw/comtrade/MRT_partners_2025.json",
    "bytes": 89895,
    "sha256": "77970280427c04eb386c0036fda8290f52de97ca6569b47406fd84d7dcb2e413",
-   "modified": "2026-12-06T16:30:40+00:00"
+   "modified": "2026-12-06T16:00:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MUS_hs2_2024.json",
+   "bytes": 90474,
+   "sha256": "be116e6f5fd9b58cf2345cabee10f29dfa7c92654cfe9bfa2fa21160591f2ddd",
+   "modified": "2026-12-06T15:38:35+00:00"
   },
   {
    "path": "data/raw/comtrade/MUS_hs2_2025.json",
    "bytes": 91449,
    "sha256": "4534cf4dbce6d9922ce897ddc9522f3f32109a4914babe1ebb93cc72ad952ad3",
-   "modified": "2026-12-06T16:14:05+00:00"
+   "modified": "2026-12-06T15:46:28+00:00"
   },
   {
    "path": "data/raw/comtrade/MUS_partners_2025.json",
    "bytes": 145029,
    "sha256": "150e65723f62824ff5de79741cb5bd6c8d03077d31d82c17a17ffbd724c76c90",
-   "modified": "2026-12-06T16:30:40+00:00"
+   "modified": "2026-12-06T16:00:38+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MWI_hs2_2024.json",
+   "bytes": 85350,
+   "sha256": "6f35fd328b150f3f3ec62b4e871dc99f990dad885d0d515c1b56dfa664c82e25",
+   "modified": "2026-12-06T15:38:35+00:00"
   },
   {
    "path": "data/raw/comtrade/MWI_hs2_2025.json",
    "bytes": 84352,
    "sha256": "215de271cbd9a852d86480751dd7583365d48950884c1f96852051e51e21a667",
-   "modified": "2026-12-06T16:14:27+00:00"
+   "modified": "2026-12-06T15:46:31+00:00"
   },
   {
    "path": "data/raw/comtrade/MWI_partners_2025.json",
    "bytes": 109529,
    "sha256": "f33299023964debf258d6358fd6e01d42c0a40da651455e3b287e7c1def0da7f",
-   "modified": "2026-12-06T16:31:04+00:00"
+   "modified": "2026-12-06T16:01:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/MYS_hs2_2024.json",
+   "bytes": 95807,
+   "sha256": "6bf4aa22952988e5cb25a43e57cd2fdee5c0e93a21532764a57d5fa7a5247677",
+   "modified": "2026-12-06T15:38:38+00:00"
   },
   {
    "path": "data/raw/comtrade/MYS_hs2_2025.json",
    "bytes": 95809,
    "sha256": "aa5c34386c97a64e0c8ee284890e800b195ad19e0e55508077a76efb05ee3847",
-   "modified": "2026-12-06T16:14:27+00:00"
+   "modified": "2026-12-06T15:46:31+00:00"
   },
   {
    "path": "data/raw/comtrade/MYS_partners_2025.json",
    "bytes": 227632,
    "sha256": "c61f17533ce9fe394cce885699808e929242f1002846263b08a2ac7fda4bd98e",
-   "modified": "2026-12-06T16:31:04+00:00"
+   "modified": "2026-12-06T16:01:02+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NAM_hs2_2024.json",
+   "bytes": 96008,
+   "sha256": "e13639b222255ae874d303978c7d29fb4aa55af05bc4cd4a4331fa8c96627479",
+   "modified": "2026-12-06T15:38:38+00:00"
   },
   {
    "path": "data/raw/comtrade/NAM_hs2_2025.json",
    "bytes": 95335,
    "sha256": "29386594bbe2958d2deb76b1fdcc9ec17e1e477f5251d5959209b75a141ec1a5",
-   "modified": "2026-12-06T16:14:27+00:00"
+   "modified": "2026-12-06T15:46:31+00:00"
   },
   {
    "path": "data/raw/comtrade/NAM_partners_2025.json",
    "bytes": 154869,
    "sha256": "36f78a32286c92efb2aca6c51db8e2b4d895738cab57e9dbe549db7982b0b639",
-   "modified": "2026-12-06T16:31:26+00:00"
+   "modified": "2026-12-06T16:01:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NER_hs2_2024.json",
+   "bytes": 65686,
+   "sha256": "06803bf695a4b8904aeba313907b6b553db61b50d94d9e7169c007a20a8f9c6f",
+   "modified": "2026-12-06T15:38:38+00:00"
   },
   {
    "path": "data/raw/comtrade/NER_hs2_2025.json",
    "bytes": 70620,
    "sha256": "d7e871a37df3e6a87544ef311f7adbe89d33b981eab317bbf9363670fc94176c",
-   "modified": "2026-12-06T16:14:27+00:00"
+   "modified": "2026-12-06T15:46:31+00:00"
   },
   {
    "path": "data/raw/comtrade/NER_partners_2025.json",
    "bytes": 57213,
    "sha256": "c3d9b9597359dad3f69e34fb343cfeb0419c05036ffa721a5223f00fc94dbfa9",
-   "modified": "2026-12-06T16:31:26+00:00"
+   "modified": "2026-12-06T16:01:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NGA_hs2_2024.json",
+   "bytes": 74759,
+   "sha256": "53f10662cff81744dcf0bab4b3bedd91d85d6a76630eb6c03b021c96c955a625",
+   "modified": "2026-12-06T15:38:38+00:00"
   },
   {
    "path": "data/raw/comtrade/NGA_hs2_2025.json",
    "bytes": 68918,
    "sha256": "f0d96bd995f32fa9173e4e1d2af64b2e44fc94bf1c34adc43182807edf3b9406",
-   "modified": "2026-12-06T16:14:27+00:00"
+   "modified": "2026-12-06T15:46:31+00:00"
   },
   {
    "path": "data/raw/comtrade/NGA_partners_2025.json",
    "bytes": 127670,
    "sha256": "57f999472015d9b0f1b785c5ab60eabc8088e36038a6961a12b4fe0ea896fe48",
-   "modified": "2026-12-06T16:31:48+00:00"
+   "modified": "2026-12-06T16:01:28+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NIC_hs2_2024.json",
+   "bytes": 90122,
+   "sha256": "d1a2f81a9bf89090d9bec43303ac681ba9e5804aa06e23e191ec5bdb6131708a",
+   "modified": "2026-12-06T15:38:38+00:00"
   },
   {
    "path": "data/raw/comtrade/NIC_hs2_2025.json",
    "bytes": 89295,
    "sha256": "a0c883d5ae6d39d32f1d61be0880b9db142429ff9aef1ee5f0f208e3f4f35659",
-   "modified": "2026-12-06T16:14:50+00:00"
+   "modified": "2026-12-06T15:46:35+00:00"
   },
   {
    "path": "data/raw/comtrade/NIC_partners_2025.json",
    "bytes": 128060,
    "sha256": "70bf3111ebe78f6af1b53f93855dc65cd82bf400bad6162ce33136fd32abda70",
-   "modified": "2026-12-06T16:31:48+00:00"
+   "modified": "2026-12-06T16:01:28+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NLD_hs2_2024.json",
+   "bytes": 95868,
+   "sha256": "f3f91c71a50473bf254a850b7bdf861524156b9baa8eb4dcd892efeb9c9afc2e",
+   "modified": "2026-12-06T15:38:41+00:00"
   },
   {
    "path": "data/raw/comtrade/NLD_hs2_2025.json",
    "bytes": 95880,
    "sha256": "e7d6c6b3f703e042d7431873110b961fa76a9077b62e7e7f65b1dc292207ccff",
-   "modified": "2026-12-06T16:14:50+00:00"
+   "modified": "2026-12-06T15:46:35+00:00"
   },
   {
    "path": "data/raw/comtrade/NLD_partners_2025.json",
    "bytes": 232856,
    "sha256": "baf98c240eaa2ddd4907a16eac363b1033c234a7c56c4a8542fdf920689d2c46",
-   "modified": "2026-12-06T16:32:09+00:00"
+   "modified": "2026-12-06T16:01:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NOR_hs2_2024.json",
+   "bytes": 95632,
+   "sha256": "5a62cbd96a4ceb07d3635628999b555bcb4030a5fafb274986b37a8ead7d99ea",
+   "modified": "2026-12-06T15:38:41+00:00"
   },
   {
    "path": "data/raw/comtrade/NOR_hs2_2025.json",
    "bytes": 95634,
-   "sha256": "f142f50384da345d5e84c31de745c6807f84dc067173d494a670f0605c6fe014",
-   "modified": "2026-12-06T16:14:50+00:00"
+   "sha256": "fe7c605e9a4a92ef295b48985ed5226da2a6c152818a9b1f95d9de130bf784a8",
+   "modified": "2026-12-06T15:46:35+00:00"
   },
   {
    "path": "data/raw/comtrade/NOR_partners_2025.json",
    "bytes": 207759,
    "sha256": "f43e2d5964a4609d98d430616277433b5d86ebfe509bc6ae571090483cf9d1ee",
-   "modified": "2026-12-06T16:32:09+00:00"
+   "modified": "2026-12-06T16:01:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NPL_hs2_2022.json",
+   "bytes": 81550,
+   "sha256": "651cada027b43f74836cde80583905686fa258d936e8004d48143c31e36c1367",
+   "modified": "2026-12-06T16:12:40+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NPL_partners_2022.json",
+   "bytes": 130990,
+   "sha256": "b576cc2aeab006a05649e7913c8dc9766ebddfc426cb5cf1c9dcbcdb99d66fb2",
+   "modified": "2026-12-06T16:12:42+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/NZL_hs2_2024.json",
+   "bytes": 95686,
+   "sha256": "e9fdb1d9d5e4aa6740bbc9ac802aad3615d8c51123e2d469cf845bcc2c38fd75",
+   "modified": "2026-12-06T15:38:41+00:00"
   },
   {
    "path": "data/raw/comtrade/NZL_hs2_2025.json",
    "bytes": 95693,
    "sha256": "0655496963a74250a8f47f1269cdf67a4e33755741c5f98a899a4f9260b510f6",
-   "modified": "2026-12-06T16:14:50+00:00"
+   "modified": "2026-12-06T15:46:35+00:00"
   },
   {
    "path": "data/raw/comtrade/NZL_partners_2025.json",
    "bytes": 207596,
    "sha256": "c4126d6dcb8fc8bd46979f97bfd90f5d54c2b58f724159f90aeccd89252b82e4",
-   "modified": "2026-12-06T16:32:31+00:00"
+   "modified": "2026-12-06T16:01:56+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/OMN_hs2_2024.json",
+   "bytes": 95516,
+   "sha256": "43fdc326253cad42a665cc84d3bc48a1ff36ec1b34e74d80b62aed9103c59356",
+   "modified": "2026-12-06T15:38:41+00:00"
   },
   {
    "path": "data/raw/comtrade/OMN_hs2_2025.json",
    "bytes": 95536,
    "sha256": "4c96987964f324e75343ea07b6f874dafbdc7a1713b6e73cc33c7f33973fdf44",
-   "modified": "2026-12-06T16:14:50+00:00"
+   "modified": "2026-12-06T15:46:35+00:00"
   },
   {
    "path": "data/raw/comtrade/OMN_partners_2025.json",
    "bytes": 171022,
    "sha256": "eed8f7556a963d0178b9cb0d64b4a32208a653c4145c5ef18787d14bbac914b1",
-   "modified": "2026-12-06T16:32:31+00:00"
+   "modified": "2026-12-06T16:01:56+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PAK_hs2_2024.json",
+   "bytes": 94598,
+   "sha256": "c7f1b193f009f79e90cdb3b27793780ef9e8bc30516ff5596eda7f923ed312cf",
+   "modified": "2026-12-06T15:38:42+00:00"
   },
   {
    "path": "data/raw/comtrade/PAK_hs2_2025.json",
    "bytes": 94612,
    "sha256": "7f616d6914ac7a8f38b7b204f76a00d0ebfb358b3b0562b5a7744c5411eb6d94",
-   "modified": "2026-12-06T16:15:11+00:00"
+   "modified": "2026-12-06T15:46:38+00:00"
   },
   {
    "path": "data/raw/comtrade/PAK_partners_2025.json",
    "bytes": 202608,
    "sha256": "09e5deae92e8661ed2d0772b5217d82c119588bf80d23901f0fb0394642b9286",
-   "modified": "2026-12-06T16:32:53+00:00"
+   "modified": "2026-12-06T16:02:19+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PAN_hs2_2024.json",
+   "bytes": 88134,
+   "sha256": "1ff1385aa27aa537b3ec92be12d9e27feb7975ddd73a3c7b6f3de670d12d7f11",
+   "modified": "2026-12-06T15:38:45+00:00"
   },
   {
    "path": "data/raw/comtrade/PAN_hs2_2025.json",
    "bytes": 89152,
    "sha256": "7c19e4f43b7119b2ce7d3b4617b5b31a6c49dfabe43cd830bf638d3ec630c1c8",
-   "modified": "2026-12-06T16:15:11+00:00"
+   "modified": "2026-12-06T15:46:38+00:00"
   },
   {
    "path": "data/raw/comtrade/PAN_partners_2025.json",
    "bytes": 111187,
    "sha256": "610e5d962c4a9eeae34eaf5874569f1c7279bf400ad49a3245261f6cb2668a9e",
-   "modified": "2026-12-06T16:32:53+00:00"
+   "modified": "2026-12-06T16:02:19+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PER_hs2_2024.json",
+   "bytes": 95626,
+   "sha256": "dfd17af6095d7c2e7b903778c4e2691882c42ea39d06be8d7a31429db3b4ce87",
+   "modified": "2026-12-06T15:38:45+00:00"
   },
   {
    "path": "data/raw/comtrade/PER_hs2_2025.json",
    "bytes": 95404,
    "sha256": "e1e8054835109d32b22f9279281e81ff9032c29ba977bc9b3331c05952dbeb2f",
-   "modified": "2026-12-06T16:15:11+00:00"
+   "modified": "2026-12-06T15:46:38+00:00"
   },
   {
    "path": "data/raw/comtrade/PER_partners_2025.json",
    "bytes": 164810,
    "sha256": "9bfb12c297cee40ec38fc2b05022c7f76aa33fa79abd6a4adcec1fca19f61ee7",
-   "modified": "2026-12-06T16:33:15+00:00"
+   "modified": "2026-12-06T16:02:46+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PHL_hs2_2024.json",
+   "bytes": 94313,
+   "sha256": "13991bf3c8772cb5611bea1f11d85d972b759173a7a493dd66aa58583ac32426",
+   "modified": "2026-12-06T15:38:45+00:00"
   },
   {
    "path": "data/raw/comtrade/PHL_hs2_2025.json",
    "bytes": 94311,
    "sha256": "3eb1d308d2ffd3375fbfa4da476b9f4fe900d8821246804c86b65c3e34f7587c",
-   "modified": "2026-12-06T16:15:11+00:00"
+   "modified": "2026-12-06T15:46:38+00:00"
   },
   {
    "path": "data/raw/comtrade/PHL_partners_2025.json",
    "bytes": 204667,
    "sha256": "2765fb94d641fdd1ef5c98a9d729934f99f9d3c2118466fdf5d89105e17397e6",
-   "modified": "2026-12-06T16:33:15+00:00"
+   "modified": "2026-12-06T16:02:46+00:00"
   },
   {
    "path": "data/raw/comtrade/PNG_hs2_2024.json",
    "bytes": 92283,
    "sha256": "751484803004a753816905982b86304a98982ef7920538e127abe279cf253796",
-   "modified": "2026-12-06T16:40:32+00:00"
+   "modified": "2026-12-06T15:38:45+00:00"
   },
   {
    "path": "data/raw/comtrade/PNG_partners_2024.json",
    "bytes": 105455,
    "sha256": "1053023f708c817862f9f28eeefddae46da584a25a95d5ed130f3f2c6bf7419d",
-   "modified": "2026-12-06T16:43:26+00:00"
+   "modified": "2026-12-06T16:08:44+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/POL_hs2_2024.json",
+   "bytes": 95448,
+   "sha256": "7b0527b55f1c2a7418c7ba03da85cf732cf2d584bd569dc79944defc8cb54c1b",
+   "modified": "2026-12-06T15:38:45+00:00"
   },
   {
    "path": "data/raw/comtrade/POL_hs2_2025.json",
    "bytes": 95456,
    "sha256": "69cd4ce0e9a7677b674007dadcd42d9f740a876ef820c52a8e1d6e91c4e2b099",
-   "modified": "2026-12-06T16:15:11+00:00"
+   "modified": "2026-12-06T15:46:38+00:00"
   },
   {
    "path": "data/raw/comtrade/POL_partners_2025.json",
    "bytes": 218910,
    "sha256": "e83451092572353b99ab5008cca914f2223cc4e25a5e48d95287149f545147e5",
-   "modified": "2026-12-06T16:33:36+00:00"
+   "modified": "2026-12-06T16:02:50+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PRT_hs2_2024.json",
+   "bytes": 95714,
+   "sha256": "eef43d511195659f812d62a8e1164da08f1c247f9de5d252d089e710685cefa2",
+   "modified": "2026-12-06T15:38:49+00:00"
   },
   {
    "path": "data/raw/comtrade/PRT_hs2_2025.json",
    "bytes": 95728,
-   "sha256": "5b6cbd3533396d883dfcc43d5c372c0a5f64f039655b3a85cf033be3434a1de0",
-   "modified": "2026-12-06T16:15:41+00:00"
+   "sha256": "96e49ad43a3078bfc2e04d4485391ad14cbf65972d6b830784e8ed91b8ed7038",
+   "modified": "2026-12-06T15:46:47+00:00"
   },
   {
    "path": "data/raw/comtrade/PRT_partners_2025.json",
    "bytes": 215548,
    "sha256": "49048ab5a3b4d5504e2f39d090e4dd1607f0c82a6abaf859b2749664467bef69",
-   "modified": "2026-12-06T16:33:36+00:00"
+   "modified": "2026-12-06T16:02:50+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PRY_hs2_2024.json",
+   "bytes": 89354,
+   "sha256": "c79c17fa4b480b5316650b0bc8cf126686fe442c4eeaae3cd6a671f301489f78",
+   "modified": "2026-12-06T15:38:49+00:00"
   },
   {
    "path": "data/raw/comtrade/PRY_hs2_2025.json",
    "bytes": 85458,
    "sha256": "19af72036c53313a50e916d7809873b2db30deff5f1d2ddd64f5a2584873f9df",
-   "modified": "2026-12-06T16:15:41+00:00"
+   "modified": "2026-12-06T15:46:47+00:00"
   },
   {
    "path": "data/raw/comtrade/PRY_partners_2025.json",
    "bytes": 142050,
    "sha256": "c8ae60d1b65c109ee75536535c93d1ee4d600771f2172de88cf92e2088bc4588",
-   "modified": "2026-12-06T16:33:58+00:00"
+   "modified": "2026-12-06T16:02:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PSE_hs2_2023.json",
+   "bytes": 87435,
+   "sha256": "39b934d08005f3c054843911c5a92890ec72e69f8d5f68c0ee30251a5b23d699",
+   "modified": "2026-12-06T16:09:47+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/PSE_partners_2023.json",
+   "bytes": 69893,
+   "sha256": "3e0adc2c20752ace0ce698ea05ac12b976f39791c9f0ff6642ea887c2a5634ab",
+   "modified": "2026-12-06T16:11:37+00:00"
   },
   {
    "path": "data/raw/comtrade/QAT_hs2_2024.json",
    "bytes": 92543,
    "sha256": "62e96017c038789ad807c5cb22dd231b742f42adb0873a96b90e693cad6ca486",
-   "modified": "2026-12-06T16:40:32+00:00"
+   "modified": "2026-12-06T15:38:49+00:00"
   },
   {
    "path": "data/raw/comtrade/QAT_partners_2024.json",
    "bytes": 128717,
    "sha256": "6f55301aaadb8718a9e2282e4819a476841d54a4b83b6624bc395f4010ff3ba1",
-   "modified": "2026-12-06T16:43:48+00:00"
+   "modified": "2026-12-06T16:09:08+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ROU_hs2_2024.json",
+   "bytes": 95547,
+   "sha256": "516e9b4547e34fc0af2e8ee90fb47c95e0b1d5b48e45c82571fdab41ddb87223",
+   "modified": "2026-12-06T15:38:49+00:00"
   },
   {
    "path": "data/raw/comtrade/ROU_hs2_2025.json",
    "bytes": 95564,
-   "sha256": "c08044b13e8bd26647dc6d91703aaafde367c25276db5a850bb5e2b75f76653a",
-   "modified": "2026-12-06T16:15:41+00:00"
+   "sha256": "57d8e23f7ebf87fe7eed2a7579d358be3a409e8f0f1b5427b1f3a9d2c146cc19",
+   "modified": "2026-12-06T15:46:47+00:00"
   },
   {
    "path": "data/raw/comtrade/ROU_partners_2025.json",
    "bytes": 195466,
    "sha256": "2f371c9dde6b5c5ca43150742ba91a803b30d0a9067fc2a316dac1935f846946",
-   "modified": "2026-12-06T16:33:58+00:00"
+   "modified": "2026-12-06T16:02:53+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/RWA_hs2_2024.json",
+   "bytes": 92416,
+   "sha256": "7c7658088e0276ff39a986701fdad06fc20ce1544667ae1e6702eb6b83d5cb66",
+   "modified": "2026-12-06T15:38:49+00:00"
   },
   {
    "path": "data/raw/comtrade/RWA_hs2_2025.json",
    "bytes": 91417,
    "sha256": "21c078bd176a5b94d613975f99bc1426dda0f0a0a569a7a833db762dcd7fc211",
-   "modified": "2026-12-06T16:15:41+00:00"
+   "modified": "2026-12-06T15:46:47+00:00"
   },
   {
    "path": "data/raw/comtrade/RWA_partners_2025.json",
    "bytes": 115508,
    "sha256": "670b33637f028c777209b9386a9dfe185a54b1c617bf6ceba32d3b9e3a0776e2",
-   "modified": "2026-12-06T16:34:19+00:00"
+   "modified": "2026-12-06T16:03:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SAU_hs2_2024.json",
+   "bytes": 94695,
+   "sha256": "d0036272a4df1ca3202851e84471927f2c7add4261b54a9c6a620e82f106c0bc",
+   "modified": "2026-12-06T15:38:52+00:00"
   },
   {
    "path": "data/raw/comtrade/SAU_hs2_2025.json",
    "bytes": 95685,
    "sha256": "6e180373f92e88b92d0bce30121f9f1e144040838e8d4fe3217c6e12b13af767",
-   "modified": "2026-12-06T16:15:41+00:00"
+   "modified": "2026-12-06T15:46:47+00:00"
   },
   {
    "path": "data/raw/comtrade/SAU_partners_2025.json",
    "bytes": 182146,
    "sha256": "d486cdaa5fee5e1055e7a03d4658dfd469c7c191bc7c2c781538b85e71b7ba0b",
-   "modified": "2026-12-06T16:34:19+00:00"
+   "modified": "2026-12-06T16:03:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SEN_hs2_2024.json",
+   "bytes": 88566,
+   "sha256": "749987d8ed3a2a10723265b8ce08e6411ed99242d7138eb122f795f4c9a6da5b",
+   "modified": "2026-12-06T15:38:52+00:00"
   },
   {
    "path": "data/raw/comtrade/SEN_hs2_2025.json",
    "bytes": 91491,
    "sha256": "cca4a8462b559abda5924696dc03c2ad1d25b601e409dc43dfd554281bddc01e",
-   "modified": "2026-12-06T16:15:45+00:00"
+   "modified": "2026-12-06T15:46:49+00:00"
   },
   {
    "path": "data/raw/comtrade/SEN_partners_2025.json",
    "bytes": 147182,
    "sha256": "bd88aa766f884064e9d60a887292ef34c3a73181ab28a6643631a5d8b50c7dac",
-   "modified": "2026-12-06T16:34:41+00:00"
+   "modified": "2026-12-06T16:03:43+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SGP_hs2_2024.json",
+   "bytes": 95766,
+   "sha256": "125a911647e6978b0d4ae2e160485dbb30bfdc941ff0141f96bc3db8294a6bb9",
+   "modified": "2026-12-06T15:38:52+00:00"
   },
   {
    "path": "data/raw/comtrade/SGP_hs2_2025.json",
    "bytes": 95762,
    "sha256": "da5509de3399099dfd0fdd91695793e5bc2fd98cbf21a983f291724eff34b2aa",
-   "modified": "2026-12-06T16:15:45+00:00"
+   "modified": "2026-12-06T15:46:49+00:00"
   },
   {
    "path": "data/raw/comtrade/SGP_partners_2025.json",
    "bytes": 215813,
    "sha256": "e196f657f73cd820d94843ef28cae89d037baa242649f895ef08975bc4151e2a",
-   "modified": "2026-12-06T16:34:41+00:00"
+   "modified": "2026-12-06T16:03:43+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SLV_hs2_2024.json",
+   "bytes": 95263,
+   "sha256": "20131d94909f6d70941bda4340065db1e3607774a335226a4be7b22a00f780ce",
+   "modified": "2026-12-06T15:38:52+00:00"
   },
   {
    "path": "data/raw/comtrade/SLV_hs2_2025.json",
    "bytes": 94281,
    "sha256": "df2f7200a09936ffe953b19729f437b2eea96fbd1765e73854d0b77ca848e350",
-   "modified": "2026-12-06T16:15:45+00:00"
+   "modified": "2026-12-06T15:46:50+00:00"
   },
   {
    "path": "data/raw/comtrade/SLV_partners_2025.json",
    "bytes": 117221,
    "sha256": "835efcb676d2bbb124ce1dae9cc9c5aad29d54b5f4f92dc87746737774c0aaa5",
-   "modified": "2026-12-06T16:35:03+00:00"
+   "modified": "2026-12-06T16:03:46+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SRB_hs2_2024.json",
+   "bytes": 95244,
+   "sha256": "b08a57fe428499a1979b1a32afb25cf1f357c26330bedac8e89beb689898e41a",
+   "modified": "2026-12-06T15:38:52+00:00"
   },
   {
    "path": "data/raw/comtrade/SRB_hs2_2025.json",
    "bytes": 95243,
-   "sha256": "0880c922a2656b39e3d09fffdef31d23bb852dc257805c84620d66459026ec00",
-   "modified": "2026-12-06T16:15:45+00:00"
+   "sha256": "e440d04b41a5be2656700402928abd16a625b70a9d787d2ba9941891610c5ce9",
+   "modified": "2026-12-06T15:46:50+00:00"
   },
   {
    "path": "data/raw/comtrade/SRB_partners_2025.json",
    "bytes": 187027,
    "sha256": "29f703618c9d5436a24194317b4cdb13b96597f0dfd79fb5828cacf40fd8710c",
-   "modified": "2026-12-06T16:35:03+00:00"
+   "modified": "2026-12-06T16:03:46+00:00"
   },
   {
    "path": "data/raw/comtrade/SSD_hs2_2025.json",
    "bytes": 62530,
    "sha256": "6cade9fb8fe492797f6a8864adf57e28aac0f0a76434d6ab1660ae40df689091",
-   "modified": "2026-12-06T16:15:45+00:00"
+   "modified": "2026-12-06T15:46:50+00:00"
   },
   {
    "path": "data/raw/comtrade/SSD_partners_2025.json",
    "bytes": 31492,
    "sha256": "227c168f9ea633d187ba3fcb654491341fde0965fae623ad46d256fda39ff491",
-   "modified": "2026-12-06T16:35:24+00:00"
+   "modified": "2026-12-06T16:03:49+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/STP_hs2_2024.json",
+   "bytes": 44983,
+   "sha256": "88780f1af87e6546df14aa88ba8f98af7c6338f3a2443536d71a99650d4db9e9",
+   "modified": "2026-12-06T15:38:56+00:00"
   },
   {
    "path": "data/raw/comtrade/STP_hs2_2025.json",
    "bytes": 48903,
    "sha256": "91d07b75e414fd9f08dea2a40a2e13d0c3fd315dbd18599c0fc46b4c2a2b181d",
-   "modified": "2026-12-06T16:15:51+00:00"
+   "modified": "2026-12-06T15:47:17+00:00"
   },
   {
    "path": "data/raw/comtrade/STP_partners_2025.json",
    "bytes": 25610,
    "sha256": "5024a446ba56deaf49cb42e4c50e39ac4f8950a2f22098f6971df2c8863e78ef",
-   "modified": "2026-12-06T16:35:24+00:00"
+   "modified": "2026-12-06T16:03:49+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SUR_hs2_2024.json",
+   "bytes": 78558,
+   "sha256": "bd64abd84d7762f0e7f82c6d324fde03d7d54d6590a9c8789a5090bbf61e1f1e",
+   "modified": "2026-12-06T15:38:56+00:00"
   },
   {
    "path": "data/raw/comtrade/SUR_hs2_2025.json",
    "bytes": 78530,
    "sha256": "021d8b6708a6d38313714c14e5be3d21647acab14c0be6870881e0ae214aa2db",
-   "modified": "2026-12-06T16:15:51+00:00"
+   "modified": "2026-12-06T15:47:17+00:00"
   },
   {
    "path": "data/raw/comtrade/SUR_partners_2025.json",
    "bytes": 62983,
    "sha256": "e9b9a7537f45361444a96eed8a32bfc5b70a0ef2187fd10d34e4bfa5bb2f4fda",
-   "modified": "2026-12-06T16:35:46+00:00"
+   "modified": "2026-12-06T16:04:12+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SVK_hs2_2024.json",
+   "bytes": 95704,
+   "sha256": "beb6c7bb0ed4afe961d64d7b47ce52d15c5c6d7b70b4a3d85065299c311ac1cf",
+   "modified": "2026-12-06T15:38:56+00:00"
   },
   {
    "path": "data/raw/comtrade/SVK_hs2_2025.json",
    "bytes": 95662,
-   "sha256": "4c2923f36788e899247c5b851c1e7da9d617543c99d2d3fc8162f73bf06cafde",
-   "modified": "2026-12-06T16:15:51+00:00"
+   "sha256": "92500d5369c3dd2e376a768ba976bbbbef656f1365ae38ccfb7618b9e8f0882c",
+   "modified": "2026-12-06T15:47:17+00:00"
   },
   {
    "path": "data/raw/comtrade/SVK_partners_2025.json",
    "bytes": 197770,
    "sha256": "e78075323c0eec73998e17e5a9dc17d60a05a68ac2c69b417156ba11340aab17",
-   "modified": "2026-12-06T16:35:46+00:00"
+   "modified": "2026-12-06T16:04:12+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SVN_hs2_2024.json",
+   "bytes": 95703,
+   "sha256": "1f1c51843b1333d94ccafe09c7b6a3366b38a9545bf8118552fbde5b81ff80a3",
+   "modified": "2026-12-06T15:38:56+00:00"
   },
   {
    "path": "data/raw/comtrade/SVN_hs2_2025.json",
    "bytes": 95709,
-   "sha256": "40f434f20b5d1e7dbd1f86ef20503536117f75c98516b1c0b97938c0aba6079d",
-   "modified": "2026-12-06T16:15:51+00:00"
+   "sha256": "1e82d03910322445896c06dace9b866c086e74f5a19345dfe2ffd76e17268f77",
+   "modified": "2026-12-06T15:47:17+00:00"
   },
   {
    "path": "data/raw/comtrade/SVN_partners_2025.json",
    "bytes": 197831,
    "sha256": "b24f86b51990d719d2bbf99aaf09ae67c7e4b0fcfa3b49a0d0609ad548dc05b2",
-   "modified": "2026-12-06T16:36:09+00:00"
+   "modified": "2026-12-06T16:04:37+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SWE_hs2_2024.json",
+   "bytes": 95816,
+   "sha256": "e1187eac2f05515bb2a3d6bfd540c2783700756e34c13c6c0c066ac216fc7f86",
+   "modified": "2026-12-06T15:38:56+00:00"
   },
   {
    "path": "data/raw/comtrade/SWE_hs2_2025.json",
    "bytes": 95814,
-   "sha256": "96523947257821d42c1c09378b3d70769598ee7d280c9b9a064fa50a3806d19e",
-   "modified": "2026-12-06T16:15:51+00:00"
+   "sha256": "921287edc93b17985421f57103f7034448fb1f43238ca03df56eeadb296e3b09",
+   "modified": "2026-12-06T15:47:17+00:00"
   },
   {
    "path": "data/raw/comtrade/SWE_partners_2025.json",
    "bytes": 223551,
    "sha256": "0912085e4456365f2160b5565783b61267a32837decd4799d13df7b11c76e8c2",
-   "modified": "2026-12-06T16:36:09+00:00"
+   "modified": "2026-12-06T16:04:37+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SWZ_hs2_2023.json",
+   "bytes": 91137,
+   "sha256": "da3d061ec54c6db92548a79105996042a86e52e1041b1fbf1e9967192134a851",
+   "modified": "2026-12-06T16:09:47+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SWZ_partners_2023.json",
+   "bytes": 109159,
+   "sha256": "345a00b2d4f7f0491f5bc6d3790365a9f46c651115c19a7f4fc5c085156ad96c",
+   "modified": "2026-12-06T16:11:37+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/SYC_hs2_2024.json",
+   "bytes": 62726,
+   "sha256": "18ba7a57a820bdbd3294078641cb5598855ac54d7533b2af6e54d9335eb290c7",
+   "modified": "2026-12-06T15:38:59+00:00"
   },
   {
    "path": "data/raw/comtrade/SYC_hs2_2025.json",
    "bytes": 57805,
    "sha256": "5266d5ae93fa4e02af2dec1be5955e4104bcad293d0aea114cf148d92060750c",
-   "modified": "2026-12-06T16:15:53+00:00"
+   "modified": "2026-12-06T15:47:22+00:00"
   },
   {
    "path": "data/raw/comtrade/SYC_partners_2025.json",
    "bytes": 68106,
    "sha256": "46981db6e5245deec7ce275c7224800b5e7eade7a5439abdc6c746188b4b3245",
-   "modified": "2026-12-06T16:36:31+00:00"
+   "modified": "2026-12-06T16:04:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TGO_hs2_2024.json",
+   "bytes": 84542,
+   "sha256": "cdb6227f3257745927928fb07a4d7c41662025a324a06cafd2a738f01bba5eb8",
+   "modified": "2026-12-06T15:38:59+00:00"
   },
   {
    "path": "data/raw/comtrade/TGO_hs2_2025.json",
    "bytes": 81620,
    "sha256": "0e07adc2e0f612d2f7bcc6738df7c707479df0c6a98017c2c91a96729a73c24d",
-   "modified": "2026-12-06T16:15:53+00:00"
+   "modified": "2026-12-06T15:47:22+00:00"
   },
   {
    "path": "data/raw/comtrade/TGO_partners_2025.json",
    "bytes": 100715,
    "sha256": "5bf1310adbc606be2cd034c7f8213a3759d3ae854e0d6f07d28bb8cd212de8ef",
-   "modified": "2026-12-06T16:36:31+00:00"
+   "modified": "2026-12-06T16:04:39+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/THA_hs2_2024.json",
+   "bytes": 94886,
+   "sha256": "a60622750039cb9f568c3ba708667d82d54b28737e26e50cb486aadf6ef286da",
+   "modified": "2026-12-06T15:38:59+00:00"
   },
   {
    "path": "data/raw/comtrade/THA_hs2_2025.json",
    "bytes": 94872,
-   "sha256": "b95623a24fec38293727646c80e6e781ffec0828cf40e628a2c22845a0f1f9ec",
-   "modified": "2026-12-06T16:15:53+00:00"
+   "sha256": "baafb1a6a591fe14d67d298943772a92331e673bf62cb12e862b34b99cdebac0",
+   "modified": "2026-12-06T15:47:22+00:00"
   },
   {
    "path": "data/raw/comtrade/THA_partners_2025.json",
    "bytes": 224726,
    "sha256": "b87292a88697bd4b5c9923068cdbf2dd86131226093bc4ac9c6da017e295d2a4",
-   "modified": "2026-12-06T16:36:53+00:00"
+   "modified": "2026-12-06T16:05:03+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TJK_hs2_2023.json",
+   "bytes": 82143,
+   "sha256": "659909e654ce8293539e96c18ca5108dc62280e6565ce557e539fba308ba1f97",
+   "modified": "2026-12-06T16:09:47+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TJK_partners_2023.json",
+   "bytes": 56995,
+   "sha256": "fd737b811adbcf8cc6da368c28d720c183cd4599a8c49092daecf95e92632ef5",
+   "modified": "2026-12-06T16:12:00+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TLS_hs2_2023.json",
+   "bytes": 75195,
+   "sha256": "66e1d28dd16a3b17277d7ea7fefec6e8fb141d514d5bbfe69a0324b15aff791f",
+   "modified": "2026-12-06T16:09:47+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TLS_partners_2023.json",
+   "bytes": 54030,
+   "sha256": "cea35947bfd57d03292b787e4becd5eeb6c2a369417a3db5821793ee5b25d527",
+   "modified": "2026-12-06T16:12:00+00:00"
   },
   {
    "path": "data/raw/comtrade/TON_hs2_2025.json",
    "bytes": 40140,
    "sha256": "f3620d5c59654bc7877e35131dfeaec98463502e78ff34908608f678644d02bd",
-   "modified": "2026-12-06T16:15:53+00:00"
+   "modified": "2026-12-06T15:47:23+00:00"
   },
   {
    "path": "data/raw/comtrade/TON_partners_2025.json",
    "bytes": 24591,
    "sha256": "44a9201fba869989ef5d39f1f647d54d33cfb836334b9944861862d840aa0e3d",
-   "modified": "2026-12-06T16:36:53+00:00"
+   "modified": "2026-12-06T16:05:03+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TTO_hs2_2024.json",
+   "bytes": 93321,
+   "sha256": "f3e5196d853fbd93fcae5b2bd74435ee828a25649967146017ddae78b36f0eb9",
+   "modified": "2026-12-06T15:38:59+00:00"
   },
   {
    "path": "data/raw/comtrade/TTO_hs2_2025.json",
    "bytes": 93340,
    "sha256": "b7899d2df1832e125947d50dbb665cb22ff0ed583e6d2ef0bfa2eb881db6fa0e",
-   "modified": "2026-12-06T16:15:53+00:00"
+   "modified": "2026-12-06T15:47:23+00:00"
   },
   {
    "path": "data/raw/comtrade/TTO_partners_2025.json",
    "bytes": 127480,
    "sha256": "8d74b9c7c29bfad0ba14d8a7f40aa94dced07943791d9f778d86504803ad8fd5",
-   "modified": "2026-12-06T16:37:14+00:00"
+   "modified": "2026-12-06T16:05:27+00:00"
   },
   {
    "path": "data/raw/comtrade/TUN_hs2_2024.json",
    "bytes": 93637,
    "sha256": "46cceba926bf1c420d1e9de3249b3a59a4db15defc86f308d8568a64973dc52f",
-   "modified": "2026-12-06T16:40:32+00:00"
+   "modified": "2026-12-06T15:39:00+00:00"
   },
   {
    "path": "data/raw/comtrade/TUN_partners_2024.json",
    "bytes": 155152,
    "sha256": "bd05dcd65179e62777d1c62e71799d6724abb0c87426f4f15703f3b551dbeaf1",
-   "modified": "2026-12-06T16:43:48+00:00"
+   "modified": "2026-12-06T16:09:08+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TUR_hs2_2024.json",
+   "bytes": 95506,
+   "sha256": "712c3741eada0de1f10b954abdba25cc6e3bb33106b689f8837f6ad2c56ac87f",
+   "modified": "2026-12-06T15:39:05+00:00"
   },
   {
    "path": "data/raw/comtrade/TUR_hs2_2025.json",
    "bytes": 95486,
-   "sha256": "365530e6978f72a1c9fd0e92e5f1903819256fdce8f1e05ec4f702eaabad0d9b",
-   "modified": "2026-12-06T16:16:16+00:00"
+   "sha256": "7eb35f49c120747cf2fa80bab382235641244bdf81c0f160eae7ff33f3330197",
+   "modified": "2026-12-06T15:47:27+00:00"
   },
   {
    "path": "data/raw/comtrade/TUR_partners_2025.json",
    "bytes": 220141,
    "sha256": "bb98581c01ac7d83d579d5ae03c39ecdced08c7f54baab2e2cf0b954fed6c920",
-   "modified": "2026-12-06T16:37:14+00:00"
+   "modified": "2026-12-06T16:05:27+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/TZA_hs2_2024.json",
+   "bytes": 91499,
+   "sha256": "180db89e4d9d615bda25598371231b03982f6099df8a4fcd6e2faeb124bca875",
+   "modified": "2026-12-06T15:39:05+00:00"
   },
   {
    "path": "data/raw/comtrade/TZA_hs2_2025.json",
    "bytes": 92522,
    "sha256": "77c3df5d028c7fd39bb00bc88ba884f52445459c67953d2fcdbcbb453f8052b4",
-   "modified": "2026-12-06T16:16:16+00:00"
+   "modified": "2026-12-06T15:47:27+00:00"
   },
   {
    "path": "data/raw/comtrade/TZA_partners_2025.json",
    "bytes": 142198,
    "sha256": "6fb2b362b608455ad0b38244261bb7239c7f032238b927a5b570440005e838e0",
-   "modified": "2026-12-06T16:37:37+00:00"
+   "modified": "2026-12-06T16:05:51+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/UGA_hs2_2024.json",
+   "bytes": 92313,
+   "sha256": "c3248ab8d2da9786c1ce5c24b3b5081a20a22c7a4cdeaccb492673cab58704a1",
+   "modified": "2026-12-06T15:39:05+00:00"
   },
   {
    "path": "data/raw/comtrade/UGA_hs2_2025.json",
    "bytes": 92315,
    "sha256": "0f43b6934af048f0ee0b858950e734fb87e97ed71dc1fcbcfe2138124e20ab13",
-   "modified": "2026-12-06T16:16:16+00:00"
+   "modified": "2026-12-06T15:47:27+00:00"
   },
   {
    "path": "data/raw/comtrade/UGA_partners_2025.json",
    "bytes": 142003,
    "sha256": "a90499dd3b730806cbdb1dd0ff6fb0c44fca1b0fe813ecf747c785c078c57b0a",
-   "modified": "2026-12-06T16:37:37+00:00"
+   "modified": "2026-12-06T16:05:51+00:00"
   },
   {
    "path": "data/raw/comtrade/UKR_hs2_2024.json",
    "bytes": 95446,
    "sha256": "c3bf85cb2611dfc1fdea0f782cce7b713d0d4e3435ee1ce841bf7f337e85bae2",
-   "modified": "2026-12-06T16:40:32+00:00"
+   "modified": "2026-12-06T15:39:05+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/UKR_partners_2024.json",
+   "bytes": 190520,
+   "sha256": "e4b51a3fbe7537b951f485431a1d355dbd1b2604be6b91fcaf431b56f5108c79",
+   "modified": "2026-12-06T16:09:11+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/URY_hs2_2024.json",
+   "bytes": 90151,
+   "sha256": "c41940f96959b5483b7eb36d747f0f0a0afeb68ceb0e15fe134965eebeda3fbd",
+   "modified": "2026-12-06T15:39:05+00:00"
   },
   {
    "path": "data/raw/comtrade/URY_hs2_2025.json",
    "bytes": 87226,
    "sha256": "b4bb5dff44511bfb1c48f7a7505ffa0838dd0ed488393c4428fb5a4927035c41",
-   "modified": "2026-12-06T16:16:16+00:00"
+   "modified": "2026-12-06T15:47:27+00:00"
   },
   {
    "path": "data/raw/comtrade/URY_partners_2025.json",
    "bytes": 152636,
    "sha256": "92b137f40cb9fc42667924dbed318d8af5999bd6f814e228751e00df4e78fa96",
-   "modified": "2026-12-06T16:37:59+00:00"
+   "modified": "2026-12-06T16:06:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/USA_hs2_2024.json",
+   "bytes": 95666,
+   "sha256": "09cc3848d3d96bb912222660ec98b9e661c630a3caa0491384495197c319701e",
+   "modified": "2026-12-06T15:39:09+00:00"
   },
   {
    "path": "data/raw/comtrade/USA_hs2_2025.json",
    "bytes": 95690,
    "sha256": "f1cb99ee8c8bf8deaa5d39ebe39797d15a9fd26848e71d540d8013db7cf4f28f",
-   "modified": "2026-12-06T16:16:16+00:00"
+   "modified": "2026-12-06T15:47:27+00:00"
   },
   {
    "path": "data/raw/comtrade/USA_partners_2025.json",
    "bytes": 220332,
    "sha256": "639afa8dbee3c1cc0580c8bacc4f7504a86ff5855d493bde36dc119b39617967",
-   "modified": "2026-12-06T16:37:59+00:00"
+   "modified": "2026-12-06T16:06:16+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/UZB_hs2_2024.json",
+   "bytes": 93351,
+   "sha256": "ad29e5390db5ab934ed71d52b3151968252ac45d09861dde508c2a7c40f856c4",
+   "modified": "2026-12-06T15:39:09+00:00"
   },
   {
    "path": "data/raw/comtrade/UZB_hs2_2025.json",
    "bytes": 94221,
    "sha256": "cdb0f6b895ef083e578592eb291c0ce3f498b5494084d56cbbac77058444ac0e",
-   "modified": "2026-12-06T16:16:18+00:00"
+   "modified": "2026-12-06T15:47:30+00:00"
   },
   {
    "path": "data/raw/comtrade/UZB_partners_2025.json",
    "bytes": 130883,
    "sha256": "2ddc6eb5489127c1c0976479265616f7d38507169617005b09869c6f6841583f",
-   "modified": "2026-12-06T16:38:20+00:00"
+   "modified": "2026-12-06T16:06:19+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/VCT_hs2_2023.json",
+   "bytes": 75388,
+   "sha256": "aec194f8500ac2c1800c6880a5709fb375e47b7d640e94ac3b9f6ac5204657a5",
+   "modified": "2026-12-06T16:09:47+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/VCT_partners_2023.json",
+   "bytes": 42344,
+   "sha256": "6f987f20a66c1c810f2502f9c8a8486a44a7b00795e5dbc8068d3f980444719f",
+   "modified": "2026-12-06T16:12:31+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/VNM_hs2_2023.json",
+   "bytes": 95888,
+   "sha256": "03437425ba6a4065cf5991285de8d1a882d21e7c0b067d379642f2f425f68117",
+   "modified": "2026-12-06T16:09:49+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/VNM_partners_2023.json",
+   "bytes": 97233,
+   "sha256": "5be6b207c212dfaa1b4b954c9426b09d288f89aacce99b461f49990bf2fcf491",
+   "modified": "2026-12-06T16:12:31+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/WSM_hs2_2024.json",
+   "bytes": 84161,
+   "sha256": "967217bf85680e92561db3434abea550a1347522b6c1d72fbbcf212b835e8e92",
+   "modified": "2026-12-06T15:39:09+00:00"
   },
   {
    "path": "data/raw/comtrade/WSM_hs2_2025.json",
    "bytes": 81183,
    "sha256": "21fd934cf480aa5f27e281a8e45f32926e4bee7d4bf738a73bee3201e3e24bc9",
-   "modified": "2026-12-06T16:16:18+00:00"
+   "modified": "2026-12-06T15:47:30+00:00"
   },
   {
    "path": "data/raw/comtrade/WSM_partners_2025.json",
    "bytes": 36407,
    "sha256": "d4cf9372a0d620231b2979ba4e97464c6b7cef2a689b1ca104bf167b911600a2",
-   "modified": "2026-12-06T16:38:20+00:00"
+   "modified": "2026-12-06T16:06:19+00:00"
   },
   {
    "path": "data/raw/comtrade/YEM_hs2_2024.json",
    "bytes": 72593,
    "sha256": "9132d3d370078bcbdae162dd9501136cc396084ee74609aeb85224ab608cc286",
-   "modified": "2026-12-06T16:40:32+00:00"
+   "modified": "2026-12-06T15:39:09+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/YEM_partners_2024.json",
+   "bytes": 72914,
+   "sha256": "2551bb805a6f0dadbd2e0a8aa53cc6ba14f24fd48e5cb23b1355ab0c1bcd6fbe",
+   "modified": "2026-12-06T16:09:11+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ZAF_hs2_2024.json",
+   "bytes": 94783,
+   "sha256": "2e36640c2a3ba7aa47b174fba021cb87164cd06d6377e4d4084a9d944246ad20",
+   "modified": "2026-12-06T15:39:09+00:00"
   },
   {
    "path": "data/raw/comtrade/ZAF_hs2_2025.json",
    "bytes": 94736,
-   "sha256": "eb8c6a84b245f2d2f30c86a2635a198365e680e2b68dd0d7d9865262db56fe5a",
-   "modified": "2026-12-06T16:16:18+00:00"
+   "sha256": "c8e2031b740ec1a81bdc36304f412709c79ad8c63ef5e8188bbd5835e35ee1d9",
+   "modified": "2026-12-06T15:47:30+00:00"
   },
   {
    "path": "data/raw/comtrade/ZAF_partners_2025.json",
    "bytes": 218615,
    "sha256": "9c03db7c2eff83fd5bf25f0172122520d0b5db5501a03138ddfdba20e79bf816",
-   "modified": "2026-12-06T16:38:42+00:00"
+   "modified": "2026-12-06T16:06:44+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ZMB_hs2_2024.json",
+   "bytes": 90495,
+   "sha256": "b339975a71299da5832ac2fa2deb23468bb5e5dbba1ea2f39a15ecea2cba4c71",
+   "modified": "2026-12-06T15:39:11+00:00"
   },
   {
    "path": "data/raw/comtrade/ZMB_hs2_2025.json",
    "bytes": 88530,
    "sha256": "f1fc54797e08d57a7a780be2935bc1aff79917413ac5530abca3fa658cdccfb6",
-   "modified": "2026-12-06T16:16:18+00:00"
+   "modified": "2026-12-06T15:47:30+00:00"
   },
   {
    "path": "data/raw/comtrade/ZMB_partners_2025.json",
    "bytes": 122377,
    "sha256": "0416056f0c0d063edda1ace8ca589e30011074b8d0545ce487ac62c0ef5d6837",
-   "modified": "2026-12-06T16:38:42+00:00"
+   "modified": "2026-12-06T16:06:44+00:00"
+  },
+  {
+   "path": "data/raw/comtrade/ZWE_hs2_2024.json",
+   "bytes": 86468,
+   "sha256": "06b96a861e1b9d68a37076d93e9c604f8f31f78fa1b04ba19da967dbb84fb227",
+   "modified": "2026-12-06T15:39:11+00:00"
   },
   {
    "path": "data/raw/comtrade/ZWE_hs2_2025.json",
    "bytes": 86499,
    "sha256": "672799bafcb83a401de7cff5e4cf0ab045585a65e89ffb6a2f3752ca94c1c7ab",
-   "modified": "2026-12-06T16:16:18+00:00"
+   "modified": "2026-12-06T15:47:30+00:00"
   },
   {
    "path": "data/raw/comtrade/ZWE_partners_2025.json",
    "bytes": 102699,
    "sha256": "61a5fd708b506b5412688bc3fb519bbe888deaaf8de405bdfd0b0f2dabdff109",
-   "modified": "2026-12-06T16:39:04+00:00"
+   "modified": "2026-12-06T16:06:46+00:00"
   },
   {
    "path": "data/raw/comtrade/ref_hs.json",
    "bytes": 1721586,
    "sha256": "795ed9f62364fef97328192f89ebe705f7013937f75ef1a5811c2c41402dcccb",
-   "modified": "2026-12-06T16:08:11+00:00"
+   "modified": "2026-12-06T15:35:48+00:00"
   },
   {
    "path": "data/raw/comtrade/ref_partners.json",
    "bytes": 76506,
    "sha256": "e6f99379fea41e1ed808eb13e258edba2f90e7fc511bc3adacf874df87397a30",
-   "modified": "2026-12-06T16:08:09+00:00"
+   "modified": "2026-12-06T15:35:45+00:00"
   },
   {
    "path": "data/raw/comtrade/ref_reporters.json",
    "bytes": 64639,
    "sha256": "1b03c5c1a546bd72eb227221f1668dc70b201918782de1be4903c8b1239537e9",
-   "modified": "2026-12-06T16:08:08+00:00"
+   "modified": "2026-12-06T15:35:43+00:00"
   },
   {
    "path": "data/raw/comtrade/totals_2022.json",
    "bytes": 166835,
-   "sha256": "1adc11791dc5ee8e0f91bf0c45663420f533a4bc9ca4ca8c484054215367e21b",
-   "modified": "2026-12-06T16:09:19+00:00"
+   "sha256": "4aef40f26fec623bc9f7882ad8cf537304c2e5a914355fb28bae0efd30a42416",
+   "modified": "2026-12-06T15:36:36+00:00"
   },
   {
    "path": "data/raw/comtrade/totals_2023.json",
    "bytes": 165849,
-   "sha256": "3338774b704db77901a1a6196c4c95ecdacda4b2c39953a330a8b313250f7cc0",
-   "modified": "2026-12-06T16:08:58+00:00"
+   "sha256": "3cec81eaaa336f0f11962d43b9bcade5512c697dd15a95b2c3929afc782c397c",
+   "modified": "2026-12-06T15:36:16+00:00"
   },
   {
    "path": "data/raw/comtrade/totals_2024.json",
-   "bytes": 148007,
-   "sha256": "b1640ebb0ee28eda08ba40ded687158a7c797bef6af35f5075280d2f94c0ba7e",
-   "modified": "2026-12-06T16:08:35+00:00"
+   "bytes": 148006,
+   "sha256": "cc00beeb50b9bd85c07509510bde896d08f49ecdde653074e8bdeb21a953bf4f",
+   "modified": "2026-12-06T15:35:50+00:00"
   },
   {
    "path": "data/raw/comtrade/totals_2025.json",
    "bytes": 129180,
    "sha256": "b9af4772c0e99258e24d50f4be2c26c216e1fe033d6d6f1c7c670c1b58275ce2",
-   "modified": "2026-12-06T16:08:13+00:00"
+   "modified": "2026-12-06T15:44:38+00:00"
   },
   {
    "path": "data/raw/countries.json",
@@ -2125,19 +3229,29 @@
    "source": "UN Comtrade (public preview API), Source: UN Comtrade",
    "flow": "X (수출, 재수출 포함)",
    "classification": "HS (보고 당시 판)",
-   "retrieved_at": "2026-11-21",
-   "countries": 162,
+   "retrieved_at": "2026-12-07",
+   "countries": 163,
    "by_year": {
-    "2024": 142,
-    "2023": 18,
+    "2025": 125,
+    "2024": 20,
+    "2023": 16,
     "2022": 2
    },
    "no_reporter_code": [
     "LIE",
     "MCO"
    ],
+   "requested_years": [
+    2025,
+    2024,
+    2023,
+    2022
+   ],
    "warnings": [],
-   "refresh_outcome": "failure"
+   "refresh_outcome": "success_local_followup",
+   "workflow_refresh_outcome": "failure",
+   "workflow_error": "urllib.error.HTTPError: HTTP Error 403: Quota Exceeded",
+   "retrieved_timezone": "Asia/Seoul"
   },
   "agri": {
    "source": "FAO. FAOSTAT: Crops and livestock products (QCL). Licence: CC-BY-4.0. https://www.fao.org/faostat/en/#data/QCL",
@@ -2317,7 +3431,39 @@
    "refresh_outcome": "not_refreshed"
   }
  },
- "raw_total_bytes": 132366403,
+ "raw_total_bytes": 150351278,
  "refresh_completed_at": "2026-12-06T16:44:38+00:00",
- "refresh_run_url": "https://github.com/raspos/sahoegwabudo/actions/runs/47670987164"
+ "refresh_run_url": "https://github.com/raspos/sahoegwabudo/actions/runs/47670987164",
+ "editorial_followup": {
+  "applied_at": "2026-12-06T16:45:23+00:00",
+  "code_commit": "07fc2a050b069bcfafb03504556fa8d114da505e",
+  "source": "GBP: Wikidata collection run 47668830415; missing capital labels: previously validated Korean names with identical English names",
+  "changes": [
+   {
+    "country": "GBR",
+    "field": "currency.GBP.name_ko",
+    "before": "영국의 경제",
+    "after": "파운드 스털링"
+   },
+   {
+    "country": "ZWE",
+    "field": "currency.GBP.name_ko",
+    "before": "영국의 경제",
+    "after": "파운드 스털링"
+   }
+  ],
+  "numeric_changes": 0
+ },
+ "trade_followup": {
+  "applied_at": "2026-12-06T16:47:01+00:00",
+  "collection_completed_at": "2026-12-06T16:12:46+00:00",
+  "method": "Previously completed local collection on this machine, validated before the runner quota error; no new requests",
+  "validation": {
+   "errors": 0,
+   "warnings": 0,
+   "app_tests": 55,
+   "build": "passed"
+  },
+  "source_sha256": "e99853e5ce17773324ac7cf2fee3ebfa7576029b4d6c2b06bbb20bf87f54485d"
+ }
 }
