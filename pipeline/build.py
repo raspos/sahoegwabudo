@@ -61,6 +61,8 @@ CAPITAL_NOTE = {
     "PSE": "수도의 지위를 두고 국제적으로 이견이 있습니다.",
 }
 CAPITAL_KO_SHORT = {"서울특별시": "서울", "도쿄도": "도쿄", "베이징시": "베이징"}
+# 2026-12-06 Wikidata 재수집으로 확인. 기존 캐시의 '영국의 경제'는 통화명이 아니다.
+CURRENCY_KO_OVERRIDE = {"GBP": "파운드 스털링"}
 SUBREGION_KO = {
     "Australia and New Zealand": "오스트레일리아·뉴질랜드", "Caribbean": "카리브해", "Central America": "중앙아메리카",
     "Central Asia": "중앙아시아", "Central Europe": "중부 유럽", "Eastern Africa": "동아프리카", "Eastern Asia": "동아시아",
@@ -97,14 +99,14 @@ def build_countries():
         errors.append(f"옵서버 국가 수가 2가 아님: {len(obs)}")
 
     # Wikidata 원자료가 없거나 깨졌으면(요청 제한·장애) 기존 서비스 자료의 한국어 명칭을 그대로 쓴다
-    prev = {}
+    prev = ({c["id"]: c for c in load(OUT / "countries.json")}
+            if (OUT / "countries.json").exists() else {})
     try:
         wd = load(RAW / "wikidata_capital_lang_currency.json")["results"]["bindings"]
         codes = load(RAW / "wikidata_codes_ko.json")["results"]["bindings"]
     except Exception as e:  # noqa: BLE001
         wd, codes = [], []
-        if (OUT / "countries.json").exists():
-            prev = {c["id"]: c for c in load(OUT / "countries.json")}
+        if prev:
             warnings.append(f"Wikidata 원자료 없음({type(e).__name__}): 기존 public/data 한국어 명칭 사용")
         else:
             errors.append("Wikidata 원자료와 기존 국가 자료가 모두 없음")
@@ -130,8 +132,6 @@ def build_countries():
             ko = next((k for e, k in wcaps if e == cp and k), None)
             if not ko and len(caps_en) == 1:
                 ko = CAPITAL_KO_MANUAL.get(iso3)
-            if not ko and wd:
-                warnings.append(f"{iso3} 수도 한국어명 없음: {cp} (영어 표기 사용)")
             caps_ko.append(ko or cp)
         caps_ko = [CAPITAL_KO_SHORT.get(c, c) for c in caps_ko]
         langs = x.get("languages") or {}
@@ -140,17 +140,22 @@ def build_countries():
         currencies = [{"code": code, "name_en": v.get("name"), "symbol": v.get("symbol"),
                        "name_ko": code_ko.get(("currency", code))} for code, v in cur.items()]
         old = prev.get(iso3)
-        if old:  # Wikidata 대체: 원자료 영어 표기가 그대로일 때만 기존 한국어 명칭을 잇는다
+        if old:  # 부분 응답에서도 영어 표기가 그대로인 기존 한국어 명칭을 잇는다
             if old.get("capital_en") == caps_en:
-                caps_ko = old["capital_ko"]
-            if old.get("languages_en") == sorted(langs.values()):
+                caps_ko = [ko if ko != en else old["capital_ko"][j]
+                           for j, (en, ko) in enumerate(zip(caps_en, caps_ko))]
+            if not codes and old.get("languages_en") == sorted(langs.values()):
                 langs_ko = old["languages_ko"]
             old_cur = {c["code"]: c.get("name_ko") for c in old.get("currencies", [])}
             for cu in currencies:
                 cu["name_ko"] = cu["name_ko"] or old_cur.get(cu["code"])
         for cu in currencies:
-            if not cu["name_ko"] and not prev:
+            cu["name_ko"] = CURRENCY_KO_OVERRIDE.get(cu["code"], cu["name_ko"])
+            if not cu["name_ko"]:
                 warnings.append(f"{iso3} 통화 한국어명 없음: {cu['code']}")
+        for en, ko in zip(caps_en, caps_ko):
+            if en == ko:
+                warnings.append(f"{iso3} 수도 한국어명 없음: {en} (영어 표기 사용)")
         sub = x.get("subregion", "")
         if sub not in SUBREGION_KO:
             errors.append(f"{iso3} 지역 번역 없음: {sub}")
