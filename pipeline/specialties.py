@@ -100,8 +100,11 @@ def main(refresh=False):
                                        "shared_with": [x for x in isos if x != iso]})
 
     # ── EU 지리적 표시 ──
+    gi_retrieved_at = time.strftime("%Y-%m-%d")
     try:
         gi = fetch_gi(refresh)
+        if RAW.exists():
+            gi_retrieved_at = time.strftime("%Y-%m-%d", time.localtime(RAW.stat().st_mtime))
     except Exception as e:  # noqa: BLE001
         prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else None
         if not prev:
@@ -109,6 +112,7 @@ def main(refresh=False):
             gi = {"results": []}
         else:
             warnings.append(f"GI 등록부 수집 실패, 기존 값 유지: {e}")
+            gi_retrieved_at = prev["meta"].get("gi_retrieved_at", prev["meta"]["retrieved_at"])
             for iso, v in prev["countries"].items():
                 out[iso]["gi"], out[iso]["gi_total"] = v["gi"], v["gi_total"]
             gi = {"results": []}
@@ -144,7 +148,10 @@ def main(refresh=False):
         v["unesco"].sort(key=lambda x: (x["kind"] != "food", x["year"]))
     meta = {"unesco": "UNESCO Intangible Cultural Heritage, Representative List / Urgent Safeguarding List (음식·음료·공예 종목)",
             "unesco_elements": n_unesco, "gi": "EU geographical indications register eAmbrosia (Registered)",
-            "gi_register_url": GI_REGISTER, "retrieved_at": time.strftime("%Y-%m-%d"), "warnings": warnings[:30]}
+            "gi_register_url": GI_REGISTER, "retrieved_at": gi_retrieved_at,
+            "gi_retrieved_at": gi_retrieved_at,
+            "unesco_reference_date": "2026-02-23", "unesco_extracted_at": "2026-11-21",
+            "warnings": warnings[:30]}
     covered = sum(1 for v in out.values() if v["unesco"] or v["gi"])
     print(f"UNESCO 종목 {n_unesco}, 나라 {covered}개국 (UNESCO {sum(1 for v in out.values() if v['unesco'])}, "
           f"GI {sum(1 for v in out.values() if v['gi'])}), errors={len(errors)} warnings={len(warnings)}")
