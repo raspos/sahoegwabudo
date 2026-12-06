@@ -2,6 +2,7 @@
  "errors": [],
  "warnings": [
   "KIR 통화 한국어명 없음: KID",
+  "NOR 수도 한국어명 없음: Oslo (영어 표기 사용)",
   "TUV 통화 한국어명 없음: TVD",
   "VEN 통화 한국어명 없음: VES",
   "인접국 비대칭 제거: LKA→IND (상대국 원자료에 없음)",
