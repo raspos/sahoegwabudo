@@ -1,9 +1,7 @@
 {
  "errors": [],
  "warnings": [
-  "KIR 통화 한국어명 없음: KID",
-  "TUV 통화 한국어명 없음: TVD",
-  "VEN 통화 한국어명 없음: VES",
+  "Wikidata 원자료 없음(FileNotFoundError): 기존 public/data 한국어 명칭 사용",
   "인접국 비대칭 제거: LKA→IND (상대국 원자료에 없음)",
   "life_exp BIH 1991→1992 25% 넘는 변화: 71.813→51.967",
   "life_exp BIH 1993→1994 25% 넘는 변화: 50.894→66.603",
