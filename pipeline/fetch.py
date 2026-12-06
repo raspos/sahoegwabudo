@@ -27,7 +27,7 @@ BASE_SOURCES = {
     "ne_50m_admin_0_countries.geojson": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
 }
 
-WB_YEARS = "1990:2025"
+WB_YEARS = f"1990:{time.gmtime().tm_year - 1}"
 
 
 def get(url: str, headers: dict | None = None, timeout: int = 120) -> bytes:

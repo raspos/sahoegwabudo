@@ -25,7 +25,8 @@ from hs2_ko import HS2_KO  # noqa: E402
 sys.stdout.reconfigure(encoding="utf-8")
 API = "https://comtradeapi.un.org/public/v1/preview/C/A/HS"
 REF = "https://comtradeapi.un.org/files/v1/app/reference/{}.json"
-YEARS = [2024, 2023, 2022]
+# 최신 완료연도부터 조회하고, 기존 2022년까지의 자료를 결측 시 대체 자료로 남긴다.
+YEARS = list(range(time.gmtime().tm_year - 1, 2021, -1))
 # 상위 5개 상대국에서 뺄 항목 (총액에는 남긴다): 미상 지역·선박 연료·자유무역지대·특수 범주
 NON_PARTNER = {0, 837, 838, 839, 899}
 # 195개국 목록 밖의 상대 지역: 원자료 이름을 직역한다 (다른 이름으로 바꾸지 않는다)
@@ -168,6 +169,7 @@ def main(refresh=False):
     meta = {"source": "UN Comtrade (public preview API), Source: UN Comtrade", "flow": "X (수출, 재수출 포함)",
             "classification": "HS (보고 당시 판)", "retrieved_at": time.strftime("%Y-%m-%d"),
             "countries": len(out), "by_year": by_year, "no_reporter_code": no_reporter,
+            "requested_years": YEARS,
             "warnings": warnings}
     print(f"countries={len(out)} by_year={by_year} calls={calls[0]} errors={len(errors)} warnings={len(warnings)}")
     if errors or len(out) < 150:

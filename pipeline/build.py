@@ -449,7 +449,7 @@ def write_manifest(indicators, report) -> None:
             "countries": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
             "map": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
             "korean_labels": "https://query.wikidata.org/sparql (P36 수도, P498 통화, P220 언어)",
-            "stats": "https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&per_page=20000&date=1990:2025",
+            "stats": f"https://api.worldbank.org/v2/country/all/indicator/{{code}}?format=json&per_page=20000&date=1990:{time.gmtime().tm_year - 1}",
         },
         "indicators": [{"id": i["indicator_id"], "code": i["source_code"], "ref_year": i["ref_year"],
                         "ref_count": i["ref_count"], "latest_year": i["latest_year"],
