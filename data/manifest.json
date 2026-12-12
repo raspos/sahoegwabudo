@@ -2554,5 +2554,948 @@
  },
  "raw_total_bytes": 135910571,
  "refresh_completed_at": "2026-12-11T06:14:50+00:00",
- "refresh_run_url": "https://github.com/raspos/sahoegwabudo/actions/runs/48721542940"
+ "refresh_run_url": "https://github.com/raspos/sahoegwabudo/actions/runs/48721542940",
+ "editorial_followup": {
+  "applied_at": "2026-12-06T16:45:23+00:00",
+  "code_commit": "07fc2a050b069bcfafb03504556fa8d114da505e",
+  "source": "GBP: Wikidata collection run 47668830415; missing capital labels: previously validated Korean names with identical English names",
+  "changes": [
+   {
+    "country": "GBR",
+    "field": "currency.GBP.name_ko",
+    "before": "영국의 경제",
+    "after": "파운드 스털링"
+   },
+   {
+    "country": "ZWE",
+    "field": "currency.GBP.name_ko",
+    "before": "영국의 경제",
+    "after": "파운드 스털링"
+   }
+  ],
+  "numeric_changes": 0
+ },
+ "previous_trade_snapshot": {
+  "published_commit": "d18461d26ca3efea0abed59a9b51fcbc99c68774",
+  "refresh_run_url": "https://github.com/raspos/sahoegwabudo/actions/runs/47670987164",
+  "refresh_completed_at": "2026-12-06T16:44:38+00:00",
+  "module": {
+   "source": "UN Comtrade (public preview API), Source: UN Comtrade",
+   "flow": "X (수출, 재수출 포함)",
+   "classification": "HS (보고 당시 판)",
+   "retrieved_at": "2026-12-07",
+   "countries": 163,
+   "by_year": {
+    "2025": 125,
+    "2024": 20,
+    "2023": 16,
+    "2022": 2
+   },
+   "no_reporter_code": [
+    "LIE",
+    "MCO"
+   ],
+   "requested_years": [
+    2025,
+    2024,
+    2023,
+    2022
+   ],
+   "warnings": [],
+   "refresh_outcome": "success_local_followup",
+   "workflow_refresh_outcome": "failure",
+   "workflow_error": "urllib.error.HTTPError: HTTP Error 403: Quota Exceeded",
+   "retrieved_timezone": "Asia/Seoul"
+  },
+  "trade_followup": {
+   "applied_at": "2026-12-06T16:47:01+00:00",
+   "collection_completed_at": "2026-12-06T16:12:46+00:00",
+   "method": "Previously completed local collection on this machine, validated before the runner quota error; no new requests",
+   "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "app_tests": 55,
+    "build": "passed"
+   },
+   "source_sha256": "e99853e5ce17773324ac7cf2fee3ebfa7576029b4d6c2b06bbb20bf87f54485d"
+  },
+  "raw_files_outside_current_refresh": [
+   {
+    "path": "data/raw/comtrade/AGO_hs2_2024.json",
+    "bytes": 93527,
+    "sha256": "80095e461734514d83d2cbe459d2e38139a35a93b6f53af5d45bba5303a537cd",
+    "modified": "2026-12-06T15:36:40+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AGO_partners_2024.json",
+    "bytes": 142598,
+    "sha256": "5781a2d2fcd32c27828a37fd059ca3c26b020b858cd5b724c4a721058c69fbaf",
+    "modified": "2026-12-06T15:39:36+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AND_hs2_2024.json",
+    "bytes": 79356,
+    "sha256": "819ddb72194965d4eab422393cbcbf57759c424f0a7aa149a232b727efdf4139",
+    "modified": "2026-12-06T15:36:40+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AND_partners_2024.json",
+    "bytes": 113091,
+    "sha256": "790d9719e930e9e7979197a1366494c3d71b0bc81953e80c91a54def4fc7fc6a",
+    "modified": "2026-12-06T15:39:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ARG_hs2_2024.json",
+    "bytes": 85523,
+    "sha256": "624d5e9b44c4b84c184876f4903dc9f80188e76d24255c28d4773ac7c50cdef1",
+    "modified": "2026-12-06T15:36:40+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ARG_partners_2024.json",
+    "bytes": 151174,
+    "sha256": "cae4ec41858524b8b55d7cb825b9e3747c76fcd022bd05b8d507b3f4f0ed3bb5",
+    "modified": "2026-12-06T15:39:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ARM_hs2_2024.json",
+    "bytes": 94160,
+    "sha256": "9a9c4c048055940418c5cbc6efc263ae27e489bf07edc3e2c2cac0de50711392",
+    "modified": "2026-12-06T15:36:40+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ARM_partners_2024.json",
+    "bytes": 106313,
+    "sha256": "2ec32d572d21c3fc7136891d54b0286db7ff346d411fe824ab91312978cf1fcb",
+    "modified": "2026-12-06T15:40:23+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AUS_hs2_2024.json",
+    "bytes": 95725,
+    "sha256": "318d4c729e23b80fb202a19ad93600afd67e912fe8f0978af4ddd0c5b76da7c7",
+    "modified": "2026-12-06T15:36:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AUS_partners_2024.json",
+    "bytes": 210493,
+    "sha256": "923de271ba2701630718ed44d29ba406e8cf335fe6dcafff77bbf076c3e3568f",
+    "modified": "2026-12-06T15:40:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AUT_hs2_2024.json",
+    "bytes": 95648,
+    "sha256": "3c2b2dbfb57cb084815eecbd4c93fba416ec4da6cba828d4d1ec3878b256946a",
+    "modified": "2026-12-06T15:36:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AUT_partners_2024.json",
+    "bytes": 221358,
+    "sha256": "c4ebebefd02118568a3a4e6df2ae0ec164055e5710b6377010848b1d7db8c1c3",
+    "modified": "2026-12-06T15:40:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AZE_hs2_2024.json",
+    "bytes": 90237,
+    "sha256": "dc19cd6cd500341584492042afb693ee28a61905bf5932c96e8a0c516a38565a",
+    "modified": "2026-12-06T15:36:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/AZE_partners_2024.json",
+    "bytes": 121211,
+    "sha256": "fc7f96aef5dc5f05e09f5802f09cb534861b3d7cc0bd035bfe4a274fbff3861b",
+    "modified": "2026-12-06T15:41:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BEL_hs2_2024.json",
+    "bytes": 95738,
+    "sha256": "718e1589fcaefa6e475a590d3b601f50cffa7ca9cd64772066749beb79681672",
+    "modified": "2026-12-06T15:36:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BEL_partners_2024.json",
+    "bytes": 230449,
+    "sha256": "dbba8b042f3c93231abc331ff09e9d4297cb15c03a48aa1c4d43e451a3ceff16",
+    "modified": "2026-12-06T15:41:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BEN_hs2_2024.json",
+    "bytes": 82431,
+    "sha256": "6f3c679dee075f3ce2281b0c8578209c635b37c553b3720824e0601e6b83d2f1",
+    "modified": "2026-12-06T15:36:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BEN_partners_2024.json",
+    "bytes": 106494,
+    "sha256": "7a2cf02e7d1a15895e24653a5eebb0b44797ff12519c4ba6f08cad134f4d6470",
+    "modified": "2026-12-06T15:41:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BFA_hs2_2024.json",
+    "bytes": 80539,
+    "sha256": "6b7618a3f82bccd40e245c6b7186da629bbacfcf6525ad0c8692d0e04ec25c4a",
+    "modified": "2026-12-06T15:36:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BFA_partners_2024.json",
+    "bytes": 97730,
+    "sha256": "4803f9303c2b13b37333eb854fbc975fbe91760eb33736c67e5deb6db229fe34",
+    "modified": "2026-12-06T15:41:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BGR_hs2_2024.json",
+    "bytes": 94674,
+    "sha256": "10287bd311fc050807cb7c2f1c9cd42e796cb9284f500bfec1b0211572f943a2",
+    "modified": "2026-12-06T15:36:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BGR_partners_2024.json",
+    "bytes": 209504,
+    "sha256": "d695027d484b0b060496dab64a486cdf728838b350c479ac6c31562166f77f8b",
+    "modified": "2026-12-06T15:41:39+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BHS_hs2_2024.json",
+    "bytes": 80988,
+    "sha256": "e0827a9b7dd6bbe83e88f549235587748806a6aa5bc4ed13eba5ece0b802afc5",
+    "modified": "2026-12-06T15:36:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BHS_partners_2024.json",
+    "bytes": 53899,
+    "sha256": "546aeddfff486dee7c57825d7dd8f25255df666052df82f917ee69256c0c1e1d",
+    "modified": "2026-12-06T15:41:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BIH_hs2_2024.json",
+    "bytes": 95436,
+    "sha256": "1ed5549c8690bbea7b75ee8bab16c4257d2645e14a8eaaab1fbf24bb8248ec54",
+    "modified": "2026-12-06T15:36:53+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BIH_partners_2024.json",
+    "bytes": 131287,
+    "sha256": "abe7471784fd5172170520c55759e06694778bacf3efc917abce61e3f86fccd8",
+    "modified": "2026-12-06T15:41:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BLZ_hs2_2024.json",
+    "bytes": 69504,
+    "sha256": "9655705cdc9ca0d1239353aee3b9d14a435eb197cd217b14b8c7cafe1730ae04",
+    "modified": "2026-12-06T15:36:53+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BLZ_partners_2024.json",
+    "bytes": 66945,
+    "sha256": "00dc594da83518ae596463090393edfa61d225d94d43208bc37f14a73cf95be3",
+    "modified": "2026-12-06T15:41:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BOL_hs2_2024.json",
+    "bytes": 91158,
+    "sha256": "621ce9c130f753edcc5acf4f01c6062204f67ee29bb115c99c5a9b515c130dc2",
+    "modified": "2026-12-06T15:36:53+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BOL_partners_2024.json",
+    "bytes": 114186,
+    "sha256": "c5edb3ca8ae5b1705e6e545ae0381c85fa0d9557c0e40983680f8d26977e4ace",
+    "modified": "2026-12-06T15:41:44+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRA_hs2_2024.json",
+    "bytes": 94329,
+    "sha256": "ea41136e2dbd917c4df3555672409c6ee87af154bd84683ae96e929470535077",
+    "modified": "2026-12-06T15:36:53+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRA_partners_2024.json",
+    "bytes": 225638,
+    "sha256": "a00a63b3ae88a6c61c1615aa7991dbbc5d112c677102f335b937b02d2e8e1918",
+    "modified": "2026-12-06T15:42:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRB_hs2_2024.json",
+    "bytes": 83027,
+    "sha256": "38e2b4490cb6fab46b722ebf92f28decc59dc859229010a96dbb1da535b3e6ee",
+    "modified": "2026-12-06T15:36:53+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRB_partners_2024.json",
+    "bytes": 102887,
+    "sha256": "bf59878289dc8a10010ffe64a6203b2b52bca555622af4da2caebd603b80ea82",
+    "modified": "2026-12-06T15:42:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRN_hs2_2024.json",
+    "bytes": 74557,
+    "sha256": "0561a87f7c769a32af32a376ccd6a91936ee0aae222901c9a9441d37372a6c79",
+    "modified": "2026-12-06T15:37:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/BRN_partners_2024.json",
+    "bytes": 63130,
+    "sha256": "51bee7569eee3c85501195ee76084435349e32ec19c0e6cf6649ae8a2666900f",
+    "modified": "2026-12-06T15:42:31+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CAN_hs2_2024.json",
+    "bytes": 95910,
+    "sha256": "92fd9eefeb0c53443378e616af53778a71fed0e2a77dcc85c91ad9818fa5da73",
+    "modified": "2026-12-06T15:37:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CAN_partners_2024.json",
+    "bytes": 217725,
+    "sha256": "7fdf6f3b4c6ea4189c4c006e4386a3646710544210aa6e3ecceaa4d6d8304c8b",
+    "modified": "2026-12-06T15:42:55+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHE_hs2_2024.json",
+    "bytes": 94750,
+    "sha256": "e03a43c622038004a956cb058a66c263541d164e5e5434545bf7117cd688e5ba",
+    "modified": "2026-12-06T15:37:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHE_partners_2024.json",
+    "bytes": 219678,
+    "sha256": "803d2efe93f1cfe5909c5d552f3aeeec4072e68d512edb901b85250df23df8f1",
+    "modified": "2026-12-06T15:43:19+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHL_hs2_2024.json",
+    "bytes": 93659,
+    "sha256": "e56e5a89cdaf77fd71805690b81a03cd84651c3e22c13b7effc27b0ec8f601cb",
+    "modified": "2026-12-06T15:37:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHL_partners_2024.json",
+    "bytes": 175763,
+    "sha256": "c60d126b81a23c050b0f9f6e9660ff666808a82e3c398be96018c59101885cc8",
+    "modified": "2026-12-06T15:43:19+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHN_hs2_2024.json",
+    "bytes": 95620,
+    "sha256": "802674e5d1c82d75c74c40528c50439653c80f387bb0c0ee3e25470abb6a9de1",
+    "modified": "2026-12-06T15:37:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CHN_partners_2024.json",
+    "bytes": 213665,
+    "sha256": "4b19730c3353d054d614e882f204cbd661ca856671f34132f75597a9d1a85603",
+    "modified": "2026-12-06T15:43:42+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CIV_hs2_2024.json",
+    "bytes": 94442,
+    "sha256": "1651a4e2f1981e8d178b27ab4b198f873167df7047ce8c5fa5c8b0fd281460cc",
+    "modified": "2026-12-06T15:37:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CIV_partners_2024.json",
+    "bytes": 137504,
+    "sha256": "579e652fe1fb563f1148eeb6bdd365b0f7aa3b21a8f47e6ba96728e245d18a01",
+    "modified": "2026-12-06T15:43:42+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/COD_hs2_2024.json",
+    "bytes": 77585,
+    "sha256": "e679ced507bb36208a18900141bf2e68206aac5b91f10210ed74c79fb22f852d",
+    "modified": "2026-12-06T15:37:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/COD_partners_2024.json",
+    "bytes": 113512,
+    "sha256": "00b8db319b274a544e858025fad02c53849bdfbe10874fb40ccd9108f90f1a26",
+    "modified": "2026-12-06T15:44:06+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/COL_hs2_2024.json",
+    "bytes": 95424,
+    "sha256": "3fdbe43b3c4fea238c0483dbd93523878a85f99b9b9224475150b9ec2eb02066",
+    "modified": "2026-12-06T15:37:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/COM_hs2_2024.json",
+    "bytes": 47946,
+    "sha256": "6637f4678a9738687d47fe9c842372858509c5fac890ab73a5977e04c2217066",
+    "modified": "2026-12-06T15:37:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CPV_hs2_2024.json",
+    "bytes": 9832,
+    "sha256": "d96769e4197651a4b7b4e3f1c08a48304e09c6be90ff5759519afdae840145b9",
+    "modified": "2026-12-06T15:37:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CRI_hs2_2024.json",
+    "bytes": 92449,
+    "sha256": "f4604a4a65b285bd73b4ea9f78d621e7d6ea9b56b912cc65f18d7ccdb47ec524",
+    "modified": "2026-12-06T15:37:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CYP_hs2_2024.json",
+    "bytes": 91402,
+    "sha256": "d91017fc1b4abf326fd2977df3242615f57bbc63848ae7611f11212c312d731a",
+    "modified": "2026-12-06T15:37:08+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/CZE_hs2_2024.json",
+    "bytes": 95398,
+    "sha256": "d14035a9bab13a64624f9d64df8cea3fd36af86b9f42851b8f2127c733f97223",
+    "modified": "2026-12-06T15:37:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/DEU_hs2_2024.json",
+    "bytes": 95931,
+    "sha256": "43211a27273a94d36bfee697081f9df4743dc8c252716e1639f74c76fe205f9c",
+    "modified": "2026-12-06T15:37:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/DNK_hs2_2024.json",
+    "bytes": 95748,
+    "sha256": "b36f0b0829c943f7a0559661b99decbf737053045b282c8522edd2e5a859e1ae",
+    "modified": "2026-12-06T15:37:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/DOM_hs2_2024.json",
+    "bytes": 92562,
+    "sha256": "6000e5804e32b271ee4e0d5184504e405352077c9911ee17323ca154d49a4d98",
+    "modified": "2026-12-06T15:37:34+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ECU_hs2_2024.json",
+    "bytes": 94421,
+    "sha256": "bda069cc2909eaefee17c6c905d5b4d0c3d93decb39fc9a292eab6646b1717bf",
+    "modified": "2026-12-06T15:37:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/EGY_hs2_2024.json",
+    "bytes": 94658,
+    "sha256": "0c8fca3a3383ebbc4760fae70aeb280a34a53d45cac4fd86e7443a1fd04e054c",
+    "modified": "2026-12-06T15:37:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ESP_hs2_2024.json",
+    "bytes": 95904,
+    "sha256": "c02eab31b62915b430ebf479a9fc0a84334490340cb3dfcac637119438d0d7f3",
+    "modified": "2026-12-06T15:37:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/EST_hs2_2024.json",
+    "bytes": 95420,
+    "sha256": "ef9b3e528c4139cfed98d83fa5c23766961fb813493ab6823ecca4e7c6d5930b",
+    "modified": "2026-12-06T15:37:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/FIN_hs2_2024.json",
+    "bytes": 95631,
+    "sha256": "34c61a731ad2cfcab964af4f4af9492474e89b9b96484e3ea8ea71f95c10eeee",
+    "modified": "2026-12-06T15:37:46+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/FJI_hs2_2024.json",
+    "bytes": 91345,
+    "sha256": "79a21c5aa8b2763de790c3bd7c4e6293555b8e51ac9c6620ae6ed42851589c3a",
+    "modified": "2026-12-06T15:37:50+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/FRA_hs2_2024.json",
+    "bytes": 95914,
+    "sha256": "8ba2107cc135eab60cfef86acf047d3f3b24e82355824b98d412fabe3c614b06",
+    "modified": "2026-12-06T15:37:50+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GBR_hs2_2024.json",
+    "bytes": 95869,
+    "sha256": "cdd36f81ba24202be09e1c0574caa46aca62755021c08ad565bbfd9e0ee5dd2b",
+    "modified": "2026-12-06T15:37:50+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GEO_hs2_2024.json",
+    "bytes": 94482,
+    "sha256": "4ed626eb947fa52de00861413d1a4da070f8d6ecb9f6c5fc9a6338346282cf02",
+    "modified": "2026-12-06T15:37:50+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GHA_hs2_2024.json",
+    "bytes": 93463,
+    "sha256": "112151cbbdc9282453a4eb7ad3512fbc18fdd567e3024be54b9fec14d7038a77",
+    "modified": "2026-12-06T15:37:50+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GRC_hs2_2024.json",
+    "bytes": 95688,
+    "sha256": "4b2e0d1238357ed8cfa85f21d9c2c1ba67a45ebf7e3870db7badeb938ca935d1",
+    "modified": "2026-12-06T15:37:54+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GTM_hs2_2024.json",
+    "bytes": 94216,
+    "sha256": "6260ae4e16f7e575796b8095445137772f418b4fbfa90e18f5d22ec2b8ccef13",
+    "modified": "2026-12-06T15:37:54+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/GUY_hs2_2024.json",
+    "bytes": 90261,
+    "sha256": "237fc7e1fb066f83afc856fef167bc457de3963491da622577ba63ac6b14eeb5",
+    "modified": "2026-12-06T15:37:54+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/HRV_hs2_2024.json",
+    "bytes": 95292,
+    "sha256": "a57c0d22373775136209ec363dd617fcb26d3fb901457b1da5e61dd5e24ff593",
+    "modified": "2026-12-06T15:37:57+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/HUN_hs2_2024.json",
+    "bytes": 95711,
+    "sha256": "1617b91873cc9b18e25cfe4ebb5e5d451e6852aaae23be6b2412b62219307af7",
+    "modified": "2026-12-06T15:37:57+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/IDN_hs2_2024.json",
+    "bytes": 95799,
+    "sha256": "1ea1513b61c6eadaca0de5a0a3be2ceb415a31fb6a142a75394461d3e0305683",
+    "modified": "2026-12-06T15:37:57+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/IND_hs2_2024.json",
+    "bytes": 95876,
+    "sha256": "6ceeb8183f1c3c2d34f3d96fad1af9a31a451b2538064b2e3056d48c98a9504a",
+    "modified": "2026-12-06T15:37:57+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/IRL_hs2_2024.json",
+    "bytes": 95632,
+    "sha256": "be0e5420fa48e7b9a88b7a4867fc0ecf3c8ecbd917d939a43f7e23444b9213db",
+    "modified": "2026-12-06T15:38:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ISL_hs2_2024.json",
+    "bytes": 93302,
+    "sha256": "1f5478979d6cfc820a892d84a7528973d702d3788da4a7b2d34bcbfbb236a478",
+    "modified": "2026-12-06T15:38:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ISR_hs2_2024.json",
+    "bytes": 95280,
+    "sha256": "d0d3fb00a3b543479459ca48b14e75d89460340110741582c18f8972f9d239a2",
+    "modified": "2026-12-06T15:38:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ITA_hs2_2024.json",
+    "bytes": 95924,
+    "sha256": "86502f621531793abd8a174ead5c8aea1967be8d36900d76e44f273d84d4d57a",
+    "modified": "2026-12-06T15:38:00+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/JAM_hs2_2024.json",
+    "bytes": 87076,
+    "sha256": "4848ec26f6481da649873a464658f8a9f2143762acf8b9fb765d2258936dad57",
+    "modified": "2026-12-06T15:38:04+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/JPN_hs2_2024.json",
+    "bytes": 95803,
+    "sha256": "8cd14595a87a0386d95811b7d75e49163b4e9299488a6860fd56b3a16e0181fd",
+    "modified": "2026-12-06T15:38:04+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KAZ_hs2_2024.json",
+    "bytes": 94435,
+    "sha256": "39310738772c223086141c9b44f322ebfbec6f5c5685b544deb561f67618f60c",
+    "modified": "2026-12-06T15:38:04+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KEN_hs2_2024.json",
+    "bytes": 94523,
+    "sha256": "0bc49329da657df0068757c3b5d1579af577625f1a3f38fb5e43911ef7518721",
+    "modified": "2026-12-06T15:38:04+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KGZ_hs2_2024.json",
+    "bytes": 89191,
+    "sha256": "97f0cc9a819d2bff5b4cdc5b82bd4f487f2d5ea3011466213746d4fa5b26bcb9",
+    "modified": "2026-12-06T15:38:07+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KHM_hs2_2024.json",
+    "bytes": 95323,
+    "sha256": "e3a56acf3c82c56f26000c454dcf8fca980bd7ea66ce975d7064d76b34643f8f",
+    "modified": "2026-12-06T15:38:07+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KOR_hs2_2024.json",
+    "bytes": 94427,
+    "sha256": "6ac6cfca3ec3284802a32ca9b369aa0d30d10e8e24459cfc46df0e2e98f17af4",
+    "modified": "2026-12-06T15:38:07+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/KWT_hs2_2024.json",
+    "bytes": 95096,
+    "sha256": "16d79a28c5441e9e7291fa156d5fd2669d5f16f7082d9ce6ffee713dd942dee0",
+    "modified": "2026-12-06T15:38:07+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/LBR_hs2_2024.json",
+    "bytes": 53691,
+    "sha256": "cd7b0da4e9bf06d048fb9b6e31b5d71e48099205b0916d5ba11102eb6fef09c0",
+    "modified": "2026-12-06T15:38:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/LKA_hs2_2024.json",
+    "bytes": 94516,
+    "sha256": "8e20a50df7931ac00e4ee3edec7272bb30f4428a97334e2271144e548cc06ffb",
+    "modified": "2026-12-06T15:38:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/LTU_hs2_2024.json",
+    "bytes": 95324,
+    "sha256": "e424a7fcc352a0d908dde2a0e9207f1991a64ad7a9fd322c8e46988ae23d73a5",
+    "modified": "2026-12-06T15:38:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/LUX_hs2_2024.json",
+    "bytes": 95503,
+    "sha256": "4e457795cfd66a6c38561a091bcd97eff1aba7b2920ab4768841016c183ca5bc",
+    "modified": "2026-12-06T15:38:10+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/LVA_hs2_2024.json",
+    "bytes": 95568,
+    "sha256": "0033714bc3e7ab052aa90cd08db924ed6ea299894e1c02a1a3c9186b8afddda3",
+    "modified": "2026-12-06T15:38:28+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MAR_hs2_2024.json",
+    "bytes": 95651,
+    "sha256": "0d8c4114edc2aeb3845fe37845846b4ec363dbf14daf16c18cd16ab5d57ce89e",
+    "modified": "2026-12-06T15:38:28+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MDA_hs2_2024.json",
+    "bytes": 93066,
+    "sha256": "c3f52cbf2fd4255489f88a75add4e53f42be6631dd58c3f18afd81c75144f187",
+    "modified": "2026-12-06T15:38:28+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MDG_hs2_2024.json",
+    "bytes": 91373,
+    "sha256": "f23f097d8fc1388339d702967832ef2e17bcbac05d975b850a7c2dad36788505",
+    "modified": "2026-12-06T15:38:28+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MDV_hs2_2024.json",
+    "bytes": 38272,
+    "sha256": "9dd56461e6c6cccdeccc8ab3311ede39a9c2c2f6277fe078b1ef2286d2a8cfe6",
+    "modified": "2026-12-06T15:38:28+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MEX_hs2_2024.json",
+    "bytes": 95473,
+    "sha256": "024d3852a63ec8715255ea2d81d93c5d2bdddcdefc7b0eba696ee3e669a99c3f",
+    "modified": "2026-12-06T15:38:32+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MKD_hs2_2024.json",
+    "bytes": 94237,
+    "sha256": "163a1fa3b05929c5ca3025893c2c679ee03d368d9bb81e7682bb1ba4d0513e3c",
+    "modified": "2026-12-06T15:38:32+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MLT_hs2_2024.json",
+    "bytes": 91385,
+    "sha256": "d396e59636f1b69f5b52b692145bf9cd97345a6464ab44a6439db4160996ec2f",
+    "modified": "2026-12-06T15:38:32+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MMR_hs2_2024.json",
+    "bytes": 83554,
+    "sha256": "73b82b20e4310f5e9052ef97e2b621a2040578efc8f9ffe94d8fed0be388dccd",
+    "modified": "2026-12-06T15:38:32+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MNE_hs2_2024.json",
+    "bytes": 89381,
+    "sha256": "846661b5cb71408f8b55770a534d01366fd5634983648f90b9c9bd3cc5753e06",
+    "modified": "2026-12-06T15:38:35+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MOZ_hs2_2024.json",
+    "bytes": 90057,
+    "sha256": "cff0ff85d313a5c4268186b358142f2421ca71146e82756f3c4113989ec2745e",
+    "modified": "2026-12-06T15:38:35+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MRT_hs2_2024.json",
+    "bytes": 62799,
+    "sha256": "ebee3145fe25d18b90b07853157649569f78dcd55627625f05654265204b76bd",
+    "modified": "2026-12-06T15:38:35+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MUS_hs2_2024.json",
+    "bytes": 90474,
+    "sha256": "be116e6f5fd9b58cf2345cabee10f29dfa7c92654cfe9bfa2fa21160591f2ddd",
+    "modified": "2026-12-06T15:38:35+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MWI_hs2_2024.json",
+    "bytes": 85350,
+    "sha256": "6f35fd328b150f3f3ec62b4e871dc99f990dad885d0d515c1b56dfa664c82e25",
+    "modified": "2026-12-06T15:38:35+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/MYS_hs2_2024.json",
+    "bytes": 95807,
+    "sha256": "6bf4aa22952988e5cb25a43e57cd2fdee5c0e93a21532764a57d5fa7a5247677",
+    "modified": "2026-12-06T15:38:38+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NAM_hs2_2024.json",
+    "bytes": 96008,
+    "sha256": "e13639b222255ae874d303978c7d29fb4aa55af05bc4cd4a4331fa8c96627479",
+    "modified": "2026-12-06T15:38:38+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NER_hs2_2024.json",
+    "bytes": 65686,
+    "sha256": "06803bf695a4b8904aeba313907b6b553db61b50d94d9e7169c007a20a8f9c6f",
+    "modified": "2026-12-06T15:38:38+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NGA_hs2_2024.json",
+    "bytes": 74759,
+    "sha256": "53f10662cff81744dcf0bab4b3bedd91d85d6a76630eb6c03b021c96c955a625",
+    "modified": "2026-12-06T15:38:38+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NIC_hs2_2024.json",
+    "bytes": 90122,
+    "sha256": "d1a2f81a9bf89090d9bec43303ac681ba9e5804aa06e23e191ec5bdb6131708a",
+    "modified": "2026-12-06T15:38:38+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NLD_hs2_2024.json",
+    "bytes": 95868,
+    "sha256": "f3f91c71a50473bf254a850b7bdf861524156b9baa8eb4dcd892efeb9c9afc2e",
+    "modified": "2026-12-06T15:38:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NOR_hs2_2024.json",
+    "bytes": 95632,
+    "sha256": "5a62cbd96a4ceb07d3635628999b555bcb4030a5fafb274986b37a8ead7d99ea",
+    "modified": "2026-12-06T15:38:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/NZL_hs2_2024.json",
+    "bytes": 95686,
+    "sha256": "e9fdb1d9d5e4aa6740bbc9ac802aad3615d8c51123e2d469cf845bcc2c38fd75",
+    "modified": "2026-12-06T15:38:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/OMN_hs2_2024.json",
+    "bytes": 95516,
+    "sha256": "43fdc326253cad42a665cc84d3bc48a1ff36ec1b34e74d80b62aed9103c59356",
+    "modified": "2026-12-06T15:38:41+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PAK_hs2_2024.json",
+    "bytes": 94598,
+    "sha256": "c7f1b193f009f79e90cdb3b27793780ef9e8bc30516ff5596eda7f923ed312cf",
+    "modified": "2026-12-06T15:38:42+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PAN_hs2_2024.json",
+    "bytes": 88134,
+    "sha256": "1ff1385aa27aa537b3ec92be12d9e27feb7975ddd73a3c7b6f3de670d12d7f11",
+    "modified": "2026-12-06T15:38:45+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PER_hs2_2024.json",
+    "bytes": 95626,
+    "sha256": "dfd17af6095d7c2e7b903778c4e2691882c42ea39d06be8d7a31429db3b4ce87",
+    "modified": "2026-12-06T15:38:45+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PHL_hs2_2024.json",
+    "bytes": 94313,
+    "sha256": "13991bf3c8772cb5611bea1f11d85d972b759173a7a493dd66aa58583ac32426",
+    "modified": "2026-12-06T15:38:45+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/POL_hs2_2024.json",
+    "bytes": 95448,
+    "sha256": "7b0527b55f1c2a7418c7ba03da85cf732cf2d584bd569dc79944defc8cb54c1b",
+    "modified": "2026-12-06T15:38:45+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PRT_hs2_2024.json",
+    "bytes": 95714,
+    "sha256": "eef43d511195659f812d62a8e1164da08f1c247f9de5d252d089e710685cefa2",
+    "modified": "2026-12-06T15:38:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/PRY_hs2_2024.json",
+    "bytes": 89354,
+    "sha256": "c79c17fa4b480b5316650b0bc8cf126686fe442c4eeaae3cd6a671f301489f78",
+    "modified": "2026-12-06T15:38:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ROU_hs2_2024.json",
+    "bytes": 95547,
+    "sha256": "516e9b4547e34fc0af2e8ee90fb47c95e0b1d5b48e45c82571fdab41ddb87223",
+    "modified": "2026-12-06T15:38:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/RWA_hs2_2024.json",
+    "bytes": 92416,
+    "sha256": "7c7658088e0276ff39a986701fdad06fc20ce1544667ae1e6702eb6b83d5cb66",
+    "modified": "2026-12-06T15:38:49+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SAU_hs2_2024.json",
+    "bytes": 94695,
+    "sha256": "d0036272a4df1ca3202851e84471927f2c7add4261b54a9c6a620e82f106c0bc",
+    "modified": "2026-12-06T15:38:52+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SEN_hs2_2024.json",
+    "bytes": 88566,
+    "sha256": "749987d8ed3a2a10723265b8ce08e6411ed99242d7138eb122f795f4c9a6da5b",
+    "modified": "2026-12-06T15:38:52+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SGP_hs2_2024.json",
+    "bytes": 95766,
+    "sha256": "125a911647e6978b0d4ae2e160485dbb30bfdc941ff0141f96bc3db8294a6bb9",
+    "modified": "2026-12-06T15:38:52+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SLV_hs2_2024.json",
+    "bytes": 95263,
+    "sha256": "20131d94909f6d70941bda4340065db1e3607774a335226a4be7b22a00f780ce",
+    "modified": "2026-12-06T15:38:52+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SRB_hs2_2024.json",
+    "bytes": 95244,
+    "sha256": "b08a57fe428499a1979b1a32afb25cf1f357c26330bedac8e89beb689898e41a",
+    "modified": "2026-12-06T15:38:52+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/STP_hs2_2024.json",
+    "bytes": 44983,
+    "sha256": "88780f1af87e6546df14aa88ba8f98af7c6338f3a2443536d71a99650d4db9e9",
+    "modified": "2026-12-06T15:38:56+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SUR_hs2_2024.json",
+    "bytes": 78558,
+    "sha256": "bd64abd84d7762f0e7f82c6d324fde03d7d54d6590a9c8789a5090bbf61e1f1e",
+    "modified": "2026-12-06T15:38:56+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SVK_hs2_2024.json",
+    "bytes": 95704,
+    "sha256": "beb6c7bb0ed4afe961d64d7b47ce52d15c5c6d7b70b4a3d85065299c311ac1cf",
+    "modified": "2026-12-06T15:38:56+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SVN_hs2_2024.json",
+    "bytes": 95703,
+    "sha256": "1f1c51843b1333d94ccafe09c7b6a3366b38a9545bf8118552fbde5b81ff80a3",
+    "modified": "2026-12-06T15:38:56+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SWE_hs2_2024.json",
+    "bytes": 95816,
+    "sha256": "e1187eac2f05515bb2a3d6bfd540c2783700756e34c13c6c0c066ac216fc7f86",
+    "modified": "2026-12-06T15:38:56+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/SYC_hs2_2024.json",
+    "bytes": 62726,
+    "sha256": "18ba7a57a820bdbd3294078641cb5598855ac54d7533b2af6e54d9335eb290c7",
+    "modified": "2026-12-06T15:38:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/TGO_hs2_2024.json",
+    "bytes": 84542,
+    "sha256": "cdb6227f3257745927928fb07a4d7c41662025a324a06cafd2a738f01bba5eb8",
+    "modified": "2026-12-06T15:38:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/THA_hs2_2024.json",
+    "bytes": 94886,
+    "sha256": "a60622750039cb9f568c3ba708667d82d54b28737e26e50cb486aadf6ef286da",
+    "modified": "2026-12-06T15:38:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/TTO_hs2_2024.json",
+    "bytes": 93321,
+    "sha256": "f3e5196d853fbd93fcae5b2bd74435ee828a25649967146017ddae78b36f0eb9",
+    "modified": "2026-12-06T15:38:59+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/TUR_hs2_2024.json",
+    "bytes": 95506,
+    "sha256": "712c3741eada0de1f10b954abdba25cc6e3bb33106b689f8837f6ad2c56ac87f",
+    "modified": "2026-12-06T15:39:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/TZA_hs2_2024.json",
+    "bytes": 91499,
+    "sha256": "180db89e4d9d615bda25598371231b03982f6099df8a4fcd6e2faeb124bca875",
+    "modified": "2026-12-06T15:39:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/UGA_hs2_2024.json",
+    "bytes": 92313,
+    "sha256": "c3248ab8d2da9786c1ce5c24b3b5081a20a22c7a4cdeaccb492673cab58704a1",
+    "modified": "2026-12-06T15:39:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/URY_hs2_2024.json",
+    "bytes": 90151,
+    "sha256": "c41940f96959b5483b7eb36d747f0f0a0afeb68ceb0e15fe134965eebeda3fbd",
+    "modified": "2026-12-06T15:39:05+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/USA_hs2_2024.json",
+    "bytes": 95666,
+    "sha256": "09cc3848d3d96bb912222660ec98b9e661c630a3caa0491384495197c319701e",
+    "modified": "2026-12-06T15:39:09+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/UZB_hs2_2024.json",
+    "bytes": 93351,
+    "sha256": "ad29e5390db5ab934ed71d52b3151968252ac45d09861dde508c2a7c40f856c4",
+    "modified": "2026-12-06T15:39:09+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/WSM_hs2_2024.json",
+    "bytes": 84161,
+    "sha256": "967217bf85680e92561db3434abea550a1347522b6c1d72fbbcf212b835e8e92",
+    "modified": "2026-12-06T15:39:09+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ZAF_hs2_2024.json",
+    "bytes": 94783,
+    "sha256": "2e36640c2a3ba7aa47b174fba021cb87164cd06d6377e4d4084a9d944246ad20",
+    "modified": "2026-12-06T15:39:09+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ZMB_hs2_2024.json",
+    "bytes": 90495,
+    "sha256": "b339975a71299da5832ac2fa2deb23468bb5e5dbba1ea2f39a15ecea2cba4c71",
+    "modified": "2026-12-06T15:39:11+00:00"
+   },
+   {
+    "path": "data/raw/comtrade/ZWE_hs2_2024.json",
+    "bytes": 86468,
+    "sha256": "06b96a861e1b9d68a37076d93e9c604f8f31f78fa1b04ba19da967dbb84fb227",
+    "modified": "2026-12-06T15:39:11+00:00"
+   }
+  ]
+ }
 }
