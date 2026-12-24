@@ -241,7 +241,7 @@ n: CHN | 뉴질랜드 상품을 가장 많이 사 가는 나라
 - 뉴질랜드의 상품 수출 1위는 {{ex:NZL}}입니다.
 - 가장 큰 손님은 {{p1:NZL}}입니다.
 - 과일 가운데에서는 키위가 {{ag:NZL:Kiwi fruit}}입니다.
-- 양모는 {{ag:NZL:Shorn wool, greasy, including fleece-washed shorn wool}}입니다. 상품·서비스 수출은 GDP의 {{vr:NZL:exports_gdp}}입니다.
+- 양모는 {{ag:NZL:Shorn wool, greasy, including fleece-washed shorn wool}}입니다. 상품·서비스 수출은 GDP의 {{vrPrior:NZL:exports_gdp}}입니다.
 
 @ nzl-wellington NZL curious
 ? 세계에서 가장 남쪽에 있는 수도는?
