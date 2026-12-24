@@ -220,6 +220,20 @@ SANITY = {  # 단위 오류를 잡기 위한 허용 범위 (벗어나면 오류)
 }
 
 
+# 2026-12-24 검수. WDI 2026-12-16판, NV.IND.TOTL.CN / NY.GDP.MKTP.CN × 100과 대조.
+# https://api.worldbank.org/v2/country/IRQ/indicator/NV.IND.TOTL.ZS?source=2&date=1997:2003&format=json
+WDI_IRQ_INDUSTRY = {"1997": 115.483988395994, "2000": 105.209209882196, "2003": 101.92485538698}
+
+
+def reviewed_irq_value(iid, code, meta, row):
+    return (
+        iid == "industry_va" and code == meta.get("id") == row.get("indicator", {}).get("id") == "NV.IND.TOTL.ZS"
+        and str(meta.get("source", {}).get("id")) == "2"
+        and row.get("countryiso3code") == "IRQ" and row.get("country", {}).get("id") == "IQ"
+        and row["date"] in WDI_IRQ_INDUSTRY and row["value"] == WDI_IRQ_INDUSTRY[row["date"]]
+    )
+
+
 def competition_rank(items, descending=True):
     """동률은 같은 순위, 다음 순위는 건너뛴다 (1, 2, 2, 4). 비교는 원값 기준."""
     ordered = sorted(items, key=lambda kv: (-kv[1] if descending else kv[1], kv[0]))
@@ -258,7 +272,11 @@ def build_stats(country_ids: set[str]):
                 continue
             lo, hi = SANITY[iid]
             if not (lo <= v <= hi):
-                errors.append(f"{iid} {cid} {r['date']} 허용 범위 밖 값: {v}")
+                message = f"{iid} {cid} {r['date']} 허용 범위 밖 값: {v}"
+                if reviewed_irq_value(iid, code, meta, r):
+                    warnings.append(f"{message} (WDI 2, {code}, 2026-12-24 대조 승인, 원값 유지)")
+                else:
+                    errors.append(message)
             series[cid][int(r["date"])] = v
         dups = [k for k, n in seen.items() if n > 1]
         if dups:

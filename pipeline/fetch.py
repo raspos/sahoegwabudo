@@ -64,10 +64,14 @@ def fetch_wb() -> None:
         code = ind["source_code"]
         url = (f"https://api.worldbank.org/v2/country/all/indicator/{code}"
                f"?format=json&per_page=20000&date={WB_YEARS}")
+        if code == "NV.IND.TOTL.ZS":
+            url += "&source=2"  # Only the WDI series has reviewed historical observations.
         data = get(url)
         parsed = json.loads(data)
         if not isinstance(parsed, list) or len(parsed) < 2 or not parsed[1]:
             raise RuntimeError(f"unexpected WB payload for {code}")
+        if code == "NV.IND.TOTL.ZS" and str(parsed[0].get("sourceid")) != "2":
+            raise RuntimeError(f"unexpected WDI source for {code}")
         if parsed[0].get("pages", 1) != 1:
             raise RuntimeError(f"WB pagination not handled for {code}")
         meta = json.loads(get(f"https://api.worldbank.org/v2/indicator/{code}?format=json"))
