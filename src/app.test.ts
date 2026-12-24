@@ -62,11 +62,24 @@ describe('국가 목록', () => {
 });
 
 describe('통계와 순위', () => {
-  it('기존 12개 지표와 기준연도는 그대로이고, 신규 10개 지표가 더해졌다', () => {
+  it('기존 12개 지표를 유지하고 22개 기준연도를 실제 국가별 관측값으로 검산한다', () => {
     const core = ['population', 'area', 'density', 'gdp', 'gdp_pc', 'gdp_growth', 'inflation', 'fertility', 'life_exp', 'urban', 'manufacturing', 'internet'];
     const refYears: Record<string, number> = { population: 2025, area: 2024, density: 2024, gdp: 2025, gdp_pc: 2025, gdp_growth: 2025, inflation: 2025, fertility: 2024, life_exp: 2024, urban: 2025, manufacturing: 2024, internet: 2024 };
     expect(indicators.slice(0, 12).map((i: { indicator_id: string }) => i.indicator_id)).toEqual(core);
-    for (const i of indicators.slice(0, 12)) expect(i.ref_year, i.indicator_id).toBe(refYears[i.indicator_id]);
+    for (const i of ds.indicators) {
+      // pipeline/build.py counts countries with actual observations, not the publication year.
+      const counts = new Map<number, number>();
+      for (const c of countries) {
+        const years = ds.series(c.id, i.indicator_id).map(([year]) => year);
+        expect(new Set(years).size).toBe(years.length);
+        for (const year of years) counts.set(year, (counts.get(year) ?? 0) + 1);
+      }
+      const eligible = [...counts].filter(([, count]) => count >= 150).map(([year]) => year);
+      expect(eligible.length, i.indicator_id).toBeGreaterThan(0);
+      expect(i.ref_year, i.indicator_id).toBe(Math.max(...eligible));
+      expect(i.ref_count, i.indicator_id).toBe(counts.get(i.ref_year));
+      if (i.indicator_id in refYears) expect(i.ref_year, i.indicator_id).toBeGreaterThanOrEqual(refYears[i.indicator_id]);
+    }
     expect(indicators).toHaveLength(22);
     for (const code of ['NV.AGR.TOTL.ZS', 'NV.IND.TOTL.ZS', 'NV.SRV.TOTL.ZS', 'NY.GDP.PCAP.PP.CD', 'NE.EXP.GNFS.ZS'])
       expect(indicators.map((i: { source_code: string }) => i.source_code)).toContain(code);

@@ -11,6 +11,7 @@ import { fmtValue } from '../data/format';
  *   {{n:ISO}}            나라 이름
  *   {{v:ISO:지표}}        기준연도 값 + (연도)
  *   {{vr:ISO:지표}}       기준연도 값 + (연도, n개국 중 k위)
+ *   {{vrPrior:ISO:지표}}  기준연도 결측 시 직전 연도 값과 해당 연도 순위만 허용 (150개국 이상)
  *   {{r:ISO:지표}}        n개국 중 k위
  *   {{y:지표}}            기준연도
  *   {{ex:ISO}}           상품 수출 1위 상품군과 비중 (UN Comtrade 연도)
@@ -71,6 +72,18 @@ export function renderStoryText(text: string, ds: Dataset, ex: Extras | null): s
       switch (kind) {
         case 'n': return ds.country(a)?.name_ko ?? miss;
         case 'y': return String(ds.indicator(a as IndicatorId).ref_year);
+        case 'vrPrior': {
+          const iid = b as IndicatorId;
+          const ind = ds.indicator(iid);
+          const prior = !ds.refValue(a, iid);
+          const year = prior ? ind.ref_year - 1 : ind.ref_year;
+          const { rows } = ds.ranking(iid, year);
+          const row = rows.find((r) => r.country.id === a);
+          if (!row || rows.length < 150) return miss;
+          const val = fmtValue(ind, row.value, { short: true });
+          const note = prior ? ', ' + ind.ref_year + '년 미집계' : '';
+          return val + '(' + year + '년, ' + rows.length + '개국 중 ' + row.rank + '위' + note + ')';
+        }
         case 'v': case 'vr': case 'r': {
           const ind = ds.indicator(b as IndicatorId);
           const v = ds.refValue(a, b as IndicatorId);

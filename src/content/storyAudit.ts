@@ -63,9 +63,9 @@ export function auditStories(docs: StoryDoc[], ds: Dataset, ex: Extras): Audit {
     for (const tk of tokensOf(d)) {
       const m = tk.match(/\{\{(\w+):([^}]+)\}\}/)!;
       const [a, b] = m[2].split(':');
-      if (['v', 'vr', 'r'].includes(m[1]) && !indIds.has(b as never)) issues.push({ kind: '없는 지표', id: d.id, detail: tk });
+      if (['v', 'vr', 'vrPrior', 'r'].includes(m[1]) && !indIds.has(b as never)) issues.push({ kind: '없는 지표', id: d.id, detail: tk });
       if (m[1] === 'y' && !indIds.has(a as never)) issues.push({ kind: '없는 지표', id: d.id, detail: tk });
-      if (['n', 'v', 'vr', 'r', 'ex', 'p1', 'ag', 'cl', 'lf'].includes(m[1]) && !ids.has(a)) issues.push({ kind: '잘못된 국가 코드', id: d.id, detail: tk });
+      if (['n', 'v', 'vr', 'vrPrior', 'r', 'ex', 'p1', 'ag', 'cl', 'lf'].includes(m[1]) && !ids.has(a)) issues.push({ kind: '잘못된 국가 코드', id: d.id, detail: tk });
     }
     const rendered = d.panels.map((p) => renderStoryText(p, ds, ex)).join(' ');
     if (rendered.includes('[자료 없음]')) issues.push({ kind: '풀리지 않은 통계', id: d.id, detail: tokensOf(d).filter((t) => renderStoryText(t, ds, ex) === '[자료 없음]').join(' ') });

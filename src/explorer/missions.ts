@@ -136,14 +136,17 @@ export function routeMission(o: Base & { start: string; goal: string; rules: Rou
   const choose = (c: Ctx, rng: Rng) => {
     const free = bfs(c.ds, o.start, o.goal, () => true);
     if (!free) throw new Error(`${o.id}: 땅길 없음`);
+    const viable = new Map<RouteRule, string[]>();
     for (const r of shuffle(o.rules, rng)) {
       const path = bfs(c.ds, o.start, o.goal, (x) => ruleOk(c, r, x));
       if (!path || path.length > 7) continue;
+      viable.set(r, path);
       const freeBreaks = free.slice(1, -1).some((x) => !ruleOk(c, r, x));
       if (freeBreaks || path.length > free.length) return { r, path, free };
     }
-    const r = o.rules[0];
-    const path = need(bfs(c.ds, o.start, o.goal, (x) => ruleOk(c, r, x)), `${o.id} 경로`);
+    // A new reference year may close the first route. Keep rule priority among solvable routes.
+    const r = need(o.rules.find((rule) => viable.has(rule)), `${o.id} 경로`);
+    const path = viable.get(r)!;
     return { r, path, free };
   };
   return {
